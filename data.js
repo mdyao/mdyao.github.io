@@ -31,8 +31,8 @@
         // { label: "CV", url: "./files/Mingde_Yao_CV.pdf" },
         { label: "Google Scholar", url: scholar },
         { label: "GitHub", url: "https://github.com/mdyao" },
-        { label: "Email", url: "mailto:mingdeyao@foxmail.com" },
         { label: "Zhihu", url: "https://www.zhihu.com/people/you-men-de" },
+        { label: "mingdeyao@foxmail.com", url: "mailto:mingdeyao@foxmail.com" },
       ],
     },
 
