@@ -44,7 +44,7 @@
       },
       {
         date: "Sep 2026",
-        text: `Excited to join <strong>${a("https://pika.art/", "Pika Labs")}</strong> to lead frontier research!`,
+        text: `Excited to join <strong>${a("https://pika.art/", "Pika Labs")}</strong> as Head of Frontier Research—looking forward to what we'll build next!`,
       },
       {
         date: "Jul 2026",
