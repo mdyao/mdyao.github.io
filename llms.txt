@@ -20,6 +20,7 @@ At CUHK MMLab (https://www.cuhk.edu.hk/), I am a postdoctoral researcher hosted 
 
 ## Highlights & Recognition
 
+- **Sep 2026** — Joined Pika Labs (https://pika.art/) to lead frontier research
 - **ICML 2026 Oral (Top 0.7%)** — *PhotoAgent: Agentic Photo Editing with Exploratory Visual Aesthetic Planning* (first author)
 - **ECCV 2026 Oral** — *Drift-AR: Single-Step Visual Autoregressive Generation via Anti-Symmetric Drifting*
 - **ICLR Area Chair**

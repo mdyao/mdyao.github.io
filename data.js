@@ -11,7 +11,7 @@
 
   window.SITE_DATA = {
     selfName: "Mingde Yao",
-    newsVisibleCount: 5,
+    newsVisibleCount: 6,
     scholarUrl: scholar,
 
     // 1. Profile / Hero
@@ -41,6 +41,10 @@
       {
         date: "Late 2026",
         text: `New preprints released: ${a("https://lyricccco.github.io/tailsteer/", "TailSteer")} (multi-turn editing), ${a("https://arxiv.org/abs/2610.17552", "FlashVSR+")} (fast video SR), and ${a("https://robotpeak.github.io/AnySpaceTime/", "AnySpaceTime")} (spacetime view synthesis).`,
+      },
+      {
+        date: "Sep 2026",
+        text: `Excited to join <strong>${a("https://pika.art/", "Pika Labs")}</strong> to lead frontier research!`,
       },
       {
         date: "Jul 2026",
