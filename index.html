@@ -1,1543 +1,691 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
-  <title>Mingde Yao (姚明德)</title>
-  <meta name="description" content="Mingde Yao — Postdoc at CUHK MMLab. Research: Agentic AI, deep generative models, vision foundation models (imaging &amp; restoration). CVPR/ICLR/NeurIPS/ICCV/ECCV." />
-  <meta content="Mingde Yao (姚明德), Agentic AI, generative models, vision foundation models, CUHK, MMLab, mdyao.github.io" name="keywords" />
-  <style media="screen" type="text/css">
-  html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, font, img, ins, kbd, q, s, samp, small, strike, strong, sub, tt, var, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td {
-  border: 0pt none;
-  /* font-family: Lato, sans-serif; */
-  font-family: Arial;
-  /* font-family: Georgia; */
-  font-size: 100%;
-  font-style: inherit;
-  font-weight: inherit;
-  margin: 0pt;
-  outline-color: invert;
-  outline-style: none;
-  outline-width: 0pt;
-  padding: 0pt;
-  vertical-align: baseline;
-}
-
-a {
-  color: #043d98;
-  text-decoration:none;
-}
-
-a:focus, a:hover {
-  color: #f09228;
-  text-decoration:none;
-}
-
-
-
-* {
-  margin: 0pt;
-  padding: 0pt;
-}
-
-body {
-  position: relative;
-  margin: 2em auto 2em auto;
-  width: 870px;
-  font-family: Open Sans Light, Helvetica, sans-serif;
-  font-size: 15px;
-  background: #F4F6F6;
-}
-
-h2 {
-  font-family: Lato, Verdana, Helvetica, sans-serif;
-  font-size: 15pt;
-  font-weight: 700;
-}
-
-h3 {
-  font-family: Lato, Verdana, Helvetica, sans-serif;
-  font-size: 16px;
-  font-weight: 700;
-}
-
-strong {
-  /* font-family: Arial, Verdana, Helvetica, sans-serif; */
-  /* font-size: 13px; */
-  font-weight:bold;
-}
-
-ul { 
-  /* list-style: circle; */
-  list-style: disc;
-}
-
-img {
-  border: none;
-}
-
-li {
-  padding-bottom: 0.5em;
-  margin-left: 1.4em;
-}
-
-.alert {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 14px;
-  font-weight: bold;
-  color: #FF0000;
-}
-
-em, i {
-  font-style:italic;
-}
-
-div.section {
-  clear: both;
-  margin-bottom: 1.2em;
-  background: #F4F6F6;
-}
-
-div.spanner {
-  clear: both;
-}
-
-div.paper {
-  clear: both;
-  margin-top: 0.4em;
-  margin-bottom: 0.7em;
-  border: 2px solid #ddd;
-  background: #fff;
-  padding: 0.55em .8em 0.6em .8em;
-  border-top-right-radius:10px; 
-  border-top-left-radius:10px; 
-  border-bottom-left-radius:10px; 
-  border-bottom-right-radius:10px;
-  line-height: 140%;
-}
-div.paper2 {
-  clear: both;
-  margin-top: 0.4em;
-  margin-bottom: 0.7em;
-  border: 0px solid #ddd;
-  background: #fff;
-  padding: 0.55em .8em 0.6em .8em;
-  border-top-right-radius:10px; 
-  border-top-left-radius:10px; 
-  border-bottom-left-radius:10px; 
-  border-bottom-right-radius:10px;
-  line-height: 140%;
-}
-
-div.experience {
-  /* clear: both; */
-  margin-top: 0.4em;
-  margin-bottom: 0.7em;
-  /* border: 2px solid #ddd; */
-  background: #fff;
-  padding: 0.55em .8em 0.6em .8em;
-  /* border-top-right-radius:10px; 
-  border-top-left-radius:10px; 
-  border-bottom-left-radius:10px; 
-  border-bottom-right-radius:10px; */
-  line-height: 140%;
-}
-
-
-div.education {
-  /* clear: both; */
-  margin-top: 0.4em;
-  margin-bottom: 0.7em;
-  /* border: 2px solid #ddd; */
-  background: #fff;
-  padding: 0.55em .8em 0.6em .8em;
-  /* border-top-right-radius:10px; 
-  border-top-left-radius:10px; 
-  border-bottom-left-radius:10px; 
-  border-bottom-right-radius:10px; */
-  line-height: 140%;
-}
-
-
-div.paper:hover {
-    background: #FFFDEE;
-    /* background-color: #242d36 ; */
-}
-
-div.paper2:hover {
-    background: #FFFDEE;
-    /* background-color: #242d36 ; */
-}
-div.bio {
-  clear: both;
-  margin-top: 0.4em;
-  margin-bottom: 0.7em;
-  border: 0px solid #ddd;
-  background: #fff;
-  padding: 0.55em .8em 0.6em .8em;
-  border-top-right-radius:10px; 
-  border-top-left-radius:10px; 
-  border-bottom-left-radius:10px; 
-  border-bottom-right-radius:10px;
-  line-height: 135%;
-}
-
-div.res {
-  clear: both;
-  margin-top: 0.4em;
-  margin-bottom: 0.4em;
-  border: 0px solid #ddd;
-  background: #fff;
-  padding: 0.65em .8em 0.15em .8em;
-  border-top-right-radius:10px; 
-  border-top-left-radius:10px; 
-  border-bottom-left-radius:10px; 
-  border-bottom-right-radius:10px;
-  line-height: 130%;
-}
-
-div.award {
-  clear: both;
-  margin-top: 0.4em;
-  margin-bottom: 0.4em;
-  border: 0px solid #ddd;
-  background: #fff;
-  padding: 0.65em .8em 0.15em .8em;
-  border-top-right-radius:10px; 
-  border-top-left-radius:10px; 
-  border-bottom-left-radius:10px; 
-  border-bottom-right-radius:10px;
-  line-height: 130%;
-}
-
-div.paper div {
-  padding-left: 270px;
-}
-
-div.experience div {
-  padding-left: 200px;
-}
-
-div.education div {
-  padding-left: 200px;
-}
-
-img.paper {
-  /* margin-bottom: 0.4em; */
-  float: left;
-  width: 250px;
-
-}
-
-/* Hover switcher for paper thumbnails (two images). */
-.thumb-switch {
-  float: left;
-  width: 250px;
-  position: relative;
-  padding-left: 0 !important; /* override div.paper div padding-left */
-  line-height: 0;
-}
-.thumb-switch img.base,
-.thumb-switch img.swap {
-  float: none !important;
-  width: 250px;
-  display: block;
-}
-.thumb-switch img.swap {
-  position: absolute;
-  left: 0;
-  top: 0;
-  height: auto;
-  opacity: 0;
-  transition: opacity 160ms ease-in-out;
-}
-div.paper:hover .thumb-switch img.swap {
-  opacity: 1;
-}
-div.paper:hover .thumb-switch img.base {
-  opacity: 0;
-}
-
-img.experience {
-  /* margin-bottom: 0.4em; */
-  padding-top: 10px;
-  float: left;
-  width: 170px;
-
-}
-
-img.education {
-  /* margin-bottom: 0.4em; */
-  padding-left: 30px;
-  float: left;
-  width: 100px;
-
-}
-
-span.blurb {
-  font-style:italic;
-  display:block;
-  margin-top:0.75em;
-  margin-bottom:0.5em;
-}
-
-pre, code {
-  font-family: Open Sans Light, Helvetica, sans-serif;
-  font-size: 14px;
-  margin: 1em 0;
-  padding: 0;
-}
-
-    .bot {
-  font-size: 14%;
-}
-
-   .ptypej {
-    display: inline;
-    padding: .0em .2em .05em;
-    font-size: 85%;
-    font-weight: bold;
-    line-height: 1;
-  background-color: #5cb85c;
-    color: #FFFFFF;
-    text-align: center;
-    white-space: nowrap;
-    vertical-align: baseline;
-  margin-right: 6px;
-}
-   .ptypec {
-    display: inline;
-    padding: .0em .2em .05em;
-    font-size: 85%;
-    font-weight: bold;
-    line-height: 1;
-  background-color: #428bca;
-    color: #FFFFFF;
-    text-align: center;
-    white-space: nowrap;
-    vertical-align: baseline;
-  margin-right: 6px;
-}
-   .ptypep {
-    display: inline;
-    padding: .0em .2em .05em;
-    font-size: 85%;
-    font-weight: bold;
-    line-height: 1;
-  background-color: #6B6B6B;
-    color: #FFFFFF;
-    text-align: center;
-    white-space: nowrap;
-    vertical-align: baseline;
-  margin-right: 6px;
-}
-/* navigation */
-#nav {
-  /* font-family: 'Lucida Grande', 'Lucida Sans Unicode', 'Lucida Sans',
-       Corbel, Arial, Helvetica, sans-serif; */
-  font-family: Georgia, Helvetica, sans-serif;
-  position: fixed;
-  top: 50px;
-  /* left: 860px; */
-  margin-left: 860px;     /*1060*/
-  width: 92px;
-  font-size: 15px;
-}
-
-#nav li {
-    margin-bottom: 1px;
-}
-ol {
-  list-style: none;
-}
-#nav a {
-    display: block;
-    padding: 6px 9px 7px;
-    color: #fff;
-    background-color: #455A64;
-    text-decoration: none;
-}
-
-#nav a:hover {
-    color: #ffde00;
-    /* background-color: #242d36 ; */
-}
-
-/* Publication group */
-.pub-group {
-  margin-top: 0.25em;
-}
-
-.pub-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-}
-
-.pub-head h2 {
-  margin: 0;
-}
-
-.pub-all-toggle {
-  border: 1px solid #B8C2D9;
-  background: #EEF2FF;
-  color: #1E293B;
-  border-radius: 8px;
-  font-size: 12px;
-  padding: 4px 10px;
-  cursor: pointer;
-}
-
-.pub-all-toggle:hover {
-  background: #E0E7FF;
-}
-
-.pub-group-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin: 0.9em 0 0.35em 0;
-  border-left: 4px solid #1E3A8A;
-  padding-left: 8px;
-}
-
-.pub-group-title {
-  margin: 0;
-  color: #1E3A8A;
-}
-
-.pub-group-toggle {
-  border: 1px solid #B8C2D9;
-  background: #F7F9FF;
-  color: #334155;
-  border-radius: 8px;
-  font-size: 12px;
-  padding: 2px 8px;
-  cursor: pointer;
-}
-
-.pub-group-toggle:hover {
-  background: #EEF2FF;
-}
-
-.pub-group.collapsed > .pub-group-content {
-  display: none;
-}
-
-.pub-view-switch {
-  margin: 0.25em 0 0.8em 0;
-  color: #444;
-  font-size: 14px;
-}
-
-.pub-view-switch a {
-  color: #043d98;
-  cursor: pointer;
-}
-
-.pub-view-switch a.active {
-  color: #b91c1c;
-  font-weight: 700;
-}
-
-#pub-date-view {
-  display: none;
-}
-</style>
-
-<!-- <script type="text/javascript" async="" src="./files/ga.js"></script>
-<script type="text/javascript">
-  var _gaq = _gaq || [];
-  _gaq.push(['_setAccount', 'UA-7953909-1']);
-  _gaq.push(['_trackPageview']);
-
-  (function () {
-    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-  })();
-</script> -->
-
-<script type="text/javascript" src="./files/hidebib.js"></script>
-
-<link href="http://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css" /><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet"><!--<link href='http://fonts.googleapis.com/css?family=Open+Sans+Condensed:300' rel='stylesheet' type='text/css'>--><!--<link href='http://fonts.googleapis.com/css?family=Open+Sans' rel='stylesheet' type='text/css'>--><!--<link href='http://fonts.googleapis.com/css?family=Yanone+Kaffeesatz' rel='stylesheet' type='text/css'>-->
-</head>
-<script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-
-
-
-</script>
-<script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-
-  ga('create', 'UA-66888300-1', 'auto');
-  ga('send', 'pageview');
-
-</script>
-
-<!-- <script src="./files/main.js"></script> -->
-
-<body>
-  <ol id="nav">
-    <li><a id="nav-home" href="#home" title="Home">Home</a></li>
-    <li><a id="nav-research" href="#research" title="Research">Research</a></li>
-    <li><a id="nav-news" href="#news" title="News">News</a></li>
-    <li><a id="nav-papers" href="#pub" title="Papers">Papers</a></li>
-    <li><a id="nav-contact" href="mailto:mingdeyao@foxmail.com" title="Contact">Contact</a></li>
-    <li><a id="lang-toggle" href="javascript:void(0)" title="Switch Language">中文</a></li>
-  </ol>
-<a name="home"></a>
-<div style="margin-bottom: 1em; border: 1px solid #ddd; background-color: #fff; padding: 1em; height: 140px;">
-<div style="margin: 0px auto; width: 100%;">
-<img title="Mingde Yao (姚明德)" style="float: left; padding-left: .01em; height: 140px;" src="./fuji/mdyao_fuji.png" />
-<div style="padding-left: 12em; vertical-align: top; height: 120px;"><span style="line-height: 150%; font-size: 20pt;">Mingde Yao (姚明德)</span><br />
-<span style="font-size: 13px; color: #555;">Agentic AI · Deep Generative Models · Vision Foundation Models</span><br />
-<!-- <p>&nbsp;</p> -->
-<p><a href="https://scholar.google.com/citations?user=fsE3MzwAAAAJ&hl=en">Google Scholar</a> &nbsp/&nbsp
-  <a href="https://github.com/mdyao">Github</a> &nbsp/&nbsp
-<!--   <a href="https://www.linkedin.com/in/%E6%96%87%E7%81%8F-%E5%90%B4-aab583128/?locale=en_US">Linkedin</a> &nbsp/&nbsp -->
-  <a href="https://www.zhihu.com/people/you-men-de">Zhihu</a></p>
-<p>&nbsp;</p>
-
-
-
-
-<p><strong>Postdoctoral Researcher, MMLab@CUHK (Multimedia Laboratory, The Chinese University of Hong Kong)</strong><br />
-<!-- <p><strong>Ph.D. Candidate, University of Science and Technology of China</strong><br /><br />
-  -->
-<span><strong>Email </strong>: mingdeyao (at) foxmail.com</span> <br />
-</div>
-</div>
-</div>
-<!--<div style="clear: both; background-color: #fff; margin-top: 1.5em; padding: .2em; padding-left: .3em;">-->
-
-<div style="clear: both;">
-<div class="section">
-<!-- <h2>(<a href='https://scholar.google.com/citations?user=kWADCMUAAAAJ&hl=zh-CN'>Google scholar</a>)</h2> -->
-<h2 id="about-title">About Me</h2>
-<div class="bio">
-
-
-
-<span id="about-intro">Currently, I am a Postdoctoral Researcher at  Multimedia Laboratory (MMLab), <a href="https://www.cuhk.edu.hk/">The Chinese University of Hong Kong (CUHK)</a>, advised by Prof. <a href="https://tianfan.info/">Tianfan Xue</a>, Prof. <a href="https://www.gujinwei.org/">Jinwei Gu</a> and Prof. <a href="https://www.ee.cuhk.edu.hk/~hsli/">Hongsheng Li</a>. Before that, I obtained my Ph.D. degree from <a href="http://en.ustc.edu.cn/">University of Science and Technology of China (USTC)</a> in 2023, advised by Prof. <a href="http://staff.ustc.edu.cn/~zwxiong/">Zhiwei Xiong</a>. I obtained my B. Eng. degree in the Department of Automation (Lang Shijun Honors Class) from Northeastern University, China, in 2018.</span>
-
-<br><br>
-
-<span id="about-research">My research interests broadly lie in the areas of <i><strong style="color:Brown;">Agentic AI</strong></i>, <i><strong style="color:Brown;">deep generative models</strong></i>, and <i><strong style="color:Brown;">vision foundation models</strong></i> for imaging and editing—including camera ISPs, robust enhancement, and related pipelines—alongside general computer vision and machine learning.</span> 
-
-<br><br>
-
-<p id="about-collab"><strong style="font-size:16px; color:DarkBlue;">I am always open to collaborations and discussions!</strong> If you are interested in my research or have any ideas to share, feel free to
-  <a href="mailto:mingdeyao@foxmail.com" style="color:Brown;">
-    <i class="fas fa-envelope" style="margin-right: 5px;"></i>reach out</a>.</p>
-
-<!-- <br>
-<p><strong style="font-size:16px; color:DarkGreen;">I also welcome discussions and collaborations beyond my current research areas.</strong> Interdisciplinary ideas and perspectives often lead to exciting breakthroughs, so don't hesitate to <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
-  
-  <a href="mailto:mingdeyao@foxmail.com" style="color:Brown;">
-    <i class="fas fa-envelope" style="margin-right: 5px;"></i>connect
-  </a>!</p> -->
-
-
-</div>
-</div>
-
-
-<a name="news"></a>
-<div style="clear: both;">
-<div class="section">
-  <h2 id="updates-title">Updates</h2>
-  <div class="paper">
-    <ul>
-
-      <li>
-        <a class="button" href="#" style="color:#FFA500">
-          <strong id="news-tag-1" style="font-size:16px">New</strong>
-        </a>
-        <strong style="padding-left:5px;">07/2026: </strong>
-        <em id="news-item-1"> One paper for
-          <a href="https://arxiv.org/abs/2603.28049" style="color:Brown;">
-            <strong><i><u>Drift-AR</u></i></strong>
-          </a> is accepted as
-          <strong>
-            <a href="https://eccv.ecva.net/" style="color:DarkRed;">
-              ECCV 2026 Oral.
-            </a>
-          </strong>
-        </em>
-      </li>
-
-      <li>
-        <a class="button" href="#" style="color:#FFA500">
-          <strong id="news-tag-2" style="font-size:16px">New</strong>
-        </a>
-        <strong style="padding-left:5px;">05/2026: </strong>
-        <em id="news-item-2"> One paper for
-          <a href="https://mdyao.github.io/PhotoAgent/" style="color:Brown;">
-            <strong><i><u>PhotoAgent</u></i></strong>
-          </a> is accepted as
-          <strong>
-            <a href="https://icml.cc/" style="color:DarkRed;">
-              ICML 2026 Oral (top 0.7%)).
-            </a>
-          </strong>
-        </em>
-      </li>
-
-      <li>
-        <a class="button" href="#" style="color:#FFA500">
-          <strong id="news-tag-3" style="font-size:16px">New</strong>
-        </a> 
-        <strong style="padding-left:5px;">03/2026: </strong>
-        <em id="news-item-3"> Two papers are accepted to 
-          <strong>
-            <a href="https://cvpr.thecvf.com/" style="color:DarkRed;">
-              CVPR 2026.
-            </a>
-          </strong>
-        </em>
-      </li>
-
-      <li>
-        <strong style="padding-left:5px;">01/2026: </strong>
-        <em id="news-item-4"> Two papers are accepted to 
-          <strong>
-            <a href="https://iclr.cc/" style="color:DarkRed;">
-              ICLR 2026.
-            </a>
-          </strong>
-        </em>
-      </li>
-
-      <li>
-        <strong style="padding-left:5px;">09/2025: </strong>
-        <em id="news-item-5"> One paper is accepted to 
-          <strong>
-            <a href="https://neurips.cc/" style="color:DarkRed;">
-              NeurIPS 2025.
-            </a>
-          </strong>
-        </em>
-      </li>
-
-
-      <li>
-        <strong style="padding-left:5px;">08/2025: </strong>
-        <em id="news-item-6"> One paper is accepted by 
-          <strong>
-            <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=83/" style="color:DarkRed;">
-              T-IP.
-            </a>
-          </strong>
-        </em>
-      </li>
-
-      <li>
-        <strong style="padding-left:5px;">06/2025: </strong>
-        <em id="news-item-7"> One paper is accepted to 
-          <strong>
-            <a href="https://iccv.thecvf.com/" style="color:DarkRed;">
-              ICCV 2025.
-            </a>
-          </strong>
-        </em>
-      </li>
-
-
-      <li>
-        <strong style="padding-left:5px;">03/2025: </strong>
-        <em id="news-item-8"> One paper is accepted by 
-          <strong>
-            <a href="https://www.sciencedirect.com/journal/information-fusion/" style="color:DarkRed;">
-              Information Fusion.
-            </a>
-          </strong>
-        </em>
-      </li>
-
-      <li>
-        <strong style="padding-left:5px;">03/2025: </strong>
-        <em id="news-item-9"> One paper for 
-          <a href="https://mdyao.github.io/PolarFree/" style="color:Brown;">
-            <strong><i><u>Polarization-based Reflection-Free Imaging</u></i></strong>
-          </a> is accepted to 
-          <strong>
-            <a href="https://cvpr.thecvf.com/" style="color:DarkRed;">
-              CVPR 2025
-            </a>
-          </strong>.
-        </em>
-    
-    </ul>
-  </div>
-</div>
-</div>
-
-
-
-
-
-
-
-<a name="pub"></a>
-<div class="pub-head">
-  <h2 id="confpapers"><span id="pub-title-text">Selected Publications</span> [ <a id="pub-full-list-link" href="https://scholar.google.com/citations?user=fsE3MzwAAAAJ&hl=en">Full List</a> ] </h2>
-  <button class="pub-all-toggle" id="pub-toggle-all" type="button">Collapse All</button>
-</div>
-<div class="pub-view-switch">
-  ( <a id="pub-view-date" role="button">show all by date</a> / <a id="pub-view-topic" class="active" role="button">show all by topic</a> )
-</div>
-<!--   [ <a href="http://whwu95.github.io/publication.html">Full List</a> ] </h2> -->
-<!-- <b>( *Co-first Author, <sup><span lang="EN-US"
-      style="mso-bidi-font-size:8pt;font-family:Wingdings;mso-ascii-font-family:'Times New Roman';mso-hansi-font-family:'Times New Roman';mso-char-type:symbol;mso-symbol-font-family:Wingdings">*</span></sup>Correspondence)</b> -->
-
-<div class="section">
-  <div class="bio">
-  <div id="pub-topic-view">
-
-
-
-    
-
-
-
-    <div class="pub-group" id="group-agentic">
-      <div class="pub-group-header">
-        <h3 class="pub-group-title" id="group-title-agentic">Agentic & Generative AI</h3>
-        <button class="pub-group-toggle" type="button" aria-expanded="true">Collapse</button>
-      </div>
-      <div class="pub-group-content">
-    <!-- PhotoAgent (2026) -->
-    <div class="paper" id="PhotoAgent">
-      <div class="thumb-switch">
-        <img class="paper base" src="papers/2026-photoagent-input.jpg" />
-        <img class="paper swap" src="papers/2026-photoagent-output.jpg" />
-      </div>
-      <div>
-        <a><b>PhotoAgent: Agentic Photo Editing with Exploratory Visual Aesthetic Planning</b></a><br />
-        <u><b style="color:darkred">Mingde Yao</b></u>, Zhiyuan You, King-Man Tam, Menglu Wang, and Tianfan Xue.<br />
-        <i>International Conference on Machine Learning <b><font color="DarkRed">(ICML 2026 Oral, Top 0.7%)</font></b>, 2026</i><br />
-        <span id="desc-photoagent" style="color:#333; font-size:14px;">An <b style="color:#b00;">autonomous photo editing agent</b> that performs multi-step aesthetic planning and refinement to transform images with minimal user input.</span><br />
-        [ <a href='https://arxiv.org/pdf/2602.22809'>PDF</a> ]
-        [ <a href='https://mdyao.github.io/PhotoAgent/'>Project page</a> ]
-        [ <a href='https://github.com/mdyao/PhotoAgent'>Code</a> ]
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-    <!-- ECCV26 Oral: Drift-AR -->
-    <div class="paper" id="DriftAR"><img class="paper" src="papers/2026-DriftAR.png" />
-      <div>
-        <a><b>Drift-AR: Single-Step Visual Autoregressive Generation via Anti-Symmetric Drifting</b></a><br />
-        Zhen Zou, Xiaoxiao Ma, <u><b style="color:darkred">Mingde Yao</b></u>, Jie Huang, LinJiang Huang, and Feng Zhao.<br />
-        <i>European Conference on Computer Vision <b><font color="DarkRed">(ECCV 2026 Oral)</font></b>, 2026</i><br />
-        <span id="desc-driftar" style="color:#333; font-size:14px;">Entropy-unified acceleration for AR–Diffusion hybrids enabling <b style="color:#b00;">genuine 1-NFE</b> decoding with <b style="color:#b00;">3.8–5.5× speedup</b> while matching or surpassing original quality.</span><br />
-        [ <a href='https://arxiv.org/pdf/2603.28049'>PDF</a> ]
-        [ <a href='https://github.com/aSleepyTree/Drift-AR'>Code</a> ]
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-    <!-- ICLR26: GCPO -->
-    <div class="paper" id="GCPO"><img class="paper" src="papers/2026-gcpo.jpg" />
-      <div>
-        <a><b>Group Critical-token Policy Optimization for Autoregressive Image Generation</b></a><br />
-        Guohui Zhang, Hu Yu, Xiaoxiao Ma, Jinghao Zhang, Yaning Pan, <u><b style="color:darkred">Mingde Yao</b></u>, Jie Xiao, Linjiang Huang, and Feng Zhao.<br />
-        <i>International Conference on Learning Representations <b><font color="DarkRed">(ICLR)</font></b>, 2026</i><br />
-        <span id="desc-gcpo" style="color:#333; font-size:14px;">A token-critical <b style="color:#b00;">RLVR</b> method for autoregressive image generation that selects <b style="color:#b00;">key tokens (30%)</b> for optimization, outperforming full-token baselines.</span><br />
-        [ <a href='https://arxiv.org/pdf/2509.22485'>PDF</a> ]
-        [ <a href='https://github.com/zghhui/GCPO'>Code</a> ]
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-    <!-- CVPR26: InstantRetouch -->
-    <div class="paper" id="InstantRetouch"><img class="paper" src="papers/2026-InstantRetouch.jpg" />
-      <div>
-        <a><b>InstantRetouch: Efficient and High-Fidelity Instruction-Guided Image Retouching with Bilateral Space</b></a><br />
-        Jiarui Wu, Yujin Wang, Ruikang Li, Fan Zhang, <u><b style="color:darkred">Mingde Yao</b></u>, and Tianfan Xue.<br />
-        <i>IEEE/CVF Conference on Computer Vision and Pattern Recognition <b><font color="DarkRed">(CVPR)</font></b>, 2026</i><br />
-        <span id="desc-instantretouch" style="color:#333; font-size:14px;">A one-step bilateral grid retouching model delivering <b style="color:#b00;">70–900× speedup</b>, eliminating content drift, and preserving high-fidelity edits.</span><br />
-        [ <a href='https://gnwekge78707.github.io/papers/DistilledBilateral___CVPR_2026__arxiv_.pdf'>PDF</a> ]
-        [ <a href='https://gnwekge78707.github.io/instantRetouch/'>Project page</a> ]
-        [ <a href='https://github.com/OpenImagingLab/InstantRetouch'>Code</a> ]
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-    <!-- HDR Gain Map Diffusion -->
-    <div class="paper" id="HDRGainMap">
-      <div class="thumb-switch">
-        <img class="paper base" src="papers/2025-hdr-input.jpg" />
-        <img class="paper swap" src="papers/2025-hdr-output.jpg" />
-      </div>
-      <div>
-        <a><b>HDR Image Generation via Gain Map Decomposed Diffusion</b></a><br />
-        Yuanshen Guan, Ruikang Xu, Yinuo Liao, <u><b style="color:darkred">Mingde Yao</b></u>, Lizhi Wang, and Zhiwei Xiong.<br />
-        <i>IEEE/CVF International Conference on Computer Vision <b><font color="DarkRed">(ICCV)</font></b>, 2025</i><br />
-        <span id="desc-hdr" style="color:#333; font-size:14px;">Breaks HDR generation into <b style="color:#b00;">SDR + gain map</b>, unlocking high-quality HDR synthesis without any HDR data or encoders.</span><br />
-        [ <a href='https://openaccess.thecvf.com/content/ICCV2025/papers/Guan_HDR_Image_Generation_via_Gain_Map_Decomposed_Diffusion_ICCV_2025_paper.pdf'>PDF</a> ]
-        [ <a href='https://github.com/Guanys-dar/GM-Diffusion'>Code</a> ]
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-    
-    <!-- ICLR26: Realtime VFI -->
-    <div class="paper" id="RealtimeVFI">
-      <div class="thumb-switch">
-        <img class="paper base" src="papers/2026-realtime-vfi-input.jpg" />
-        <img class="paper swap" src="papers/2026-realtime-vfi-output.jpg" />
-      </div>
-      <div>
-        <a><b>Realtime Video Frame Interpolation using One-Step Diffusion Sampling</b></a><br />
-        Yongrui Ma, Shijie Zhao, <u><b style="color:darkred">Mingde Yao</b></u>, Junlin Li, Li Zhang, Xiaohong Liu, Qi Dou, Jinwei Gu, and Tianfan Xue.<br />
-        <i>International Conference on Learning Representations <b><font color="DarkRed">(ICLR)</font></b>, 2026</i><br />
-        <span id="desc-realtimevfi" style="color:#333; font-size:14px;">Realtime video frame interpolation using one-step diffusion sampling — achieves <b style="color:#b00;">real-time 17 FPS</b> at 1024×576 with up to <b style="color:#b00;">44× acceleration</b> over Wan by modeling motion with one-step diffusion.</span><br />
-        [ <a href='https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026realtime.pdf'>PDF</a> ]
-        [ <a href='https://openreview.net/pdf?id=SoPSI570Ap'>OpenReview</a> ]
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-    <!-- CVPR26: Bi-directional AR diffusion for motion interpolation -->
-    <div class="paper" id="ARVFI">
-      <div class="thumb-switch">
-        <img class="paper base" src="papers/2026-arvfi-input.jpg" />
-        <img class="paper swap" src="papers/2026-arvfi-output.jpg" />
-      </div>
-      <div>
-        <a><b>Bi-directional Autoregressive Diffusion for Large Complex Motion Interpolation</b></a><br />
-        Yongrui Ma, Shijie Zhao, <u><b style="color:darkred">Mingde Yao</b></u>, Junlin Li, Li Zhang, Xiaohong Liu, Qi Dou, Jinwei Gu, and Tianfan Xue.<br />
-        <i>IEEE/CVF Conference on Computer Vision and Pattern Recognition <b><font color="DarkRed">(CVPR)</font></b>, 2026</i><br />
-        <span id="desc-arvfi" style="color:#333; font-size:14px;"><b style="color:#b00;">First</b> autoregressive diffusion for VFI — <b style="color:#b00;">3× faster</b> than Wan, with better motion quality.</span><br />
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-      </div>
-    </div>
-
-    <div class="pub-group" id="group-photo">
-      <div class="pub-group-header">
-        <h3 class="pub-group-title" id="group-title-photo">Vision Foundation Models &amp; Restoration</h3>
-        <button class="pub-group-toggle" type="button" aria-expanded="true">Collapse</button>
-      </div>
-      <div class="pub-group-content">
-    <div class="paper" id="xxx"><img class="paper" src="papers/2025-PolarFree.png" />
-      <div>
-        <a><b>PolarFree: Polarization-based Reflection-Free Imaging</b></a><br />
-        <u><b style="color:darkred">Mingde Yao</b></u>, Menglu Wang, King-Man Tam, Lingen Li, Tianfan Xue, and Jinwei Gu.<br />
-        <i>IEEE Conference on Computer Vision and Pattern Recognition <b>
-            <font color="DarkRed">(CVPR)</font></b>, 2025 </i><br />
-        <span id="desc-polarfree" style="color:#333; font-size:14px;"><b style="color:#b00;">First</b> polarization+RGB reflection removal framework, built on a <b style="color:#b00;">6.5K dataset (8× larger)</b>, delivering markedly cleaner, sharper images beyond prior methods.</span><br />
-        [ <a href='https://mdyao.github.io/PolarFree/'>PDF</a> ]
-        [ <a href='https://mdyao.github.io/PolarFree/'>Project page</a> ]
-        [ <a href='https://github.com/mdyao/PolarFree'>Code</a> ]
-        [ <a href='https://huggingface.co/datasets/Mingde/PolaRGB'>Dataset</a> ]
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-    <div class="paper" id="xxx"><img class="paper" src="papers/2025-Uni-ISP.png" />
-      <div>
-        <a><b>Uni-ISP: Unifying the Learning of ISPs from Multiple Cameras
-        </b></a><br />
-        Lingen Li, <u><b style="color:darkred">Mingde Yao</b></u>, Xingyu Meng, Muquan Yu, Tianfan Xue, and Jinwei Gu.<br />
-        <i>Transactions on Image Processing <b><font color="DarkRed">(T-IP)</font></b>, 2025</i><br />
-        <span id="desc-uniisp" style="color:#333; font-size:14px;">A <b style="color:#b00;">unified, device-aware neural ISP</b> that learns forward and inverse pipelines across cameras, achieving <b style="color:#b00;">+2.4 dB / +1.5 dB PSNR</b> gains while enabling <b style="color:#b00;">cross-camera generalization</b> and new applications.</span><br />
-        [ <a href='https://lg-li.github.io/project/uni-isp'>Project page</a> ]
-        [ <a href='https://arxiv.org/abs/2406.01003'>PDF</a> ]
-        [ <a href='https://lg-li.github.io/pub-videos/li2024uni-isp-video.mp4'>Video</a> ]
-        [ <a href='https://lg-li.github.io/project/uni-isp'>Code</a> ]
-        [ <a href='https://lg-li.github.io/dataset/five-cam'>FiveCam Dataset</a> ]
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-    <!-- TIP24 -->
-    <div class="paper" id="xxx"><img class="paper" src="papers/2023-DR-Restore.png" />
-      <div>
-        <a><b>Neural Degradation Representation Learning for All-In-One Image Restoration</b></a><br />
-        <u><b style="color:darkred">Mingde Yao</b></u>, Ruikang Xu, Yuanshen Guan, Jie Huang, and Zhiwei Xiong.<br />
-        <i>Transactions on Image Processing <b><font color="DarkRed">(T-IP)</font></b>, 2024</i><br />
-        <span id="desc-ndrrestore" style="color:#333; font-size:14px;">An all-in-one image restoration framework that learns a unified neural degradation representation, enabling a single model to robustly handle diverse real-world corruptions with strong generalization and high-fidelity reconstruction.</span><br />
-        [ <a href='https://arxiv.org/abs/2310.12848'>PDF</a> ]
-        [ <a href='https://github.com/mdyao/NDR-Restore'>Code</a> ]
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-    <!-- ICCV23 -->
-    <div class="paper" id="xxx"><img class="paper" src="papers/2023-CSN.png" />
-      <div>
-        <a><b>Generalized Lightness Adaptation with Channel Selective Normalization</b></a><br />
-        <u><b style="color:darkred">Mingde Yao</b></u>*, Jie Huang*, Xin Jin, Ruikang Xu, Shenglong Zhou, Man Zhou, and Zhiwei Xiong.<br />
-        <i>IEEE International Conference on Computer Vision <b><font color="DarkRed">(ICCV)</font></b>, 2023</i><br />
-        <span id="desc-csn" style="color:#333; font-size:14px;">An illumination-robust image enhancement method that selectively normalizes lightness-sensitive channels, enabling strong generalization across unseen lighting conditions without retraining.</span><br />
-        [ <a href='https://openaccess.thecvf.com/content/ICCV2023/papers/Yao_Generalized_Lightness_Adaptation_with_Channel_Selective_Normalization_ICCV_2023_paper.pdf'>PDF</a> ]
-        [ <a href='https://github.com/mdyao/CSN-Net-ICCV2023'>Code</a> ]
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-    <!-- TMM2023 -->
-    <div class="paper" id="TMM2023"><img class="paper" src="papers/2023-BiTNet.gif" />
-      <div>
-        <a><b>Bidirectional Translation between HD-SDR and UHD-HDR Videos</b></a><br />
-         <u><b style="color:darkred">Mingde Yao</b></u>, Dongliang He, Xin Li, Zhihong Pan, and Zhiwei Xiong.<br />
-        <i>Transactions on Multimedia  <b>
-            <font color="DarkRed">(T-MM)</font>
-          </b>, 2023 </i><br />
-        <span id="desc-bitnet" style="color:#333; font-size:14px;">A cross-domain video translation framework for SDR↔HDR conversion that jointly handles resolution upscaling and dynamic range expansion with high fidelity and consistency.</span><br />
-        [ <a href='https://ieeexplore.ieee.org/abstract/document/10025794'>PDF</a> ]
-        [ <a href='https://github.com/mdyao/HDR-BiTNet'>Code</a> ]
-        <br />
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-    <!-- CVPR23 -->
-    <div class="paper" id="CVPR23"><img class="paper" src="papers/2023-IDR.png" />
-      <div>
-        <a><b>Ingredient-oriented Multi-Degradation Learning for Image Restoration</b></a><br />
-        Jinghao Zhang, Jie Huang, <u><b style="color:darkred">Mingde Yao</b></u>, Zizheng Yang, Hu Yu, Man Zhou, and Feng Zhao.<br />
-        <i>IEEE Conference on Computer Vision and Pattern Recognition <b>
-            <font color="DarkRed">(CVPR)</font>
-          </b>, 2023 </i><br />
-        <span id="desc-idr" style="color:#333; font-size:14px;">An all-in-one image restoration framework that decomposes complex degradations into composable "ingredients," enabling flexible and accurate recovery under diverse real-world corruptions.</span><br />
-        [ <a href='https://openaccess.thecvf.com/content/CVPR2023/papers/Zhang_Ingredient-Oriented_Multi-Degradation_Learning_for_Image_Restoration_CVPR_2023_paper.pdf'>PDF</a> ]
-        [ <a href='https://github.com/JingHao99/IDR-Ingredients-oriented-Degradation-Reformulation'>Code</a> ]
-    [ <a href="javascript:togglebib(&#39;xxx1&#39;)" class="togglebib">Bibtex</a> ]<br />
-    <pre xml:space="preserve" style="display: none;">
-      @inproceedings{zhang2023ingredient,
-      title={Ingredient-Oriented Multi-Degradation Learning for Image Restoration},
-      author={Zhang, Jinghao and Huang, Jie and Yao, Mingde and Yang, Zizheng and Yu, Hu and Zhou, Man and Zhao, Feng},
-      booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
-      pages={5825--5835},
-      year={2023}
-      }
-      </pre>
-        <br />
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-    <!-- CVPR23 -->
-    <div class="paper" id="CVPR23"><img class="paper" src="papers/2023-ZeDuSR2.png" />
-      <div>
-        <a><b>Zero-Shot Dual-Lens Super-Resolution</b></a><br />
-        Ruikang Xu*, <u><b style="color:darkred">Mingde Yao</b></u>*, and Zhiwei Xiong.<br />
-        <i>IEEE Conference on Computer Vision and Pattern Recognition <b>
-            <font color="DarkRed">(CVPR)</font>
-          </b>, 2023 </i><br />
-        <span id="desc-zedusr" style="color:#333; font-size:14px;">A zero-shot super-resolution method that leverages dual-lens image pairs to learn image-specific priors, achieving high-quality reconstruction without external training data.</span><br />
-        [ <a href='https://openaccess.thecvf.com/content/CVPR2023/papers/Xu_Zero-Shot_Dual-Lens_Super-Resolution_CVPR_2023_paper.pdf'>PDF</a> ]
-        [ <a href='https://github.com/XrKang/ZeDuSR'>Code</a> ]
-        [ <a href='https://cvpr.thecvf.com/media/cvpr-2023/Slides/22470.pdf'>Slide</a> ]
-        [ <a href='https://www.youtube.com/watch?v=ChHAIGyDFAI'>Video</a> ]
-        <br />
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-    <!-- TCSVT2023 -->
-    <div class="paper" id="TCSVT2023"><img class="paper" src="papers/2023-self_inter_dn.png" />
-      <div>
-        <a><b>Towards Interactive Self-Supervised Denoising
-</b></a><br />
-         <u><b style="color:darkred">Mingde Yao</b></u>, Dongliang He, Xin Li, Fu Li, and Zhiwei Xiong.<br />
-        <i> IEEE Transactions on Circuits and Systems for Video Technology <b>
-            <font color="DarkRed">(T-CSVT)</font>
-          </b>, 2023 </i><br />
-        <span id="desc-interactive-denoise" style="color:#333; font-size:14px;">An interactive self-supervised denoising approach that removes noise without clean targets while enabling user-guided control for adaptive and content-aware restoration.</span><br />
-        [ <a href='https://ieeexplore.ieee.org/abstract/document/10059001'>PDF</a> ]
-        [ <a href='https://github.com/mdyao/Interact_Self_supervised_denoising'>Code</a> ]
-    [ <a href="javascript:togglebib(&#39;TCSVT2023&#39;)" class="togglebib">Bibtex</a> ]<br />
-    <pre xml:space="preserve" style="display: none;">
-      @article{yao2023towards,
-      title={Towards interactive self-supervised denoising},
-      author={Yao, Mingde and He, Dongliang and Li, Xin and Li, Fu and Xiong, Zhiwei},
-      journal={IEEE Transactions on Circuits and Systems for Video Technology},
-      year={2023},
-      publisher={IEEE}
-      }
-      </pre>
-        <br />
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-      </div>
-    </div>
-
-    <div class="pub-group" id="group-3d">
-      <div class="pub-group-header">
-        <h3 class="pub-group-title" id="group-title-3d">Multimodal Visual Modeling</h3>
-        <button class="pub-group-toggle" type="button" aria-expanded="true">Collapse</button>
-      </div>
-      <div class="pub-group-content">
-    <!-- NopeRoomGS -->
-    <div class="paper" id="NopeRoomGS">
-      <div class="thumb-switch">
-        <img class="paper base" src="papers/2025-noperoom-input.jpg" />
-        <img class="paper swap" src="papers/2025-noperoom-output.jpg" />
-      </div>
-      <div>
-        <a><b>NopeRoomGS: Indoor 3D Gaussian Splatting Optimization without Camera Pose Input</b></a><br />
-        Wenbo Li*, Yan Xu*, <u><b style="color:darkred">Mingde Yao</b></u>, Fengjie Liang, Jiankai Sun, Menglu Wang, Guofeng Zhang, Linjiang Huang, and Hongsheng Li.<br />
-        <i>Advances in Neural Information Processing Systems <b><font color="DarkRed">(NeurIPS)</font></b>, 2025</i><br />
-        <span style="color:#333; font-size:14px;">A <b style="color:#b00;">pose-free 3DGS</b> framework that eliminates <b style="color:#b00;">SfM</b>, delivering robust pose estimation and photorealistic view synthesis even in <b style="color:#b00;">textureless scenes</b> and under <b style="color:#b00;">abrupt camera motion</b>.</span><br />
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-    
-    <!-- IJCV24 -->
-    <div class="paper" id="xxx"><img class="paper" src="papers/2024-NeSR.png" />
-      <div>
-        <a><b>Continuous Spatial-Spectral Reconstruction via Implicit Neural Representation</b></a><br />
-        Ruikang Xu, <u><b style="color:darkred">Mingde Yao</b></u>,Chang Chen, Lizhi Wang, and Zhiwei Xiong.<br />
-        <i>International Journal of Computer Vision <b><font color="DarkRed">(IJCV)</font></b>, 2024</i><br />
-        <i>ECCV <font color="Gray"> Mobile Intelligent Photography & Imaging
-          Workshop</i></font> <b>
-                      <font color="DarkRed">(ECCVW)</font>
-                    </b>, 2022 </i><br /> 
-                  </font><font color="Red"><b>[Best Paper Honorable Mention]</b></font><br /> 
-        [ <a href='https://arxiv.org/abs/2310.12848'>PDF (Conference Version)</a> ]
-        [ <a href='https://link.springer.com/article/10.1007/s11263-024-02150-3'>PDF (Journal Version)</a> ]
-        [ <a href='https://github.com/XrKang/NeSSR'>Code</a> ]
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-
-    <!-- ECCVW2022
-    <div class="paper" id="ECCVW2022"><img class="paper" src="papers/2022-NeSR.png" />
-      <div>
-        <a><b>Continuous Spectral Reconstruction from RGB Images via Implicit Neural Representation
-</b></a><br />
-         Ruikang Xu, <u><b style="color:darkred">Mingde Yao</b></u>, Chang Chen, Lizhi Wang, and Zhiwei Xiong.<br />
-        <i>ECCV <font color="Gray"> Mobile Intelligent Photography & Imaging
-Workshop</em></font> <b>
-            <font color="DarkRed">(ECCVW)</font>
-          </b>, 2022 </i><br /> 
-        </font><font color="Red"><b>[Best Paper Honorable Mention]</b></font><br /> 
-        [ <a href='https://arxiv.org/pdf/2112.13003.pdf'>PDF</a> ]
-        [ <a href='https://github.com/XrKang/NeSR'>Code</a> ]
-        <br />
-      </div>
-      <div class="spanner"></div>
-    </div> -->
-
-
-  <!-- OE2019 -->
-    <div class="paper" id="OE2019"><img class="paper" src="papers/2022-OE19.png" />
-      <div>
-        <a><b>Spectral-depth imaging with deep learning based reconstruction
-</b></a><br />
-         <u><b style="color:darkred">Mingde Yao</b></u>,  Zhiwei Xiong, Lizhi Wang, Dong Liu, and Xuejin Chen.<br />
-        <i>Optics Express  <b>
-            <font color="DarkRed">(OE)</font>
-          </b>, 2019 </i><br /> 
-        [ <a href='https://opg.optica.org/oe/fulltext.cfm?uri=oe-27-26-38312'>PDF</a> ]
-      </div>
-      <div class="spanner"></div>
-    </div>
-
-
-
-      </div>
-    </div>
-  </div>
-  <div id="pub-date-view"></div>
-</div>
-</div>
-
-
-
-<div style="clear: both;">
-<div class="section">
-<h2 id="awards-title">Awards</h2>
-<div class="paper">
-<ul>
-<!-- <li>The NTIRE Perceptual Extreme Super-Resolution Challenge on CVPR'20: Won 1st in SSIM, 2nd in PSNR, and 11th in LPIPS.</li> -->
-<!-- <li><font color="Red"><b>National Scholarship</b></font> awarded by the Ministry of Education, 2015</li>
-<li><font color="Red"><b>Outstanding Graduates</b></font> awarded by the Province Government, 2017</li> -->
-<li id="award-1"><font color="Red"><b>Winner</b></font> of Bokeh Effect Synthesis in ICCV AIM Challenge, 2019 </li>
-<li id="award-2"><font color="Blue"><b>Runner-Up</b></font> of Burst Super-Resolution in CVPR NTIRE Challenge, 2022</li>
-<li id="award-3"><font color="Blue"><b>Second runner-up</b></font> of Atmospheric Turbulence Mitigation in CVPR UG+ Challenge, 2022</li>
-<!-- <li><font color="DarkRed"><b>ICCV Doctoral Consortium</b></font>, 2023</li> -->
-
-
-
-</ul>
-<div class="spanner"></div>
-</div>
-</div>
-</div>
-
-
-
-
-
-
-  
-<div style="clear: both;">
-<div class="section"><h2 id="activities-title">Academic Activities</h2>
-<div class="paper">
-<h3 id="reviewer-title">Reviewer</h3>
-<li id="reviewer-list">T-PAMI, IJCV, T-NNLS, T-IP, T-MM, T-CSVT, CVPR, ICCV, ECCV, NeurIPS, ICLR, ICML, AISTATS, AAAI, ACMMM, IJCAI, ICME, <i>etc.</i> </li>
-<h3 id="guest-editor-title">Guest Editor</h3>
-<li id="guest-editor-text">Special Issue on 
-    <a href="https://www.sciencedirect.com/special-issue/322677/foundation-models-and-prompting-for-visual-tasks-in-harsh-conditions" style="color:black;">
-      "Foundation Models and Prompting for Visual Tasks in Harsh Conditions"
-    </a>
-  in Pattern Recognition.</li>
-
-<!-- <h3>Member of IEEE, ACM, AAAI and CVF</h3> -->
-
-</div>
-</div>
-</div>  
-
-<!-- 
-<div style="clear: both;">
-  <div class="section">
-    <h2>Current/Past Mentoring</h2>
-    <div class="paper">
-      <a href=''>Yuxiang Zhao</a> (Peking University),
-
-    </div>
-  </div>
-</div>
-
-<div style="clear: both;">
-<div class="section"><h2>Collaborators & Friends</h2>
-<div class="paper">
-<a href=''>Chang Liu</a> (Tsinghua University),
- -->
-
-
-
-
-
-</div>
-</div>
-</div>
-
-
-<div style="clear:both;">
-<p align="right"><font id="last-updated-text" size="5">Last Updated in July, 2026</font></p>
-<p align="right"><font id="published-with-text" size="5">Published with <a href='https://pages.github.com/'>GitHub Pages</a></font></p>
-</div>
-
-<hr>
-<div id="clustrmaps-widget"></div>
-<script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=300&t=tt&d=Oiyd_ZsSxaiYwrp_EYx0zILMmpUPf8-9re9sJssfxww&co=2d78ad&cmo=3acc3a&cmn=ff5353&ct=ffffff'></script>
-
-<script>
-  (function () {
-    var groups = document.querySelectorAll('.pub-group');
-    var allButton = document.getElementById('pub-toggle-all');
-    var topicView = document.getElementById('pub-topic-view');
-    var dateView = document.getElementById('pub-date-view');
-    var dateLink = document.getElementById('pub-view-date');
-    var topicLink = document.getElementById('pub-view-topic');
-    var langToggle = document.getElementById('lang-toggle');
-    var STORAGE_KEY = 'mdyao_pub_groups_collapsed';
-    var VIEW_KEY = 'mdyao_pub_view_mode';
-    var LANG_KEY = 'mdyao_site_lang';
-    var currentLang = 'en';
-
-    var i18n = {
-      en: {
-        navHome: 'Home',
-        navResearch: 'Research',
-        navNews: 'News',
-        navPapers: 'Papers',
-        navContact: 'Contact',
-        langToggle: '中文',
-        aboutTitle: 'About Me',
-        aboutIntro: 'Currently, I am a Postdoctoral Researcher at Multimedia Laboratory (MMLab), <a href="https://www.cuhk.edu.hk/">The Chinese University of Hong Kong (CUHK)</a>, advised by Prof. <a href="https://tianfan.info/">Tianfan Xue</a>, Prof. <a href="https://www.gujinwei.org/">Jinwei Gu</a> and Prof. <a href="https://www.ee.cuhk.edu.hk/~hsli/">Hongsheng Li</a>. Before that, I obtained my Ph.D. degree from <a href="http://en.ustc.edu.cn/">University of Science and Technology of China (USTC)</a> in 2023, advised by Prof. <a href="http://staff.ustc.edu.cn/~zwxiong/">Zhiwei Xiong</a>. I obtained my B. Eng. degree in the Department of Automation (Lang Shijun Honors Class) from Northeastern University, China, in 2018.',
-        aboutResearch: 'My research interests broadly lie in the areas of <i><strong style="color:Brown;">Agentic AI</strong></i>, <i><strong style="color:Brown;">deep generative models</strong></i>, and <i><strong style="color:Brown;">vision foundation models</strong></i> for imaging and editing—including camera ISPs, robust enhancement, and related pipelines—alongside general computer vision and machine learning.',
-        aboutCollab: '<strong style="font-size:16px; color:DarkBlue;">I am always open to collaborations and discussions!</strong> If you are interested in my research or have any ideas to share, feel free to <a href="mailto:mingdeyao@foxmail.com" style="color:Brown;"><i class="fas fa-envelope" style="margin-right: 5px;"></i>reach out</a>.',
-        updatesTitle: 'Updates',
-        newsTag: 'New',
-        newsItem1: 'One paper for <a href="https://arxiv.org/abs/2603.28049" style="color:Brown;"><strong><i><u>Drift-AR</u></i></strong></a> is accepted as <strong><a href="https://eccv.ecva.net/" style="color:DarkRed;">ECCV 2026 Oral.</a></strong>',
-        newsItem2: 'One paper for <a href="https://mdyao.github.io/PhotoAgent/" style="color:Brown;"><strong><i><u>PhotoAgent</u></i></strong></a> is accepted as <strong><a href="https://icml.cc/" style="color:DarkRed;">ICML 2026 Oral.</a></strong>',
-        newsItem3: 'Two papers are accepted to <strong><a href="https://cvpr.thecvf.com/" style="color:DarkRed;">CVPR 2026.</a></strong>',
-        newsItem4: 'Two papers are accepted to <strong><a href="https://iclr.cc/" style="color:DarkRed;">ICLR 2026.</a></strong>',
-        newsItem5: 'One paper is accepted to <strong><a href="https://neurips.cc/" style="color:DarkRed;">NeurIPS 2025.</a></strong>',
-        newsItem6: 'One paper is accepted by <strong><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=83/" style="color:DarkRed;">T-IP.</a></strong>',
-        newsItem7: 'One paper is accepted to <strong><a href="https://iccv.thecvf.com/" style="color:DarkRed;">ICCV 2025.</a></strong>',
-        newsItem8: 'One paper is accepted by <strong><a href="https://www.sciencedirect.com/journal/information-fusion/" style="color:DarkRed;">Information Fusion.</a></strong>',
-        newsItem9: 'One paper for <a href="https://mdyao.github.io/PolarFree/" style="color:Brown;"><strong><i><u>Polarization-based Reflection-Free Imaging</u></i></strong></a> is accepted to <strong><a href="https://cvpr.thecvf.com/" style="color:DarkRed;">CVPR 2025</a></strong>.',
-        pubTitle: 'Selected Publications',
-        fullList: 'Full List',
-        viewByDate: 'show all by date',
-        viewByTopic: 'show all by topic',
-        groupAgentic: 'Agentic & Generative AI',
-        groupPhoto: 'Vision Foundation Models & Restoration',
-        group3d: 'Multimodal Visual Modeling',
-        descPhotoAgent: 'An <b style="color:#b00;">autonomous photo editing agent</b> that performs multi-step aesthetic planning and refinement to transform images with minimal user input.',
-        descDriftAR: 'Entropy-unified acceleration for AR–Diffusion hybrids enabling <b style="color:#b00;">genuine 1-NFE</b> decoding with <b style="color:#b00;">3.8–5.5× speedup</b> while matching or surpassing original quality.',
-        descGCPO: 'A token-critical <b style="color:#b00;">RLVR</b> method for autoregressive image generation that selects <b style="color:#b00;">key tokens (30%)</b> for optimization, outperforming full-token baselines.',
-        descInstantRetouch: 'A one-step bilateral grid retouching model delivering <b style="color:#b00;">70–900× speedup</b>, eliminating content drift, and preserving high-fidelity edits.',
-        descHDR: 'Breaks HDR generation into <b style="color:#b00;">SDR + gain map</b>, unlocking high-quality HDR synthesis without any HDR data or encoders.',
-        descRealtimeVFI: 'Realtime video frame interpolation using one-step diffusion sampling — achieves <b style="color:#b00;">real-time 17 FPS</b> at 1024×576 with up to <b style="color:#b00;">44× acceleration</b> over Wan by modeling motion with one-step diffusion.',
-        descARVFI: '<b style="color:#b00;">First</b> autoregressive diffusion for VFI — <b style="color:#b00;">3× faster</b> than Wan, with better motion quality.',
-        descPolarFree: '<b style="color:#b00;">First</b> polarization+RGB reflection removal framework, built on a <b style="color:#b00;">6.5K dataset (8× larger)</b>, delivering markedly cleaner, sharper images beyond prior methods.',
-        descUniISP: 'A <b style="color:#b00;">unified, device-aware neural ISP</b> that learns forward and inverse pipelines across cameras, achieving <b style="color:#b00;">+2.4 dB / +1.5 dB PSNR</b> gains while enabling <b style="color:#b00;">cross-camera generalization</b> and new applications.',
-        descNDRRestore: 'An all-in-one image restoration framework that learns a unified neural degradation representation, enabling a single model to robustly handle diverse real-world corruptions with strong generalization and high-fidelity reconstruction.',
-        descCSN: 'An illumination-robust image enhancement method that selectively normalizes lightness-sensitive channels, enabling strong generalization across unseen lighting conditions without retraining.',
-        descBiTNet: 'A cross-domain video translation framework for SDR↔HDR conversion that jointly handles resolution upscaling and dynamic range expansion with high fidelity and consistency.',
-        descIDR: 'An all-in-one image restoration framework that decomposes complex degradations into composable "ingredients," enabling flexible and accurate recovery under diverse real-world corruptions.',
-        descZeDuSR: 'A zero-shot super-resolution method that leverages dual-lens image pairs to learn image-specific priors, achieving high-quality reconstruction without external training data.',
-        descInteractiveDenoise: 'An interactive self-supervised denoising approach that removes noise without clean targets while enabling user-guided control for adaptive and content-aware restoration.',
-        awardsTitle: 'Awards',
-        award1: '<font color="Red"><b>Winner</b></font> of Bokeh Effect Synthesis in ICCV AIM Challenge, 2019',
-        award2: '<font color="Blue"><b>Runner-Up</b></font> of Burst Super-Resolution in CVPR NTIRE Challenge, 2022',
-        award3: '<font color="Blue"><b>Second runner-up</b></font> of Atmospheric Turbulence Mitigation in CVPR UG+ Challenge, 2022',
-        activitiesTitle: 'Academic Activities',
-        reviewerTitle: 'Reviewer',
-        reviewerList: 'T-PAMI, IJCV, T-NNLS, T-IP, T-MM, T-CSVT, CVPR, ICCV, ECCV, NeurIPS, ICLR, ICML, AISTATS, AAAI, ACMMM, IJCAI, ICME, <i>etc.</i>',
-        guestEditorTitle: 'Guest Editor',
-        guestEditorText: 'Special Issue on <a href="https://www.sciencedirect.com/special-issue/322677/foundation-models-and-prompting-for-visual-tasks-in-harsh-conditions" style="color:black;">"Foundation Models and Prompting for Visual Tasks in Harsh Conditions"</a> in Pattern Recognition.',
-        lastUpdated: 'Last Updated in July, 2026',
-        publishedWith: 'Published with <a href="https://pages.github.com/">GitHub Pages</a>',
-        collapse: 'Collapse',
-        expand: 'Expand',
-        collapseAll: 'Collapse All',
-        expandAll: 'Expand All'
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mingde Yao (姚明德) — AI Researcher | Planning, Fast Generation, RL & Physical Sensing</title>
+  <meta name="description" content="Mingde Yao (姚明德) is a Postdoctoral Researcher at CUHK MMLab and ICLR Area Chair working on agentic planning, human-AI interaction, real-time generative models (1-NFE diffusion and autoregressive decoding), RLVR post-training, multimodal efficiency, spacetime synthesis, and physical-world computational photography. ICML 2026 Oral (Top 0.7%) and ECCV 2026 Oral." />
+  <meta name="keywords" content="Mingde Yao, 姚明德, AI Researcher, Postdoctoral Researcher, CUHK MMLab, USTC, ICLR Area Chair, ICML Oral, ECCV Oral, Agentic AI, Visual Agents, Planning, Human-AI Interaction, Interactive AI, Physical AI, Physical World Understanding, World Models, 4D View Synthesis, Spacetime Synthesis, Generative Models, Visual Generation, Diffusion Models, Autoregressive Image Generation, Hybrid Autoregressive-Diffusion, 1-NFE, One-Step Diffusion, Model Distillation, Distribution Matching, Inference Efficiency, Real-Time Video Generation, Video Frame Interpolation, Video Super-Resolution, Post-Training, Reinforcement Learning, RLVR, Group Policy Optimization, Test-Time Compute, Test-Time Steering, Multimodal Foundation Models, Multimodal LLMs, MLLM, Vision-Language Models, VLM, Visual Token Pruning, Multi-Turn Image Editing, Instruction-Guided Editing, 3D Gaussian Splatting, Physical Sensing, Computational Photography, Polarization Imaging, Neural ISP, HDR Imaging, Image Restoration, PhotoAgent, Drift-AR, GCPO, TailSteer, FlashVSR+, AnySpaceTime, InstantRetouch, PolarFree, NopeRoomGS" />
+  <meta name="author" content="Mingde Yao (姚明德)" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://mdyao.github.io/" />
+  <link rel="alternate" type="text/plain" title="Plain-text profile" href="https://mdyao.github.io/llms.txt" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Mingde Yao (姚明德) — Postdoctoral Researcher, CUHK MMLab" />
+  <meta property="og:description" content="Building AI that understands and interacts with the physical world: agentic planning, fast generative modeling & RLVR post-training, and physical sensing. ICLR Area Chair, ICML 2026 Oral (Top 0.7%), ECCV 2026 Oral." />
+  <meta property="og:url" content="https://mdyao.github.io/" />
+  <meta property="og:image" content="https://mdyao.github.io/fuji/mdyao_fuji.webp" />
+  <meta property="profile:first_name" content="Mingde" />
+  <meta property="profile:last_name" content="Yao" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Mingde Yao (姚明德) — CUHK MMLab" />
+  <meta name="twitter:description" content="AI researcher working on agentic planning, interactive AI, 1-NFE visual generation, RLVR post-training, and physical-world perception. ICLR Area Chair · ICML & ECCV 2026 Oral." />
+  <meta name="twitter:image" content="https://mdyao.github.io/fuji/mdyao_fuji.webp" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://mdyao.github.io/#website",
+        "url": "https://mdyao.github.io/",
+        "name": "Mingde Yao (姚明德)",
+        "inLanguage": "en"
       },
-      zh: {
-        navHome: '首页',
-        navResearch: '研究',
-        navNews: '动态',
-        navPapers: '论文',
-        navContact: '联系',
-        langToggle: 'EN',
-        aboutTitle: '个人简介',
-        aboutIntro: '目前，我在<a href="https://www.cuhk.edu.hk/">香港中文大学（CUHK）</a>多媒体实验室（MMLab）担任博士后研究员，合作导师为<a href="https://tianfan.info/">薛天帆</a>教授、<a href="https://www.gujinwei.org/">顾金伟</a>教授和<a href="https://www.ee.cuhk.edu.hk/~hsli/">李鸿升</a>教授。此前，我于 2023 年在<a href="http://en.ustc.edu.cn/">中国科学技术大学（USTC）</a>获得博士学位，导师为<a href="http://staff.ustc.edu.cn/~zwxiong/">熊志伟</a>教授。我于 2018 年在东北大学自动化专业（郎世俊荣誉班）获得工学学士学位。',
-        aboutResearch: '我的研究兴趣主要包括<i><strong style="color:Brown;">智能体 AI（Agentic AI）</strong></i>、<i><strong style="color:Brown;">深度生成模型</strong></i>，以及面向成像与编辑的<i><strong style="color:Brown;">视觉基础模型</strong></i>（含相机 ISP、稳健增强及相关管线），以及更广泛的计算机视觉与机器学习方向。',
-        aboutCollab: '<strong style="font-size:16px; color:DarkBlue;">欢迎学术交流与合作！</strong> 如果你对我的研究感兴趣，或有想法想讨论，欢迎随时<a href="mailto:mingdeyao@foxmail.com" style="color:Brown;"><i class="fas fa-envelope" style="margin-right: 5px;"></i>邮件联系</a>。',
-        updatesTitle: '最新动态',
-        newsTag: '新',
-        newsItem1: '关于 <a href="https://arxiv.org/abs/2603.28049" style="color:Brown;"><strong><i><u>Drift-AR</u></i></strong></a> 的论文被 <strong><a href="https://eccv.ecva.net/" style="color:DarkRed;">ECCV 2026 Oral</a></strong> 接收。',
-        newsItem2: '关于 <a href="https://mdyao.github.io/PhotoAgent/" style="color:Brown;"><strong><i><u>PhotoAgent</u></i></strong></a> 的论文被 <strong><a href="https://icml.cc/" style="color:DarkRed;">ICML 2026 Oral</a></strong> 接收。',
-        newsItem3: '两篇论文被 <strong><a href="https://cvpr.thecvf.com/" style="color:DarkRed;">CVPR 2026</a></strong> 接收。',
-        newsItem4: '两篇论文被 <strong><a href="https://iclr.cc/" style="color:DarkRed;">ICLR 2026</a></strong> 接收。',
-        newsItem5: '一篇论文被 <strong><a href="https://neurips.cc/" style="color:DarkRed;">NeurIPS 2025</a></strong> 接收。',
-        newsItem6: '一篇论文被 <strong><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=83/" style="color:DarkRed;">T-IP</a></strong> 接收。',
-        newsItem7: '一篇论文被 <strong><a href="https://iccv.thecvf.com/" style="color:DarkRed;">ICCV 2025</a></strong> 接收。',
-        newsItem8: '一篇论文被 <strong><a href="https://www.sciencedirect.com/journal/information-fusion/" style="color:DarkRed;">Information Fusion</a></strong> 接收。',
-        newsItem9: '关于 <a href="https://mdyao.github.io/PolarFree/" style="color:Brown;"><strong><i><u>Polarization-based Reflection-Free Imaging</u></i></strong></a> 的论文被 <strong><a href="https://cvpr.thecvf.com/" style="color:DarkRed;">CVPR 2025</a></strong> 接收。',
-        pubTitle: '代表性论文',
-        fullList: '完整列表',
-        viewByDate: '按年份查看',
-        viewByTopic: '按主题查看',
-        groupAgentic: '智能体与生成式 AI',
-        groupPhoto: '视觉基础模型与图像复原',
-        group3d: '多模态视觉建模',
-        descPhotoAgent: '一个<b style="color:#b00;">自主照片编辑智能体</b>，可进行多步美学规划与细化，在最少用户输入下完成图像风格化编辑。',
-        descDriftAR: '面向 AR–Diffusion 混合生成的熵统一加速框架，实现真正的 <b style="color:#b00;">1-NFE</b> 解码，带来 <b style="color:#b00;">3.8–5.5× 加速</b>，并保持或超越原始质量。',
-        descGCPO: '一种面向自回归图像生成的关键 token <b style="color:#b00;">RLVR</b> 优化方法，仅选择<b style="color:#b00;">30% 关键 token</b>进行训练，性能优于全 token 基线。',
-        descInstantRetouch: '一种单步双边网格修图模型，实现<b style="color:#b00;">70–900× 加速</b>，避免内容漂移，并保持高保真编辑效果。',
-        descHDR: '将 HDR 生成分解为 <b style="color:#b00;">SDR + 增益图</b>，无需 HDR 数据或 HDR 编码器即可实现高质量 HDR 合成。',
-        descRealtimeVFI: '采用单步扩散采样实现实时插帧：在 1024×576 分辨率下达到<b style="color:#b00;">17 FPS 实时速度</b>，相对 Wan 最多可提速<b style="color:#b00;">44×</b>。',
-        descARVFI: '用于视频插帧的<b style="color:#b00;">首个</b>自回归扩散方法，相比 Wan <b style="color:#b00;">快 3×</b> 且运动质量更好。',
-        descPolarFree: '<b style="color:#b00;">首个</b>融合偏振与 RGB 的去反射框架，基于<b style="color:#b00;">6.5K 数据集（约 8× 更大）</b>，可获得更干净、更清晰的结果。',
-        descUniISP: '一个<b style="color:#b00;">统一且设备感知的神经 ISP</b>，可学习跨相机前向/逆向流程，在保证跨设备泛化的同时带来<b style="color:#b00;">+2.4 dB / +1.5 dB PSNR</b>提升。',
-        descNDRRestore: '一种一体化图像复原框架，通过学习统一的神经退化表征，使单一模型即可稳健处理多种真实退化，并实现良好泛化与高保真重建。',
-        descCSN: '一种对光照变化鲁棒的图像增强方法，通过选择性归一化对亮度敏感的通道，在无需重新训练的情况下也能泛化到未见光照场景。',
-        descBiTNet: '一种面向 SDR↔HDR 转换的跨域视频翻译框架，可联合处理分辨率提升与动态范围扩展，同时保持高保真与时序一致性。',
-        descIDR: '一种一体化图像复原框架，将复杂退化分解为可组合的“ingredients”，从而在多种真实退化下实现灵活且准确的恢复。',
-        descZeDuSR: '一种零样本超分辨率方法，利用双镜头图像对学习图像特定先验，无需外部训练数据即可实现高质量重建。',
-        descInteractiveDenoise: '一种交互式自监督去噪方法，在没有干净监督目标的条件下去除噪声，并支持用户引导控制，实现自适应、内容感知的复原。',
-        awardsTitle: '获奖情况',
-        award1: '在 ICCV AIM Challenge 的 Bokeh Effect Synthesis 赛道获得 <font color="Red"><b>冠军</b></font>（2019）',
-        award2: '在 CVPR NTIRE Challenge 的 Burst Super-Resolution 赛道获得 <font color="Blue"><b>亚军</b></font>（2022）',
-        award3: '在 CVPR UG+ Challenge 的 Atmospheric Turbulence Mitigation 赛道获得 <font color="Blue"><b>季军</b></font>（2022）',
-        activitiesTitle: '学术服务',
-        reviewerTitle: '审稿期刊/会议',
-        reviewerList: 'T-PAMI, IJCV, T-NNLS, T-IP, T-MM, T-CSVT, CVPR, ICCV, ECCV, NeurIPS, ICLR, ICML, AISTATS, AAAI, ACMMM, IJCAI, ICME 等。',
-        guestEditorTitle: '客座编辑',
-        guestEditorText: '担任 Pattern Recognition 专刊 <a href="https://www.sciencedirect.com/special-issue/322677/foundation-models-and-prompting-for-visual-tasks-in-harsh-conditions" style="color:black;">"Foundation Models and Prompting for Visual Tasks in Harsh Conditions"</a> 客座编辑。',
-        lastUpdated: '最后更新：2026 年 7 月',
-        publishedWith: '基于 <a href="https://pages.github.com/">GitHub Pages</a> 发布',
-        collapse: '收起',
-        expand: '展开',
-        collapseAll: '全部收起',
-        expandAll: '全部展开'
+      {
+        "@type": "ProfilePage",
+        "@id": "https://mdyao.github.io/#profilepage",
+        "url": "https://mdyao.github.io/",
+        "name": "Mingde Yao (姚明德) — Research Homepage",
+        "isPartOf": { "@id": "https://mdyao.github.io/#website" },
+        "mainEntity": { "@id": "https://mdyao.github.io/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://mdyao.github.io/#person",
+        "name": "Mingde Yao",
+        "alternateName": ["姚明德", "Yao Mingde", "M. Yao"],
+        "url": "https://mdyao.github.io/",
+        "image": "https://mdyao.github.io/fuji/mdyao_fuji.webp",
+        "email": "mailto:mingdeyao@foxmail.com",
+        "jobTitle": "Postdoctoral Researcher",
+        "description": "Postdoctoral Researcher at CUHK MMLab (hosted by Tianfan Xue, Jinwei Gu, and Hongsheng Li) and Ph.D. from USTC (2023, supervised by Zhiwei Xiong). ICLR Area Chair, Pattern Recognition Guest Editor, ICML 2026 Oral (Top 0.7%), and ECCV 2026 Oral. Research spans agentic planning and human-AI interaction, real-time generative modeling (1-NFE diffusion, hybrid autoregressive-diffusion decoding, video synthesis), RLVR post-training, multimodal LLM token efficiency, spacetime view synthesis, and physical-world computational photography.",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "Multimedia Laboratory (MMLab), The Chinese University of Hong Kong (CUHK)",
+          "url": "https://www.cuhk.edu.hk/"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Science and Technology of China (USTC)",
+          "url": "http://en.ustc.edu.cn/"
+        },
+        "sameAs": [
+          "https://scholar.google.com/citations?user=fsE3MzwAAAAJ&hl=en",
+          "https://github.com/mdyao",
+          "https://www.zhihu.com/people/you-men-de"
+        ],
+        "award": [
+          "ICML 2026 Oral (Top 0.7%) — PhotoAgent",
+          "ECCV 2026 Oral — Drift-AR",
+          "ICLR Area Chair",
+          "Guest Editor, Pattern Recognition",
+          "ECCVW MIPI 2022 Best Paper Honorable Mention — NeSSR"
+        ],
+        "knowsAbout": [
+          "Agentic AI",
+          "Multi-Step Planning",
+          "Visual Agents",
+          "Human-AI Interaction",
+          "Interactive AI",
+          "Steerable Generative AI",
+          "Physical World Understanding",
+          "Physical AI",
+          "World Models",
+          "4D Spacetime Novel View Synthesis",
+          "Generative Models",
+          "Visual Generation",
+          "Diffusion Models",
+          "Autoregressive Image Generation",
+          "Hybrid Autoregressive-Diffusion Models",
+          "1-NFE Generation",
+          "One-Step Diffusion Distillation",
+          "Distribution Matching",
+          "Video Generation",
+          "Real-Time Video Generation",
+          "Video Frame Interpolation",
+          "Video Super-Resolution",
+          "Post-Training",
+          "Reinforcement Learning from Verifiable Rewards (RLVR)",
+          "Group Policy Optimization",
+          "Reward-Aligned Distribution Matching",
+          "Inference Efficiency",
+          "Test-Time Compute",
+          "Test-Time Steering",
+          "Multimodal Foundation Models",
+          "Multimodal Large Language Models (MLLMs)",
+          "Vision-Language Models (VLMs)",
+          "Visual Token Pruning",
+          "Multi-Turn Image Editing",
+          "Instruction-Guided Image Editing",
+          "3D Gaussian Splatting",
+          "Physical Sensing",
+          "Computational Photography",
+          "Polarization Imaging",
+          "Neural Camera ISP",
+          "High Dynamic Range (HDR) Imaging",
+          "Spectral Reconstruction",
+          "Image Restoration",
+          "Computer Vision",
+          "Machine Learning"
+        ]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "PhotoAgent: Agentic Photo Editing with Exploratory Visual Aesthetic Planning",
+        "author": { "@id": "https://mdyao.github.io/#person" },
+        "datePublished": "2026",
+        "isPartOf": { "@type": "CreativeWork", "name": "ICML 2026 (Oral, Top 0.7%)" },
+        "description": "Agentic exploratory visual planning that explores alternatives and plans a sequence of edits from sparse user input.",
+        "url": "https://mdyao.github.io/PhotoAgent/",
+        "sameAs": "https://arxiv.org/pdf/2602.22809"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "Drift-AR: Single-Step Visual Autoregressive Generation via Anti-Symmetric Drifting",
+        "author": { "@id": "https://mdyao.github.io/#person" },
+        "datePublished": "2026",
+        "isPartOf": { "@type": "CreativeWork", "name": "ECCV 2026 (Oral)" },
+        "description": "Compresses hybrid autoregressive-diffusion decoding to 1-NFE via anti-symmetric drifting for a 3.8-5.5x speedup.",
+        "url": "https://arxiv.org/abs/2603.28049"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "GCPO: Group Critical-token Policy Optimization for Autoregressive Image Generation",
+        "author": { "@id": "https://mdyao.github.io/#person" },
+        "datePublished": "2026",
+        "isPartOf": { "@type": "CreativeWork", "name": "ICLR 2026" },
+        "description": "RLVR post-training focused on the 30% most critical visual tokens in autoregressive image generation.",
+        "url": "https://arxiv.org/pdf/2509.22485"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "InstantRetouch: Efficient and High-Fidelity Instruction-Guided Image Retouching with Bilateral Space",
+        "author": { "@id": "https://mdyao.github.io/#person" },
+        "datePublished": "2026",
+        "isPartOf": { "@type": "CreativeWork", "name": "CVPR 2026" },
+        "description": "One-step bilateral grid prediction for instruction-guided image retouching with 70-900x speedup and no content drift.",
+        "url": "https://gnwekge78707.github.io/instantRetouch/"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "Realtime Video Frame Interpolation using One-Step Diffusion Sampling",
+        "author": { "@id": "https://mdyao.github.io/#person" },
+        "datePublished": "2026",
+        "isPartOf": { "@type": "CreativeWork", "name": "ICLR 2026" },
+        "description": "One-step diffusion video frame interpolation running at 17 FPS (1024x576), up to 44x faster than Wan.",
+        "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026realtime.pdf"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "Bi-directional Autoregressive Diffusion for Large Complex Motion Interpolation",
+        "author": { "@id": "https://mdyao.github.io/#person" },
+        "datePublished": "2026",
+        "isPartOf": { "@type": "CreativeWork", "name": "CVPR 2026" },
+        "description": "Bi-directional autoregressive diffusion for large-motion video interpolation running 3x faster than Wan.",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Bi-directional_Autoregressive_Diffusion_for_Large_Complex_Motion_Interpolation_CVPR_2026_paper.html"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "TailSteer: Trajectory-Tail Steering for Drift-Resistant Multi-turn Image Editing",
+        "author": { "@id": "https://mdyao.github.io/#person" },
+        "datePublished": "2026",
+        "isPartOf": { "@type": "CreativeWork", "name": "arXiv 2026" },
+        "description": "Inference-time trajectory-tail steering preventing cumulative drift across multi-turn interactive image editing without retraining.",
+        "url": "https://lyricccco.github.io/tailsteer/"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "FlashVSR+: Efficient Video Super-Resolution via Hybrid Attention and Reward-Yield Distribution Matching",
+        "author": { "@id": "https://mdyao.github.io/#person" },
+        "datePublished": "2026",
+        "isPartOf": { "@type": "CreativeWork", "name": "arXiv 2026" },
+        "description": "High-resolution one-step diffusion video super-resolution with hybrid attention and reward-aligned distribution matching.",
+        "url": "https://arxiv.org/abs/2610.17552"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "AnySpaceTime: Feed-Forward Spacetime Novel View Synthesis from Arbitrary Observations",
+        "author": { "@id": "https://mdyao.github.io/#person" },
+        "datePublished": "2026",
+        "isPartOf": { "@type": "CreativeWork", "name": "arXiv 2026" },
+        "description": "Unified feed-forward framework rendering dynamic scenes at arbitrary viewpoints and timestamps from arbitrary unposed or sparse observations.",
+        "url": "https://robotpeak.github.io/AnySpaceTime/"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "StepPrune: Adaptive Sequential Visual Token Selection across Multimodal Large Language Models",
+        "author": { "@id": "https://mdyao.github.io/#person" },
+        "datePublished": "2026",
+        "isPartOf": { "@type": "CreativeWork", "name": "arXiv 2026" },
+        "description": "Sequential visual token selection in MLLMs to avoid redundant token retention.",
+        "url": "https://arxiv.org/abs/2609.13804"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "DiffPrune: Differentiable Information Throttling for Token Pruning in Vision-Language Models",
+        "author": { "@id": "https://mdyao.github.io/#person" },
+        "datePublished": "2026",
+        "isPartOf": { "@type": "CreativeWork", "name": "arXiv 2026" },
+        "description": "Continuous differentiable information throttling for efficient visual token reduction in VLMs.",
+        "url": "https://arxiv.org/abs/2608.01985"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "PolarFree: Polarization-based Reflection-Free Imaging",
+        "author": { "@id": "https://mdyao.github.io/#person" },
+        "datePublished": "2025",
+        "isPartOf": { "@type": "CreativeWork", "name": "CVPR 2025" },
+        "description": "Combines RGB with polarization measurements for reflection-free imaging and introduces the 6.5K PolaRGB dataset.",
+        "url": "https://mdyao.github.io/PolarFree/"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "NopeRoomGS: Indoor 3D Gaussian Splatting Optimization without Camera Pose Input",
+        "author": { "@id": "https://mdyao.github.io/#person" },
+        "datePublished": "2025",
+        "isPartOf": { "@type": "CreativeWork", "name": "NeurIPS 2025" },
+        "description": "Pose-free indoor 3D Gaussian Splatting optimization without SfM under textureless surfaces and abrupt camera motion."
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "GM-Diffusion: HDR Image Generation via Gain Map Decomposed Diffusion",
+        "author": { "@id": "https://mdyao.github.io/#person" },
+        "datePublished": "2025",
+        "isPartOf": { "@type": "CreativeWork", "name": "ICCV 2025" },
+        "description": "Decomposes HDR synthesis into SDR and gain map, enabling HDR diffusion generation without HDR training data.",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Guan_HDR_Image_Generation_via_Gain_Map_Decomposed_Diffusion_ICCV_2025_paper.pdf"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "Uni-ISP: Unifying the Learning of ISPs from Multiple Cameras",
+        "author": { "@id": "https://mdyao.github.io/#person" },
+        "datePublished": "2025",
+        "isPartOf": { "@type": "CreativeWork", "name": "IEEE Transactions on Image Processing (T-IP) 2025" },
+        "description": "Device-aware neural ISP jointly learning forward and inverse imaging pipelines across cameras.",
+        "url": "https://lg-li.github.io/project/uni-isp"
       }
-    };
+    ]
+  }
+  </script>
+  <link rel="preload" as="image" href="./fuji/mdyao_fuji.webp" fetchpriority="high" />
+  <link rel="preload" as="image" href="papers/2026-photoagent-input.webp" fetchpriority="high" />
+  <link rel="preload" as="image" href="papers/2026-DriftAR.webp" />
+  <link rel="stylesheet" href="./style.css?v=202607g" />
+</head>
+<body id="top">
+  <div class="page">
+    <!-- Hero -->
+    <header class="hero" id="hero"></header>
 
-    function t(key) {
-      var langPack = i18n[currentLang] || i18n.en;
-      return langPack[key] || i18n.en[key] || '';
-    }
+    <!-- Updates -->
+    <section class="section section-updates" aria-labelledby="updates">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <h2 class="section-title" id="updates">Updates</h2>
+        </div>
+      </div>
+      <ul class="news-list" id="news-list"></ul>
+      <button type="button" class="news-toggle" id="news-toggle" aria-expanded="false"></button>
+    </section>
 
-    function setHTML(id, value) {
-      var node = document.getElementById(id);
-      if (!node) return;
-      node.innerHTML = value;
-    }
+    <!-- Selected Research (Sorted by Year | By Topic) -->
+    <section class="section section-research" aria-labelledby="research">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <h2 class="section-title" id="research">Selected Research</h2>
+          <div class="pub-filters" role="group" aria-label="Publication view">
+            <button type="button" class="pill-btn active" id="btn-view-all" aria-pressed="true">Sorted by Year</button>
+            <button type="button" class="pill-btn" id="btn-view-topic" aria-pressed="false">By Topic</button>
+          </div>
+        </div>
+        <div class="section-tools">
+          <button type="button" class="text-btn" id="btn-collapse-all" hidden></button>
+          <a id="scholar-link" href="https://scholar.google.com/citations?user=fsE3MzwAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar ↗</a>
+        </div>
+      </div>
+      <div class="pub-note-bar" id="equal-note" hidden>
+        <span>* Equal contribution</span>
+      </div>
+      <div id="pub-container"></div>
+    </section>
 
-    function setText(id, value) {
-      var node = document.getElementById(id);
-      if (!node) return;
-      node.textContent = value;
-    }
+    <!-- Academic Service -->
+    <section class="section section-service" aria-labelledby="service">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <h2 class="section-title" id="service">Academic Service</h2>
+        </div>
+      </div>
+      <div class="service-list" id="service-list"></div>
+    </section>
 
-    function applyLanguage(lang) {
-      currentLang = (lang === 'zh') ? 'zh' : 'en';
-      document.documentElement.setAttribute('lang', currentLang === 'zh' ? 'zh-CN' : 'en');
+    <!-- Footer -->
+    <footer class="footer" id="footer"></footer>
 
-      setText('nav-home', t('navHome'));
-      setText('nav-research', t('navResearch'));
-      setText('nav-news', t('navNews'));
-      setText('nav-papers', t('navPapers'));
-      setText('nav-contact', t('navContact'));
-      setText('lang-toggle', t('langToggle'));
+    <noscript>
+      <h1>Mingde Yao (姚明德) — Postdoctoral Researcher, CUHK MMLab</h1>
+      <p>I aim to build AI that can both understand and interact with the physical world—making what it thinks intuitive for people to see and steer through language, visual rendering, or real-world actions. As we explore, it should think a few steps ahead and change course as quickly as we do.</p>
+      <p>Right now, I care most about three questions that don’t go away as models scale: how a system explores and plans when human intent is still taking shape, how learning can focus on the few decisions that actually change an outcome, and how to make action fast enough that latency stops shaping how people think. Earlier, I worked in computational photography—experience that still shapes how I ground visual models in the real world.</p>
+      <p>At CUHK MMLab, I am a postdoctoral researcher hosted by Tianfan Xue, Jinwei Gu, and Hongsheng Li. I received my Ph.D. from USTC in 2023, supervised by Zhiwei Xiong.</p>
+      <h2>Research Areas</h2>
+      <ul>
+        <li>Planning &amp; Interactive AI: PhotoAgent (ICML 2026 Oral, Top 0.7%), InstantRetouch (CVPR 2026), TailSteer (arXiv 2026), Interactive Self-Supervised Denoising (IEEE T-CSVT 2023).</li>
+        <li>Fast Generation, RL &amp; Efficiency: Drift-AR (ECCV 2026 Oral, 1-NFE visual autoregressive decoding), GCPO (ICLR 2026, critical-token RLVR post-training), Realtime VFI (ICLR 2026, one-step diffusion), Bi-directional AR Diffusion VFI (CVPR 2026), FlashVSR+ (arXiv 2026, reward-yield distribution matching), StepPrune &amp; DiffPrune (arXiv 2026, MLLM/VLM visual token pruning), GM-Diffusion (ICCV 2025), InfoScale (arXiv 2025), DSANet (ACM MM 2021).</li>
+        <li>Physical Sensing &amp; Computational Photography: AnySpaceTime (arXiv 2026), PolarFree (CVPR 2025, PolaRGB 6.5K dataset), NopeRoomGS (NeurIPS 2025), Uni-ISP (IEEE T-IP 2025), NDR-Restore (IEEE T-IP 2024), NeSSR (IJCV 2024, Best Paper Honorable Mention), DL-GS (ECCV 2024), Diffusion-Promoted HDR Video (ECCVW 2024), CSNorm (ICCV 2023), ZeDuSR (CVPR 2023), HDR-BiTNet (IEEE T-MM 2023), TCNorm (NeurIPS 2023), IDR (CVPR 2023), MGDN (ACM MM 2023), BAIR (CVPR 2022), STAN (ACM MM 2022), Spectral-Depth Imaging (Optics Express 2019).</li>
+      </ul>
+      <h2>Academic Service</h2>
+      <p>Area Chair: ICLR. Guest Editor: Pattern Recognition. Reviewer: NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, IEEE T-PAMI, IJCV, IEEE T-IP, IEEE T-MM, IEEE T-CSVT.</p>
+      <p>Links: <a href="https://scholar.google.com/citations?user=fsE3MzwAAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://github.com/mdyao">GitHub</a> · <a href="mailto:mingdeyao@foxmail.com">Email</a> · <a href="https://www.zhihu.com/people/you-men-de">Zhihu</a> · <a href="./llms.txt">Plain Text</a></p>
+    </noscript>
+  </div>
 
-      setText('about-title', t('aboutTitle'));
-      setHTML('about-intro', t('aboutIntro'));
-      setHTML('about-research', t('aboutResearch'));
-      setHTML('about-collab', t('aboutCollab'));
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">↑ Top</button>
 
-      setText('updates-title', t('updatesTitle'));
-      setText('news-tag-1', t('newsTag'));
-      setText('news-tag-2', t('newsTag'));
-      setText('news-tag-3', t('newsTag'));
-      setHTML('news-item-1', ' ' + t('newsItem1'));
-      setHTML('news-item-2', ' ' + t('newsItem2'));
-      setHTML('news-item-3', ' ' + t('newsItem3'));
-      setHTML('news-item-4', ' ' + t('newsItem4'));
-      setHTML('news-item-5', ' ' + t('newsItem5'));
-      setHTML('news-item-6', ' ' + t('newsItem6'));
-      setHTML('news-item-7', ' ' + t('newsItem7'));
-      setHTML('news-item-8', ' ' + t('newsItem8'));
-      setHTML('news-item-9', ' ' + t('newsItem9'));
-      setText('pub-title-text', t('pubTitle'));
-      setText('pub-full-list-link', t('fullList'));
-      setText('pub-view-date', t('viewByDate'));
-      setText('pub-view-topic', t('viewByTopic'));
-      setText('group-title-agentic', t('groupAgentic'));
-      setText('group-title-photo', t('groupPhoto'));
-      setText('group-title-3d', t('group3d'));
-      setHTML('desc-photoagent', t('descPhotoAgent'));
-      setHTML('desc-driftar', t('descDriftAR'));
-      setHTML('desc-gcpo', t('descGCPO'));
-      setHTML('desc-instantretouch', t('descInstantRetouch'));
-      setHTML('desc-hdr', t('descHDR'));
-      setHTML('desc-realtimevfi', t('descRealtimeVFI'));
-      setHTML('desc-arvfi', t('descARVFI'));
-      setHTML('desc-polarfree', t('descPolarFree'));
-      setHTML('desc-uniisp', t('descUniISP'));
-      setHTML('desc-ndrrestore', t('descNDRRestore'));
-      setHTML('desc-csn', t('descCSN'));
-      setHTML('desc-bitnet', t('descBiTNet'));
-      setHTML('desc-idr', t('descIDR'));
-      setHTML('desc-zedusr', t('descZeDuSR'));
-      setHTML('desc-interactive-denoise', t('descInteractiveDenoise'));
+  <script src="./data.js?v=202607h"></script>
+  <script>
+    (function () {
+      const DATA = window.SITE_DATA;
+      if (!DATA) return;
 
-      setText('awards-title', t('awardsTitle'));
-      setHTML('award-1', t('award1'));
-      setHTML('award-2', t('award2'));
-      setHTML('award-3', t('award3'));
-      setText('activities-title', t('activitiesTitle'));
-      setText('reviewer-title', t('reviewerTitle'));
-      setHTML('reviewer-list', t('reviewerList'));
-      setText('guest-editor-title', t('guestEditorTitle'));
-      setHTML('guest-editor-text', t('guestEditorText'));
-      setText('last-updated-text', t('lastUpdated'));
-      setHTML('published-with-text', t('publishedWith'));
+      const byId = (id) => document.getElementById(id);
+      const STORAGE = { view: "mdyao_v7_view", collapsed: "mdyao_v7_collapsed" };
+      const validViews = ["all", "topic"];
 
-      groups.forEach(function (group) {
-        updateGroupButton(group);
+      const state = { view: "all", newsExpanded: false, collapsed: {} };
+      try {
+        const saved = localStorage.getItem(STORAGE.view);
+        if (validViews.includes(saved)) state.view = saved;
+        const groups = JSON.parse(localStorage.getItem(STORAGE.collapsed));
+        if (groups && typeof groups === "object") state.collapsed = groups;
+      } catch (_) {}
+      const writeStorage = (key, value) => {
+        try { localStorage.setItem(key, value); } catch (_) {}
+      };
+
+      const esc = (s) =>
+        String(s)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+
+      const self = esc(DATA.selfName);
+      const formatAuthors = (s) => esc(s).replaceAll(self, `<span class="self-author">${self}</span>`);
+
+      const sortByYearAndRank = (a, b) =>
+        b.year - a.year || (a.yearRank || 99) - (b.yearRank || 99) ||
+        String(b.date || "").localeCompare(String(a.date || ""));
+
+      function renderHero() {
+        const p = DATA.profile;
+        const bioHtml = p.bio.map((para) => `<p>${para}</p>`).join("");
+        const linksHtml = p.links
+          .map((item, idx) => {
+            const attrs = /^https?:\/\//.test(item.url) ? ' target="_blank" rel="noopener"' : "";
+            const sep = idx > 0 ? '<span class="sep" aria-hidden="true">/</span>' : "";
+            return `${sep}<a href="${esc(item.url)}"${attrs}>${esc(item.label)}</a>`;
+          })
+          .join("");
+        const dims = p.avatarW && p.avatarH ? ` width="${p.avatarW}" height="${p.avatarH}"` : "";
+
+        byId("hero").innerHTML = `
+          <div class="hero-content">
+            <h1 class="hero-name">${esc(p.name)}<span>${esc(p.subName)}</span></h1>
+            <p class="hero-role">${esc(p.roleLine)}</p>
+            <div class="hero-bio">${bioHtml}</div>
+            <div class="hero-links">${linksHtml}</div>
+          </div>
+          <div class="hero-photo-wrap">
+            <img class="hero-photo" src="${esc(p.avatar)}"${dims} fetchpriority="high" decoding="sync" alt="${esc(p.avatarAlt)}" />
+          </div>
+        `;
+      }
+
+      function renderNews() {
+        const limit = DATA.newsVisibleCount || 4;
+        const items = state.newsExpanded ? DATA.news : DATA.news.slice(0, limit);
+        byId("news-list").innerHTML = items
+          .map(
+            (item) =>
+              `<li class="news-item"><span class="news-date">${esc(item.date)}</span><span class="news-body">${item.text}</span></li>`
+          )
+          .join("");
+
+        const toggle = byId("news-toggle");
+        if (DATA.news.length > limit) {
+          toggle.hidden = false;
+          toggle.textContent = state.newsExpanded ? "Show less" : "Show older updates";
+          toggle.setAttribute("aria-expanded", String(state.newsExpanded));
+        } else {
+          toggle.hidden = true;
+        }
+      }
+
+      function setupComparison(button) {
+        const card = button.closest(".pub-item");
+        const hoverSrc = button.dataset.hoverSrc;
+        if (!card || !hoverSrc) return;
+        let swapImg = null;
+
+        function ensureSwapImage() {
+          if (swapImg) return swapImg;
+          swapImg = document.createElement("img");
+          swapImg.className = "thumb-swap";
+          swapImg.alt = "";
+          swapImg.decoding = "async";
+          if (button.dataset.hoverW && button.dataset.hoverH) {
+            swapImg.width = Number(button.dataset.hoverW);
+            swapImg.height = Number(button.dataset.hoverH);
+          }
+          swapImg.onload = () => swapImg.classList.add("ready");
+          swapImg.src = hoverSrc;
+          button.appendChild(swapImg);
+          if (swapImg.complete && swapImg.naturalWidth > 0) {
+            swapImg.classList.add("ready");
+          }
+          return swapImg;
+        }
+
+        function preview(event) {
+          ensureSwapImage();
+          if (event.pointerType !== "touch") button.classList.add("preview");
+        }
+        const reset = () => button.classList.remove("preview");
+
+        card.addEventListener(window.PointerEvent ? "pointerenter" : "mouseenter", preview);
+        card.addEventListener(window.PointerEvent ? "pointerleave" : "mouseleave", reset);
+        card.addEventListener("focusin", preview);
+        card.addEventListener("focusout", reset);
+        card.addEventListener("click", (event) => {
+          if (!button.contains(event.target) && event.target.closest("a, button, .bib-box")) return;
+          ensureSwapImage();
+          reset();
+          button.setAttribute("aria-pressed", String(button.getAttribute("aria-pressed") !== "true"));
+        });
+      }
+
+      function renderPaperCard(pub, eagerRank) {
+        let media = "";
+        if (pub.image) {
+          const dims = pub.imgW && pub.imgH
+            ? ` width="${pub.imgW}" height="${pub.imgH}" style="aspect-ratio: ${pub.imgW} / ${pub.imgH}"`
+            : "";
+          const loadingAttrs = eagerRank > 0
+            ? (eagerRank <= 2 ? ' fetchpriority="high" decoding="async"' : ' decoding="async"')
+            : ' loading="lazy" decoding="async"';
+          const main = `<img src="${esc(pub.image)}"${dims}${loadingAttrs} alt="${esc(pub.shortName)}" />`;
+          if (pub.hoverImage) {
+            const hDims = pub.hoverW && pub.hoverH
+              ? ` data-hover-w="${pub.hoverW}" data-hover-h="${pub.hoverH}"`
+              : "";
+            media = `<button type="button" class="pub-thumb has-swap" title="Hover or click to compare"
+                       aria-label="Compare ${esc(pub.shortName)}" aria-pressed="false"
+                       data-hover-src="${esc(pub.hoverImage)}"${hDims}>${main}</button>`;
+          } else {
+            media = `<div class="pub-thumb">${main}</div>`;
+          }
+        } else {
+          const shortVenue = String(pub.venue || "").split("·")[0].trim();
+          const tag = pub.badgeTag ? `<span class="typo-tag">${esc(pub.badgeTag)}</span>` : "";
+          media = `<div class="pub-thumb pub-thumb-typo" aria-hidden="true"><span class="typo-venue">${esc(shortVenue)}</span>${tag}</div>`;
+        }
+
+        const showSeparateShort =
+          pub.shortName &&
+          pub.title &&
+          !pub.title.toLowerCase().includes(pub.shortName.toLowerCase()) &&
+          pub.shortName.length <= 20;
+
+        const headingText = showSeparateShort ? pub.shortName : (pub.title || pub.shortName);
+        const head = pub.titleUrl
+          ? `<a href="${esc(pub.titleUrl)}" target="_blank" rel="noopener">${esc(headingText)}</a>`
+          : esc(headingText);
+        const note = pub.note ? ` · <span class="hl-accent">${esc(pub.note)}</span>` : "";
+        const sub = showSeparateShort ? `<p class="pub-subtitle">${esc(pub.title)}</p>` : "";
+
+        const links = (pub.links || []).map(
+          (lk) => `<a href="${esc(lk.url)}" target="_blank" rel="noopener">${esc(lk.label)}</a>`
+        );
+        if (pub.bibtex) {
+          links.push(
+            `<button type="button" class="bib-toggle" data-bib-id="${esc(pub.id)}" aria-expanded="false">BibTeX</button>`
+          );
+        }
+
+        const bib = pub.bibtex
+          ? `<div class="bib-box" id="bib-${esc(pub.id)}" hidden><button type="button" class="bib-copy" data-copy-bib="${esc(pub.id)}">Copy</button><pre>${esc(pub.bibtex)}</pre></div>`
+          : "";
+
+        return `
+          <article class="pub-item" id="paper-${esc(pub.id)}">
+            ${media}
+            <div class="pub-meta">
+              <div class="pub-head">
+                <h3 class="pub-short">${head}</h3>
+                <span class="pub-venue-inline">${esc(pub.venue)}${note}</span>
+              </div>
+              ${sub}
+              <p class="pub-authors">${formatAuthors(pub.authors)}</p>
+              ${pub.tldr ? `<p class="pub-tldr">${pub.tldr}</p>` : ""}
+              ${links.length ? `<div class="pub-links">${links.join("")}</div>` : ""}
+              ${bib}
+            </div>
+          </article>
+        `;
+      }
+
+      const publications = [...DATA.publications].sort(sortByYearAndRank);
+      const years = [...new Set(publications.map((p) => p.year))];
+      const container = byId("pub-container");
+      const collapseAll = byId("btn-collapse-all");
+
+      function updateGroups() {
+        container.querySelectorAll("[data-group-toggle]").forEach((button) => {
+          const collapsed = Boolean(state.collapsed[button.dataset.groupToggle]);
+          button.closest(".pub-group").classList.toggle("collapsed", collapsed);
+          button.setAttribute("aria-expanded", String(!collapsed));
+          button.textContent = collapsed ? "Expand" : "Collapse";
+        });
+        collapseAll.textContent = DATA.pubGroups.every((g) => state.collapsed[g.id])
+          ? "Expand All" : "Collapse All";
+      }
+
+      function renderPublications() {
+        const byTopic = state.view === "topic";
+        for (const view of validViews) {
+          const button = byId("btn-view-" + view);
+          button.classList.toggle("active", state.view === view);
+          button.setAttribute("aria-pressed", String(state.view === view));
+        }
+
+        // Load top 8 images eagerly for instant scrolling; let native browser lazy-loading prefetch the rest well ahead of viewport.
+        let eagerCount = 0;
+        function list(papers, collapsed = false) {
+          const items = papers.map((pub) => {
+            const rank = !collapsed && pub.image && eagerCount < 8 ? ++eagerCount : 0;
+            return renderPaperCard(pub, rank);
+          });
+          return `<div class="pub-list">${items.join("")}</div>`;
+        }
+
+        collapseAll.hidden = !byTopic;
+        if (byTopic) {
+          const toc = DATA.pubGroups
+            .map(({ id, title }, idx) => {
+              const count = publications.filter((p) => p.group === id).length;
+              const sep = idx > 0 ? '<span class="sep" aria-hidden="true">·</span>' : "";
+              return `${sep}<a href="#topic-${esc(id)}">${esc(title)} <span>(${count})</span></a>`;
+            })
+            .join("");
+          container.innerHTML =
+            `<nav class="topic-toc" aria-label="Research topics">${toc}</nav>` +
+            DATA.pubGroups.map(({ id, title }) => {
+              const papers = publications.filter((p) => p.group === id);
+              return `
+                <div class="pub-group" id="topic-${esc(id)}">
+                  <div class="pub-group-header">
+                    <h3 class="pub-group-title">${esc(title)} <span class="subsection-count">(${papers.length})</span></h3>
+                    <button type="button" class="text-btn" data-group-toggle="${esc(id)}"></button>
+                  </div>
+                  ${list(papers, state.collapsed[id])}
+                </div>`;
+            }).join("");
+          updateGroups();
+        } else {
+          container.innerHTML = years.map((year) => {
+            const papers = publications.filter((p) => p.year === year);
+            return `
+              <div class="year-block">
+                <div class="year-header">
+                  <h3 class="year-label">${year}</h3>
+                  <span class="year-count">${papers.length}</span>
+                </div>
+                ${list(papers)}
+              </div>`;
+          }).join("");
+        }
+        container.querySelectorAll(".has-swap").forEach(setupComparison);
+      }
+
+      const setView = (v) => {
+        if (state.view === v) return;
+        state.view = v;
+        writeStorage(STORAGE.view, v);
+        renderPublications();
+      };
+
+      for (const view of validViews) {
+        byId("btn-view-" + view).addEventListener("click", () => setView(view));
+      }
+
+      byId("news-toggle").addEventListener("click", () => {
+        state.newsExpanded = !state.newsExpanded;
+        renderNews();
       });
-      updateAllButton();
 
-      try {
-        localStorage.setItem(LANG_KEY, currentLang);
-      } catch (e) {}
-    }
+      collapseAll.addEventListener("click", () => {
+        const anyOpen = DATA.pubGroups.some((g) => !state.collapsed[g.id]);
+        DATA.pubGroups.forEach((g) => {
+          state.collapsed[g.id] = anyOpen;
+        });
+        writeStorage(STORAGE.collapsed, JSON.stringify(state.collapsed));
+        updateGroups();
+      });
 
-    function getState() {
-      try {
-        var raw = localStorage.getItem(STORAGE_KEY);
-        return raw ? JSON.parse(raw) : {};
-      } catch (e) {
-        return {};
-      }
-    }
-
-    function setState(state) {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-      } catch (e) {}
-    }
-
-    function updateGroupButton(group) {
-      var button = group.querySelector('.pub-group-toggle');
-      if (!button) return;
-      var collapsed = group.classList.contains('collapsed');
-      button.textContent = collapsed ? t('expand') : t('collapse');
-      button.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
-    }
-
-    function updateAllButton() {
-      if (!allButton) return;
-      var allCollapsed = true;
-      groups.forEach(function (group) {
-        if (!group.classList.contains('collapsed')) {
-          allCollapsed = false;
+      container.addEventListener("click", (e) => {
+        const gBtn = e.target.closest("[data-group-toggle]");
+        if (gBtn) {
+          const gid = gBtn.dataset.groupToggle;
+          state.collapsed[gid] = !state.collapsed[gid];
+          writeStorage(STORAGE.collapsed, JSON.stringify(state.collapsed));
+          updateGroups();
+          return;
+        }
+        const bBtn = e.target.closest("[data-bib-id]");
+        if (bBtn) {
+          const box = byId("bib-" + bBtn.dataset.bibId);
+          if (box) {
+            box.hidden = !box.hidden;
+            bBtn.setAttribute("aria-expanded", String(!box.hidden));
+          }
+          return;
+        }
+        const cBtn = e.target.closest("[data-copy-bib]");
+        if (cBtn) {
+          const pub = DATA.publications.find((p) => p.id === cBtn.dataset.copyBib);
+          if (pub && pub.bibtex) {
+            const done = () => {
+              cBtn.textContent = "Copied";
+              setTimeout(() => {
+                cBtn.textContent = "Copy";
+              }, 1500);
+            };
+            if (navigator.clipboard && window.isSecureContext) {
+              navigator.clipboard.writeText(pub.bibtex).then(done).catch(() => {});
+            } else {
+              const ta = document.createElement("textarea");
+              ta.value = pub.bibtex;
+              ta.style.cssText = "position:fixed;opacity:0";
+              document.body.appendChild(ta);
+              ta.select();
+              try {
+                document.execCommand("copy");
+                done();
+              } catch (_) {}
+              document.body.removeChild(ta);
+            }
+          }
+          return;
         }
       });
-      allButton.textContent = allCollapsed ? t('expandAll') : t('collapseAll');
-    }
 
-    function extractYear(paperNode) {
-      var text = paperNode.textContent || '';
-      var match = text.match(/(20\d{2})/g);
-      if (!match || !match.length) return 0;
-      return parseInt(match[match.length - 1], 10);
-    }
-
-    function setActiveLink(mode) {
-      [dateLink, topicLink].forEach(function (node) {
-        if (node) node.classList.remove('active');
+      const backBtn = byId("back-to-top");
+      window.addEventListener("scroll", () => backBtn.classList.toggle("visible", window.scrollY > 380), {
+        passive: true,
       });
-      if (mode === 'date' && dateLink) dateLink.classList.add('active');
-      if (mode === 'topic' && topicLink) topicLink.classList.add('active');
-    }
+      backBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
-    function ensureDateViewBuilt() {
-      if (!dateView || dateView.dataset.built === '1') return;
-      var allPapers = [];
-      groups.forEach(function (group) {
-        var papers = group.querySelectorAll('.paper');
-        papers.forEach(function (paper) {
-          allPapers.push(paper);
-        });
-      });
-      allPapers.sort(function (a, b) {
-        return extractYear(b) - extractYear(a);
-      });
-      allPapers.forEach(function (paper) {
-        dateView.appendChild(paper.cloneNode(true));
-      });
-      dateView.dataset.built = '1';
-    }
-
-    function applyView(mode) {
-      if (!topicView || !dateView || !allButton) return;
-      setActiveLink(mode);
-      if (mode === 'date') {
-        ensureDateViewBuilt();
-        topicView.style.display = 'none';
-        dateView.style.display = 'block';
-        allButton.style.visibility = 'hidden';
-      } else {
-        topicView.style.display = 'block';
-        dateView.style.display = 'none';
-        allButton.style.visibility = 'visible';
-      }
-      try {
-        localStorage.setItem(VIEW_KEY, mode);
-      } catch (e) {}
-    }
-
-    var state = getState();
-    groups.forEach(function (group, index) {
-      var key = group.id || ('group_' + index);
-      if (state[key]) {
-        group.classList.add('collapsed');
-      }
-      updateGroupButton(group);
-
-      var button = group.querySelector('.pub-group-toggle');
-      if (!button) return;
-      button.addEventListener('click', function () {
-        var currentGroup = button.closest('.pub-group');
-        if (!currentGroup) return;
-        var currentKey = currentGroup.id || ('group_' + index);
-        var collapsed = currentGroup.classList.toggle('collapsed');
-        state[currentKey] = collapsed;
-        setState(state);
-        updateGroupButton(currentGroup);
-        updateAllButton();
-      });
-    });
-
-    if (allButton) {
-      allButton.addEventListener('click', function () {
-        var hasExpanded = false;
-        groups.forEach(function (group) {
-          if (!group.classList.contains('collapsed')) {
-            hasExpanded = true;
-          }
-        });
-        var shouldExpand = !hasExpanded;
-        groups.forEach(function (group, index) {
-          var key = group.id || ('group_' + index);
-          if (shouldExpand) {
-            group.classList.remove('collapsed');
-            state[key] = false;
-          } else {
-            group.classList.add('collapsed');
-            state[key] = true;
-          }
-          updateGroupButton(group);
-        });
-        setState(state);
-        updateAllButton();
-      });
-    }
-
-    if (dateLink) {
-      dateLink.addEventListener('click', function () {
-        applyView('date');
-      });
-    }
-    if (topicLink) {
-      topicLink.addEventListener('click', function () {
-        applyView('topic');
-      });
-    }
-
-    if (langToggle) {
-      langToggle.addEventListener('click', function () {
-        applyLanguage(currentLang === 'zh' ? 'en' : 'zh');
-      });
-    }
-
-    try {
-      var initialLang = localStorage.getItem(LANG_KEY) || 'en';
-      applyLanguage(initialLang);
-    } catch (e) {
-      applyLanguage('en');
-    }
-
-    updateAllButton();
-    var initialView = 'topic';
-    try {
-      initialView = localStorage.getItem(VIEW_KEY) || 'topic';
-      if (initialView !== 'date' && initialView !== 'topic') {
-        initialView = 'topic';
-      }
-    } catch (e) {}
-    applyView(initialView);
-  })();
-</script>
-
+      if (DATA.scholarUrl) byId("scholar-link").href = DATA.scholarUrl;
+      byId("equal-note").hidden = !publications.some((p) => p.authors.includes("*"));
+      renderHero();
+      renderNews();
+      renderPublications();
+      byId("service-list").innerHTML = DATA.services
+        .map((s) => `<div class="service-item"><strong>${esc(s.role)}:</strong> ${s.text}</div>`)
+        .join("");
+      byId("footer").innerHTML = `<span>${esc(DATA.footer.lastUpdated)}</span><span>${DATA.footer.note}</span>`;
+    })();
+  </script>
 </body>
 </html>
