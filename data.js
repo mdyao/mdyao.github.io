@@ -39,8 +39,16 @@
     // 2. Updates (newest first)
     news: [
       {
-        date: "Late 2026",
-        text: `New preprints released: ${a("https://lyricccco.github.io/tailsteer/", "TailSteer")} (multi-turn editing), ${a("https://arxiv.org/abs/2610.17552", "FlashVSR+")} (fast video SR), and ${a("https://robotpeak.github.io/AnySpaceTime/", "AnySpaceTime")} (spacetime view synthesis).`,
+        date: "Dec 2026",
+        text: `New preprint: ${a("https://robotpeak.github.io/AnySpaceTime/", "AnySpaceTime")} — feed-forward spacetime novel view synthesis from arbitrary observations.`,
+      },
+      {
+        date: "Nov 2026",
+        text: `<strong>${a("https://pika.art/blog/pika-enact", "Pika Enact")}</strong> · <span class="hl-accent">Research Preview</span> — real-time video and audio generation with interactive control over staging, actors, and camera movement.`,
+      },
+      {
+        date: "Oct–Nov 2026",
+        text: `New preprints: ${a("https://lyricccco.github.io/tailsteer/", "TailSteer")} (multi-turn editing) and ${a("https://arxiv.org/abs/2610.17552", "FlashVSR+")} (fast video SR).`,
       },
       {
         date: "Sep 2026",
@@ -87,9 +95,28 @@
       { id: "imaging", title: "Physical Sensing & Computational Photography" },
     ],
 
-    // 4. Publications (31 verified papers with figures, 2019–2026)
+    // 4. Publications (32 verified works with figures, 2019–2026)
     publications: [
       // 2026
+      {
+        id: "PikaEnact",
+        shortName: "Pika Enact",
+        group: "agents",
+        selected: true,
+        selectedOrder: 0,
+        year: 2026,
+        yearRank: 0,
+        date: "2026-11",
+        title: "Real-Time Interactive Video Generation",
+        titleUrl: "https://pika.art/blog/pika-enact",
+        venue: "Pika Labs · Nov 2026",
+        note: "Research Preview",
+        image: "papers/2026-PikaEnact.webp", imgW: 640, imgH: 530,
+        tldr: "Pika Enact lets creators direct actors, rearrange scenes, and steer the camera while video and audio are being generated. Live staging responds in under 400 ms on H100 in the low-latency setting.",
+        links: [
+          { label: "Research Preview", url: "https://pika.art/blog/pika-enact" },
+        ],
+      },
       {
         id: "PhotoAgent",
         shortName: "PhotoAgent",

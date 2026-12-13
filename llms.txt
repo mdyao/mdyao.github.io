@@ -20,6 +20,7 @@ At CUHK MMLab (https://www.cuhk.edu.hk/), I am a postdoctoral researcher hosted 
 
 ## Highlights & Recognition
 
+- **Nov 2026** — Released *Pika Enact* (Pika Labs Research Preview): real-time video and audio generation with interactive control over staging, actors, and camera movement (https://pika.art/blog/pika-enact)
 - **Sep 2026** — Joined Pika Labs (https://pika.art/) as Head of Frontier Research
 - **ICML 2026 Oral (Top 0.7%)** — *PhotoAgent: Agentic Photo Editing with Exploratory Visual Aesthetic Planning* (first author)
 - **ECCV 2026 Oral** — *Drift-AR: Single-Step Visual Autoregressive Generation via Anti-Symmetric Drifting*
@@ -34,10 +35,13 @@ At CUHK MMLab (https://www.cuhk.edu.hk/), I am a postdoctoral researcher hosted 
 - **Fast Generative Modeling, Post-Training & Efficiency**: 1-NFE visual generation, single-step diffusion distillation, hybrid autoregressive-diffusion decoding, anti-symmetric drifting, RLVR (Reinforcement Learning from Verifiable Rewards), group critical-token policy optimization (GCPO), reward-aligned distribution matching, real-time video generation, video frame interpolation (VFI), video super-resolution (VSR), multimodal LLM (MLLM) / vision-language model (VLM) visual token pruning, inference efficiency, test-time compute.
 - **Physical Sensing, 3D/4D Synthesis & Computational Photography**: Physical-world understanding, world-grounded visual modeling, feed-forward 4D spacetime novel view synthesis, pose-free 3D Gaussian Splatting (3DGS), dual-lens view synthesis, polarization imaging (6.5K PolaRGB dataset), unified multi-camera neural ISP, HDR imaging and video reconstruction, continuous spatial-spectral reconstruction, generalized image restoration and enhancement.
 
-## Publications (31 Papers, 2019–2026)
+## Publications & Research Releases (32 Works, 2019–2026)
 
-### 1. Planning & Interactive AI (4)
+### 1. Planning & Interactive AI (5)
 
+- **Pika Enact: Real-Time Interactive Video Generation** — Pika Labs · Nov 2026 (**Research Preview**)
+  - Summary: Pika Enact lets creators direct actors, rearrange scenes, and steer the camera while video and audio are being generated. Live staging responds in under 400 ms on H100 in the low-latency setting.
+  - Research Preview: https://pika.art/blog/pika-enact
 - **PhotoAgent: Agentic Photo Editing with Exploratory Visual Aesthetic Planning** — ICML 2026 (**Oral, Top 0.7%**)
   - Authors: Mingde Yao, Zhiyuan You, King-Man Tam, Menglu Wang, and Tianfan Xue
   - Summary: Explores visual alternatives and plans a sequence of edits from sparse user input.

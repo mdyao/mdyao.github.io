@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mingde Yao (姚明德) — AI Researcher | Planning, Fast Generation, RL & Physical Sensing</title>
-  <meta name="description" content="Mingde Yao (姚明德) is a Postdoctoral Researcher at CUHK MMLab and ICLR Area Chair working on agentic planning, human-AI interaction, real-time generative models (1-NFE diffusion and autoregressive decoding), RLVR post-training, multimodal efficiency, spacetime synthesis, and physical-world computational photography. ICML 2026 Oral (Top 0.7%) and ECCV 2026 Oral." />
-  <meta name="keywords" content="Mingde Yao, 姚明德, AI Researcher, Postdoctoral Researcher, CUHK MMLab, USTC, ICLR Area Chair, ICML Oral, ECCV Oral, Agentic AI, Visual Agents, Planning, Human-AI Interaction, Interactive AI, Physical AI, Physical World Understanding, World Models, 4D View Synthesis, Spacetime Synthesis, Generative Models, Visual Generation, Diffusion Models, Autoregressive Image Generation, Hybrid Autoregressive-Diffusion, 1-NFE, One-Step Diffusion, Model Distillation, Distribution Matching, Inference Efficiency, Real-Time Video Generation, Video Frame Interpolation, Video Super-Resolution, Post-Training, Reinforcement Learning, RLVR, Group Policy Optimization, Test-Time Compute, Test-Time Steering, Multimodal Foundation Models, Multimodal LLMs, MLLM, Vision-Language Models, VLM, Visual Token Pruning, Multi-Turn Image Editing, Instruction-Guided Editing, 3D Gaussian Splatting, Physical Sensing, Computational Photography, Polarization Imaging, Neural ISP, HDR Imaging, Image Restoration, PhotoAgent, Drift-AR, GCPO, TailSteer, FlashVSR+, AnySpaceTime, InstantRetouch, PolarFree, NopeRoomGS" />
+  <meta name="description" content="Mingde Yao (姚明德) is a Postdoctoral Researcher at CUHK MMLab and ICLR Area Chair working on real-time interactive video generation (Pika Enact), agentic planning, 1-NFE diffusion and autoregressive decoding, RLVR post-training, multimodal efficiency, spacetime synthesis, and physical-world computational photography. ICML 2026 Oral (Top 0.7%) and ECCV 2026 Oral." />
+  <meta name="keywords" content="Mingde Yao, 姚明德, AI Researcher, Head of Frontier Research, Pika Labs, Pika Enact, Postdoctoral Researcher, CUHK MMLab, USTC, ICLR Area Chair, ICML Oral, ECCV Oral, Agentic AI, Visual Agents, Planning, Human-AI Interaction, Interactive AI, Interactive Video Streaming, Live Staging, Self-Forcing DMD, Physical AI, Physical World Understanding, World Models, 4D View Synthesis, Spacetime Synthesis, Generative Models, Visual Generation, Diffusion Models, Autoregressive Image Generation, Hybrid Autoregressive-Diffusion, 1-NFE, One-Step Diffusion, Model Distillation, Distribution Matching, Inference Efficiency, Real-Time Video Generation, Video Frame Interpolation, Video Super-Resolution, Post-Training, Reinforcement Learning, RLVR, Group Policy Optimization, Test-Time Compute, Test-Time Steering, Multimodal Foundation Models, Multimodal LLMs, MLLM, Vision-Language Models, VLM, Visual Token Pruning, Multi-Turn Image Editing, Instruction-Guided Editing, 3D Gaussian Splatting, Physical Sensing, Computational Photography, Polarization Imaging, Neural ISP, HDR Imaging, Image Restoration, PhotoAgent, Drift-AR, GCPO, TailSteer, FlashVSR+, AnySpaceTime, InstantRetouch, PolarFree, NopeRoomGS" />
   <meta name="author" content="Mingde Yao (姚明德)" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <link rel="canonical" href="https://mdyao.github.io/" />
@@ -93,6 +93,8 @@
           "Distribution Matching",
           "Video Generation",
           "Real-Time Video Generation",
+          "Real-Time Interactive Video Streaming",
+          "Self-Forcing DMD",
           "Video Frame Interpolation",
           "Video Super-Resolution",
           "Post-Training",
@@ -119,6 +121,16 @@
           "Computer Vision",
           "Machine Learning"
         ]
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "Pika Enact: Real-Time Interactive Video Generation",
+        "author": { "@type": "Organization", "name": "Pika Labs" },
+        "contributor": { "@id": "https://mdyao.github.io/#person" },
+        "datePublished": "2026-11-18",
+        "isPartOf": { "@type": "CreativeWork", "name": "Pika Labs Research Preview" },
+        "description": "Pika Enact lets creators direct actors, rearrange scenes, and steer the camera while video and audio are being generated. Live staging responds in under 400 ms on H100 in the low-latency setting.",
+        "url": "https://pika.art/blog/pika-enact"
       },
       {
         "@type": "ScholarlyArticle",
@@ -259,8 +271,8 @@
   }
   </script>
   <link rel="preload" as="image" href="./fuji/mdyao_fuji.webp" fetchpriority="high" />
+  <link rel="preload" as="image" href="papers/2026-PikaEnact.webp" fetchpriority="high" />
   <link rel="preload" as="image" href="papers/2026-photoagent-input.webp" fetchpriority="high" />
-  <link rel="preload" as="image" href="papers/2026-DriftAR.webp" />
   <link rel="stylesheet" href="./style.css?v=202607g" />
 </head>
 <body id="top">
@@ -320,7 +332,7 @@
       <p>At CUHK MMLab, I am a postdoctoral researcher hosted by Tianfan Xue, Jinwei Gu, and Hongsheng Li. I received my Ph.D. from USTC in 2023, supervised by Zhiwei Xiong.</p>
       <h2>Research Areas</h2>
       <ul>
-        <li>Planning &amp; Interactive AI: PhotoAgent (ICML 2026 Oral, Top 0.7%), InstantRetouch (CVPR 2026), TailSteer (arXiv 2026), Interactive Self-Supervised Denoising (IEEE T-CSVT 2023).</li>
+        <li>Planning &amp; Interactive AI: Pika Enact (Pika Labs Research Preview, Nov 2026, real-time interactive video-and-audio streaming with live staging, actor direction, and camera control), PhotoAgent (ICML 2026 Oral, Top 0.7%), InstantRetouch (CVPR 2026), TailSteer (arXiv 2026), Interactive Self-Supervised Denoising (IEEE T-CSVT 2023).</li>
         <li>Fast Generation, RL &amp; Efficiency: Drift-AR (ECCV 2026 Oral, 1-NFE visual autoregressive decoding), GCPO (ICLR 2026, critical-token RLVR post-training), Realtime VFI (ICLR 2026, one-step diffusion), Bi-directional AR Diffusion VFI (CVPR 2026), FlashVSR+ (arXiv 2026, reward-yield distribution matching), StepPrune &amp; DiffPrune (arXiv 2026, MLLM/VLM visual token pruning), GM-Diffusion (ICCV 2025), InfoScale (arXiv 2025), DSANet (ACM MM 2021).</li>
         <li>Physical Sensing &amp; Computational Photography: AnySpaceTime (arXiv 2026), PolarFree (CVPR 2025, PolaRGB 6.5K dataset), NopeRoomGS (NeurIPS 2025), Uni-ISP (IEEE T-IP 2025), NDR-Restore (IEEE T-IP 2024), NeSSR (IJCV 2024, Best Paper Honorable Mention), DL-GS (ECCV 2024), Diffusion-Promoted HDR Video (ECCVW 2024), CSNorm (ICCV 2023), ZeDuSR (CVPR 2023), HDR-BiTNet (IEEE T-MM 2023), TCNorm (NeurIPS 2023), IDR (CVPR 2023), MGDN (ACM MM 2023), BAIR (CVPR 2022), STAN (ACM MM 2022), Spectral-Depth Imaging (Optics Express 2019).</li>
       </ul>
@@ -332,7 +344,7 @@
 
   <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">↑ Top</button>
 
-  <script src="./data.js?v=202607k"></script>
+  <script src="./data.js?v=202607m"></script>
   <script>
     (function () {
       const DATA = window.SITE_DATA;
@@ -364,7 +376,7 @@
       const formatAuthors = (s) => esc(s).replaceAll(self, `<span class="self-author">${self}</span>`);
 
       const sortByYearAndRank = (a, b) =>
-        b.year - a.year || (a.yearRank || 99) - (b.yearRank || 99) ||
+        b.year - a.year || (a.yearRank ?? 99) - (b.yearRank ?? 99) ||
         String(b.date || "").localeCompare(String(a.date || ""));
 
       function renderHero() {
@@ -516,7 +528,7 @@
                 <span class="pub-venue-inline">${esc(pub.venue)}${note}</span>
               </div>
               ${sub}
-              <p class="pub-authors">${formatAuthors(pub.authors)}</p>
+              ${pub.authors && pub.authors.trim() ? `<p class="pub-authors">${formatAuthors(pub.authors)}</p>` : ""}
               ${pub.tldr ? `<p class="pub-tldr">${pub.tldr}</p>` : ""}
               ${links.length ? `<div class="pub-links">${links.join("")}</div>` : ""}
               ${bib}
@@ -677,7 +689,7 @@
       backBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
       if (DATA.scholarUrl) byId("scholar-link").href = DATA.scholarUrl;
-      byId("equal-note").hidden = !publications.some((p) => p.authors.includes("*"));
+      byId("equal-note").hidden = !publications.some((p) => p.authors && p.authors.includes("*"));
       renderHero();
       renderNews();
       renderPublications();
