@@ -112,6 +112,7 @@
         venue: "Pika Labs · Nov 2026",
         note: "Research Preview",
         image: "papers/2026-PikaEnact.webp", imgW: 640, imgH: 530,
+        videoUrl: "https://cdn.pika.art/v2/creation/cms/notion/f238c1d54d34caca664f8949605fd0cc.mp4",
         youtubeId: "wPANJO-EaCw",
         tldr: "Real-time, controllable audio-video generation via causal streaming and self-forcing distillation. Live staging responds in under 400 ms on H100, while actor direction generates audio and video at 1.75× real time.",
         links: [

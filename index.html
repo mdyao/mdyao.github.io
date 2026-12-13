@@ -274,7 +274,7 @@
   <link rel="preload" as="image" href="./fuji/mdyao_fuji.webp" fetchpriority="high" />
   <link rel="preload" as="image" href="papers/2026-PikaEnact.webp" fetchpriority="high" />
   <link rel="preload" as="image" href="papers/2026-photoagent-input.webp" fetchpriority="high" />
-  <link rel="stylesheet" href="./style.css?v=202607n" />
+  <link rel="stylesheet" href="./style.css?v=202607o" />
 </head>
 <body id="top">
   <div class="page">
@@ -356,7 +356,7 @@
 
   <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">↑ Top</button>
 
-  <script src="./data.js?v=202607n"></script>
+  <script src="./data.js?v=202607o"></script>
   <script>
     (function () {
       const DATA = window.SITE_DATA;
@@ -489,7 +489,7 @@
             ? (eagerRank <= 2 ? ' fetchpriority="high" decoding="async"' : ' decoding="async"')
             : ' loading="lazy" decoding="async"';
           const main = `<img src="${esc(pub.image)}"${dims}${loadingAttrs} alt="${esc(pub.shortName)}" />`;
-          if (pub.youtubeId) {
+          if (pub.videoUrl || pub.youtubeId) {
             media = `<button type="button" class="pub-thumb has-video" title="Play demo video"
                        aria-label="Play ${esc(pub.shortName)} demo video" aria-expanded="false"
                        data-video-toggle="${esc(pub.id)}">${main}<span class="play-badge" aria-hidden="true"></span></button>`;
@@ -525,7 +525,7 @@
         const links = (pub.links || []).map(
           (lk) => `<a href="${esc(lk.url)}" target="_blank" rel="noopener">${esc(lk.label)}</a>`
         );
-        if (pub.youtubeId) {
+        if (pub.videoUrl || pub.youtubeId) {
           links.push(
             `<button type="button" class="bib-toggle" data-video-toggle="${esc(pub.id)}" aria-expanded="false">Play Video</button>`
           );
@@ -540,12 +540,18 @@
           ? `<div class="bib-box" id="bib-${esc(pub.id)}" hidden><button type="button" class="bib-copy" data-copy-bib="${esc(pub.id)}">Copy</button><pre>${esc(pub.bibtex)}</pre></div>`
           : "";
 
-        const videoPanel = pub.youtubeId
-          ? `<div class="pub-video-panel" id="video-${esc(pub.id)}" data-youtube-id="${esc(pub.youtubeId)}" hidden>
+        const ytLink = pub.youtubeId
+          ? `<a href="https://www.youtube.com/watch?v=${esc(pub.youtubeId)}" target="_blank" rel="noopener">YouTube ↗</a>`
+          : "";
+        const videoPanel = (pub.videoUrl || pub.youtubeId)
+          ? `<div class="pub-video-panel" id="video-${esc(pub.id)}"
+                  ${pub.videoUrl ? `data-video-url="${esc(pub.videoUrl)}"` : ""}
+                  ${pub.youtubeId ? `data-youtube-id="${esc(pub.youtubeId)}"` : ""}
+                  ${pub.image ? `data-poster="${esc(pub.image)}"` : ""} hidden>
                <div class="pub-video-bar">
                  <span>${esc(pub.shortName)} — Demo Video</span>
                  <div class="pub-video-bar-actions">
-                   <a href="https://www.youtube.com/watch?v=${esc(pub.youtubeId)}" target="_blank" rel="noopener">YouTube ↗</a>
+                   ${ytLink}
                    <button type="button" class="pub-video-close" data-video-close="${esc(pub.id)}">Close</button>
                  </div>
                </div>
@@ -676,10 +682,19 @@
         const frame = panel.querySelector(".pub-video-frame");
         const opening = !forceClose && panel.hidden;
         if (opening) {
-          const ytId = panel.dataset.youtubeId;
-          frame.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ytId)}?autoplay=1&rel=0" title="Demo video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+          const videoUrl = panel.dataset.videoUrl;
+          if (videoUrl) {
+            const poster = panel.dataset.poster ? ` poster="${esc(panel.dataset.poster)}"` : "";
+            frame.innerHTML = `<video controls autoplay playsinline preload="metadata"${poster} src="${esc(videoUrl)}"></video>`;
+          } else if (panel.dataset.youtubeId) {
+            frame.innerHTML = `<iframe src="https://www.youtube.com/embed/${encodeURIComponent(panel.dataset.youtubeId)}?autoplay=1&rel=0" title="Demo video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+          }
           panel.hidden = false;
         } else {
+          const vid = frame.querySelector("video");
+          if (vid) {
+            try { vid.pause(); vid.removeAttribute("src"); vid.load(); } catch (_) {}
+          }
           frame.innerHTML = "";
           panel.hidden = true;
         }
