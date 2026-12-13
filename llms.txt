@@ -27,6 +27,8 @@ At CUHK MMLab (https://www.cuhk.edu.hk/), I am a postdoctoral researcher hosted 
 - **ICLR Area Chair**
 - **Guest Editor, *Pattern Recognition*** — Special Issue on *Foundation Models and Prompting for Visual Tasks in Harsh Conditions* (https://www.sciencedirect.com/special-issue/322677/foundation-models-and-prompting-for-visual-tasks-in-harsh-conditions)
 - **ECCVW MIPI 2022 Best Paper Honorable Mention** — *NeSSR* (extended in IJCV 2024)
+- **2nd Place, CVPR 2022 NTIRE Burst Super-Resolution Challenge** (Track 1: Synthetic, team) — https://data.vision.ee.ethz.ch/cvl/ntire22/NTIRE2022AwardCertificates.pdf#page=22
+- **Winner, ICCV 2019 AIM Bokeh Effect Synthesis Challenge** (Track 1: Fidelity, team) — https://data.vision.ee.ethz.ch/cvl/aim19/AIM2019_award_certificates.pdf#page=2
 - **Reviewer**: NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, IEEE T-PAMI, IJCV, IEEE T-IP, IEEE T-MM, IEEE T-CSVT
 
 ## Research Themes & Technical Expertise
@@ -40,12 +42,12 @@ At CUHK MMLab (https://www.cuhk.edu.hk/), I am a postdoctoral researcher hosted 
 ### 1. Planning & Interactive AI (5)
 
 - **Pika Enact: Real-Time Interactive Video Generation** — Pika Labs · Nov 2026 (**Research Preview**)
-  - Summary: Pika Enact lets creators direct actors, rearrange scenes, and steer the camera while video and audio are being generated. Live staging responds in under 400 ms on H100 in the low-latency setting.
-  - Research Preview: https://pika.art/blog/pika-enact
-- **PhotoAgent: Agentic Photo Editing with Exploratory Visual Aesthetic Planning** — ICML 2026 (**Oral, Top 0.7%**)
+  - Summary: Real-time, controllable audio-video generation via causal streaming and self-forcing distillation. Live staging responds in under 400 ms on H100, while actor direction generates audio and video at 1.75× real time.
+  - Research Preview: https://pika.art/blog/pika-enact | Video: https://www.youtube.com/watch?v=wPANJO-EaCw
+- **PhotoAgent: Exploratory Visual Aesthetic Planning with Large Vision Models** — ICML 2026 (**Oral, Top 0.7%**)
   - Authors: Mingde Yao, Zhiyuan You, King-Man Tam, Menglu Wang, and Tianfan Xue
   - Summary: Explores visual alternatives and plans a sequence of edits from sparse user input.
-  - Paper: https://arxiv.org/pdf/2602.22809 | Project: https://mdyao.github.io/PhotoAgent/ | Code: https://github.com/mdyao/PhotoAgent
+  - Paper (PMLR): https://proceedings.mlr.press/v306/yao26r.html | arXiv: https://arxiv.org/pdf/2602.22809 | Oral Talk: https://slideslive.com/39083519/photoagent-exploratory-visual-aesthetic-planning-with-large-vision-models | Project: https://mdyao.github.io/PhotoAgent/ | GitHub: https://github.com/mdyao/PhotoAgent
 - **InstantRetouch: Efficient and High-Fidelity Instruction-Guided Image Retouching with Bilateral Space** — CVPR 2026
   - Authors: Jiarui Wu, Yujin Wang, Ruikang Li, Fan Zhang, Mingde Yao, and Tianfan Xue
   - Summary: One-step bilateral grid prediction for instruction-guided retouching achieving a 70–900× speedup without content drift.
@@ -77,10 +79,14 @@ At CUHK MMLab (https://www.cuhk.edu.hk/), I am a postdoctoral researcher hosted 
   - Authors: Yongrui Ma, Shijie Zhao, Mingde Yao, Junlin Li, Li Zhang, Xiaohong Liu, Qi Dou, Jinwei Gu, and Tianfan Xue
   - Summary: Autoregressive diffusion for large-motion video interpolation, running 3× faster than Wan.
   - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Bi-directional_Autoregressive_Diffusion_for_Large_Complex_Motion_Interpolation_CVPR_2026_paper.html
+- **InfoScale: Unleashing Training-free Variable-scaled Image Generation via Effective Utilization of Information** — TMLR 2026
+  - Authors: Guohui Zhang*, Jiangtong Tan*, Linjiang Huang, Zhonghang Yuan, Mingde Yao, Jie Huang, and Feng Zhao
+  - Summary: Enables training-free diffusion generation across both higher and lower target resolutions by balancing high- and low-frequency spatial information.
+  - Paper (TMLR): https://openreview.net/forum?id=iB8PzxdpMf | arXiv: https://arxiv.org/abs/2509.01421 | Code: https://github.com/zghhui/InfoScale
 - **FlashVSR+: Efficient Video Super-Resolution via Hybrid Attention and Reward-Yield Distribution Matching** — arXiv 2026
   - Authors: Ruchang Yao, Shi Guo, Junhao Zhuang, Mingde Yao, Xin Cai, Jiahao Zhan, Bin Fu, Xinyuan Chen, Yu Qiao, and Tianfan Xue
   - Summary: Accelerates high-resolution one-step diffusion video super-resolution with hybrid attention and reward-aligned distribution matching.
-  - Paper: https://arxiv.org/abs/2610.17552 | Code: https://github.com/OpenImagingLab/FlashVSR_Plus
+  - Paper: https://arxiv.org/abs/2610.17552 | Code: https://github.com/OpenImagingLab/FlashVSR_Plus | Weights: https://huggingface.co/ruchangyao/FlashVSR_plus | API (fal.ai): https://fal.ai/models/openimaginglab/flashvsr-plus
 - **StepPrune: Adaptive Sequential Visual Token Selection across Multimodal Large Language Models** — arXiv 2026
   - Authors: Hansen Zhang, Landi He, Mingde Yao, and Lijian Xu
   - Summary: Replaces independent top-K pruning with sequential visual token selection in MLLMs to avoid redundant token retention.
@@ -93,10 +99,6 @@ At CUHK MMLab (https://www.cuhk.edu.hk/), I am a postdoctoral researcher hosted 
   - Authors: Yuanshen Guan, Ruikang Xu, Yinuo Liao, Mingde Yao, Lizhi Wang, and Zhiwei Xiong
   - Summary: Decomposes HDR synthesis into SDR + gain map, enabling HDR generation without HDR training data or encoders.
   - Paper: https://openaccess.thecvf.com/content/ICCV2025/papers/Guan_HDR_Image_Generation_via_Gain_Map_Decomposed_Diffusion_ICCV_2025_paper.pdf | Code: https://github.com/Guanys-dar/GM-Diffusion
-- **InfoScale: Unleashing Training-free Variable-scaled Image Generation via Effective Utilization of Information** — arXiv 2025
-  - Authors: Guohui Zhang*, Jiangtong Tan*, Linjiang Huang, Zhonghang Yuan, Mingde Yao, Jie Huang, and Feng Zhao
-  - Summary: Enables training-free diffusion generation across both higher and lower target resolutions by balancing high- and low-frequency spatial information.
-  - Paper: https://arxiv.org/abs/2509.01421 | Code: https://github.com/zghhui/InfoScale
 - **DSANet: Dynamic Segment Aggregation Network for Video-Level Representation Learning** — ACM MM 2021
   - Authors: Wenhao Wu*, Yuxiang Zhao*, Yanwu Xu, Xiao Tan, Dongliang He, Zhikang Zou, Jin Ye, Yingying Li, Mingde Yao, Zichao Dong, and Yifeng Shi
   - Summary: Aggregates long- and short-range temporal video segments dynamically for efficient video-level representation learning.
@@ -115,6 +117,7 @@ At CUHK MMLab (https://www.cuhk.edu.hk/), I am a postdoctoral researcher hosted 
 - **NopeRoomGS: Indoor 3D Gaussian Splatting Optimization without Camera Pose Input** — NeurIPS 2025
   - Authors: Wenbo Li*, Yan Xu*, Mingde Yao, Fengjie Liang, Jiankai Sun, Menglu Wang, Guofeng Zhang, Linjiang Huang, and Hongsheng Li
   - Summary: Pose-free indoor 3DGS optimization without SfM, handling textureless scenes and abrupt camera motion.
+  - Paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/464012c83279e19be4cd42c25f341c92-Abstract-Conference.html
 - **Uni-ISP: Unifying the Learning of ISPs from Multiple Cameras** — IEEE T-IP 2025
   - Authors: Lingen Li, Mingde Yao, Xingyu Meng, Muquan Yu, Tianfan Xue, and Jinwei Gu
   - Summary: Device-aware neural ISP jointly learning forward and inverse pipelines across cameras (+2.4 / +1.5 dB PSNR).

@@ -68,9 +68,9 @@
         "award": [
           "ICML 2026 Oral (Top 0.7%) — PhotoAgent",
           "ECCV 2026 Oral — Drift-AR",
-          "ICLR Area Chair",
-          "Guest Editor, Pattern Recognition",
-          "ECCVW MIPI 2022 Best Paper Honorable Mention — NeSSR"
+          "ECCVW MIPI 2022 Best Paper Honorable Mention — NeSSR",
+          "2nd Place, CVPR 2022 NTIRE Burst Super-Resolution Challenge (Track 1: Synthetic)",
+          "Winner, ICCV 2019 AIM Bokeh Effect Synthesis Challenge (Track 1: Fidelity)"
         ],
         "knowsAbout": [
           "Agentic AI",
@@ -129,18 +129,18 @@
         "contributor": { "@id": "https://mdyao.github.io/#person" },
         "datePublished": "2026-11-18",
         "isPartOf": { "@type": "CreativeWork", "name": "Pika Labs Research Preview" },
-        "description": "Pika Enact lets creators direct actors, rearrange scenes, and steer the camera while video and audio are being generated. Live staging responds in under 400 ms on H100 in the low-latency setting.",
+        "description": "Real-time, controllable audio-video generation via causal streaming and self-forcing distillation. Live staging responds in under 400 ms on H100, while actor direction generates audio and video at 1.75x real time.",
         "url": "https://pika.art/blog/pika-enact"
       },
       {
         "@type": "ScholarlyArticle",
-        "name": "PhotoAgent: Agentic Photo Editing with Exploratory Visual Aesthetic Planning",
+        "name": "PhotoAgent: Exploratory Visual Aesthetic Planning with Large Vision Models",
         "author": { "@id": "https://mdyao.github.io/#person" },
         "datePublished": "2026",
         "isPartOf": { "@type": "CreativeWork", "name": "ICML 2026 (Oral, Top 0.7%)" },
         "description": "Agentic exploratory visual planning that explores alternatives and plans a sequence of edits from sparse user input.",
-        "url": "https://mdyao.github.io/PhotoAgent/",
-        "sameAs": "https://arxiv.org/pdf/2602.22809"
+        "url": "https://proceedings.mlr.press/v306/yao26r.html",
+        "sameAs": "https://mdyao.github.io/PhotoAgent/"
       },
       {
         "@type": "ScholarlyArticle",
@@ -247,7 +247,8 @@
         "author": { "@id": "https://mdyao.github.io/#person" },
         "datePublished": "2025",
         "isPartOf": { "@type": "CreativeWork", "name": "NeurIPS 2025" },
-        "description": "Pose-free indoor 3D Gaussian Splatting optimization without SfM under textureless surfaces and abrupt camera motion."
+        "description": "Pose-free indoor 3D Gaussian Splatting optimization without SfM under textureless surfaces and abrupt camera motion.",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/464012c83279e19be4cd42c25f341c92-Abstract-Conference.html"
       },
       {
         "@type": "ScholarlyArticle",
@@ -273,7 +274,7 @@
   <link rel="preload" as="image" href="./fuji/mdyao_fuji.webp" fetchpriority="high" />
   <link rel="preload" as="image" href="papers/2026-PikaEnact.webp" fetchpriority="high" />
   <link rel="preload" as="image" href="papers/2026-photoagent-input.webp" fetchpriority="high" />
-  <link rel="stylesheet" href="./style.css?v=202607g" />
+  <link rel="stylesheet" href="./style.css?v=202607n" />
 </head>
 <body id="top">
   <div class="page">
@@ -322,6 +323,16 @@
       <div class="service-list" id="service-list"></div>
     </section>
 
+    <!-- Selected Honors -->
+    <section class="section section-honors" id="honors-section" aria-labelledby="honors">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <h2 class="section-title" id="honors">Selected Honors</h2>
+        </div>
+      </div>
+      <div class="service-list" id="honors-list"></div>
+    </section>
+
     <!-- Footer -->
     <footer class="footer" id="footer"></footer>
 
@@ -333,18 +344,19 @@
       <h2>Research Areas</h2>
       <ul>
         <li>Planning &amp; Interactive AI: Pika Enact (Pika Labs Research Preview, Nov 2026, real-time interactive video-and-audio streaming with live staging, actor direction, and camera control), PhotoAgent (ICML 2026 Oral, Top 0.7%), InstantRetouch (CVPR 2026), TailSteer (arXiv 2026), Interactive Self-Supervised Denoising (IEEE T-CSVT 2023).</li>
-        <li>Fast Generation, RL &amp; Efficiency: Drift-AR (ECCV 2026 Oral, 1-NFE visual autoregressive decoding), GCPO (ICLR 2026, critical-token RLVR post-training), Realtime VFI (ICLR 2026, one-step diffusion), Bi-directional AR Diffusion VFI (CVPR 2026), FlashVSR+ (arXiv 2026, reward-yield distribution matching), StepPrune &amp; DiffPrune (arXiv 2026, MLLM/VLM visual token pruning), GM-Diffusion (ICCV 2025), InfoScale (arXiv 2025), DSANet (ACM MM 2021).</li>
+        <li>Fast Generation, RL &amp; Efficiency: Drift-AR (ECCV 2026 Oral, 1-NFE visual autoregressive decoding), GCPO (ICLR 2026, critical-token RLVR post-training), Realtime VFI (ICLR 2026, one-step diffusion), Bi-directional AR Diffusion VFI (CVPR 2026), InfoScale (TMLR 2026), FlashVSR+ (arXiv 2026, reward-yield distribution matching, fal.ai API), StepPrune &amp; DiffPrune (arXiv 2026, MLLM/VLM visual token pruning), GM-Diffusion (ICCV 2025), DSANet (ACM MM 2021).</li>
         <li>Physical Sensing &amp; Computational Photography: AnySpaceTime (arXiv 2026), PolarFree (CVPR 2025, PolaRGB 6.5K dataset), NopeRoomGS (NeurIPS 2025), Uni-ISP (IEEE T-IP 2025), NDR-Restore (IEEE T-IP 2024), NeSSR (IJCV 2024, Best Paper Honorable Mention), DL-GS (ECCV 2024), Diffusion-Promoted HDR Video (ECCVW 2024), CSNorm (ICCV 2023), ZeDuSR (CVPR 2023), HDR-BiTNet (IEEE T-MM 2023), TCNorm (NeurIPS 2023), IDR (CVPR 2023), MGDN (ACM MM 2023), BAIR (CVPR 2022), STAN (ACM MM 2022), Spectral-Depth Imaging (Optics Express 2019).</li>
       </ul>
-      <h2>Academic Service</h2>
+      <h2>Academic Service &amp; Selected Honors</h2>
       <p>Area Chair: ICLR. Guest Editor: Pattern Recognition. Reviewer: NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, IEEE T-PAMI, IJCV, IEEE T-IP, IEEE T-MM, IEEE T-CSVT.</p>
+      <p>Honors: 2nd Place, CVPR 2022 NTIRE Burst Super-Resolution Challenge (Track 1: Synthetic, team); Winner, ICCV 2019 AIM Bokeh Effect Synthesis Challenge (Track 1: Fidelity, team).</p>
       <p>Links: <a href="https://scholar.google.com/citations?user=fsE3MzwAAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://github.com/mdyao">GitHub</a> · <a href="https://www.zhihu.com/people/you-men-de">Zhihu</a> · <a href="mailto:mingdeyao@foxmail.com">mingdeyao@foxmail.com</a> · <a href="./llms.txt">Plain Text</a></p>
     </noscript>
   </div>
 
   <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">↑ Top</button>
 
-  <script src="./data.js?v=202607m"></script>
+  <script src="./data.js?v=202607n"></script>
   <script>
     (function () {
       const DATA = window.SITE_DATA;
@@ -477,7 +489,11 @@
             ? (eagerRank <= 2 ? ' fetchpriority="high" decoding="async"' : ' decoding="async"')
             : ' loading="lazy" decoding="async"';
           const main = `<img src="${esc(pub.image)}"${dims}${loadingAttrs} alt="${esc(pub.shortName)}" />`;
-          if (pub.hoverImage) {
+          if (pub.youtubeId) {
+            media = `<button type="button" class="pub-thumb has-video" title="Play demo video"
+                       aria-label="Play ${esc(pub.shortName)} demo video" aria-expanded="false"
+                       data-video-toggle="${esc(pub.id)}">${main}<span class="play-badge" aria-hidden="true"></span></button>`;
+          } else if (pub.hoverImage) {
             const hDims = pub.hoverW && pub.hoverH
               ? ` data-hover-w="${pub.hoverW}" data-hover-h="${pub.hoverH}"`
               : "";
@@ -509,6 +525,11 @@
         const links = (pub.links || []).map(
           (lk) => `<a href="${esc(lk.url)}" target="_blank" rel="noopener">${esc(lk.label)}</a>`
         );
+        if (pub.youtubeId) {
+          links.push(
+            `<button type="button" class="bib-toggle" data-video-toggle="${esc(pub.id)}" aria-expanded="false">Play Video</button>`
+          );
+        }
         if (pub.bibtex) {
           links.push(
             `<button type="button" class="bib-toggle" data-bib-id="${esc(pub.id)}" aria-expanded="false">BibTeX</button>`
@@ -517,6 +538,19 @@
 
         const bib = pub.bibtex
           ? `<div class="bib-box" id="bib-${esc(pub.id)}" hidden><button type="button" class="bib-copy" data-copy-bib="${esc(pub.id)}">Copy</button><pre>${esc(pub.bibtex)}</pre></div>`
+          : "";
+
+        const videoPanel = pub.youtubeId
+          ? `<div class="pub-video-panel" id="video-${esc(pub.id)}" data-youtube-id="${esc(pub.youtubeId)}" hidden>
+               <div class="pub-video-bar">
+                 <span>${esc(pub.shortName)} — Demo Video</span>
+                 <div class="pub-video-bar-actions">
+                   <a href="https://www.youtube.com/watch?v=${esc(pub.youtubeId)}" target="_blank" rel="noopener">YouTube ↗</a>
+                   <button type="button" class="pub-video-close" data-video-close="${esc(pub.id)}">Close</button>
+                 </div>
+               </div>
+               <div class="pub-video-frame"></div>
+             </div>`
           : "";
 
         return `
@@ -533,6 +567,7 @@
               ${links.length ? `<div class="pub-links">${links.join("")}</div>` : ""}
               ${bib}
             </div>
+            ${videoPanel}
           </article>
         `;
       }
@@ -635,7 +670,38 @@
         updateGroups();
       });
 
+      function toggleVideoPanel(pid, forceClose = false) {
+        const panel = byId("video-" + pid);
+        if (!panel) return;
+        const frame = panel.querySelector(".pub-video-frame");
+        const opening = !forceClose && panel.hidden;
+        if (opening) {
+          const ytId = panel.dataset.youtubeId;
+          frame.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ytId)}?autoplay=1&rel=0" title="Demo video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+          panel.hidden = false;
+        } else {
+          frame.innerHTML = "";
+          panel.hidden = true;
+        }
+        container.querySelectorAll(`[data-video-toggle="${pid}"]`).forEach((btn) => {
+          btn.setAttribute("aria-expanded", String(opening));
+          if (btn.classList.contains("bib-toggle")) {
+            btn.textContent = opening ? "Hide Video" : "Play Video";
+          }
+        });
+      }
+
       container.addEventListener("click", (e) => {
+        const vClose = e.target.closest("[data-video-close]");
+        if (vClose) {
+          toggleVideoPanel(vClose.dataset.videoClose, true);
+          return;
+        }
+        const vToggle = e.target.closest("[data-video-toggle]");
+        if (vToggle) {
+          toggleVideoPanel(vToggle.dataset.videoToggle);
+          return;
+        }
         const gBtn = e.target.closest("[data-group-toggle]");
         if (gBtn) {
           const gid = gBtn.dataset.groupToggle;
@@ -696,6 +762,14 @@
       byId("service-list").innerHTML = DATA.services
         .map((s) => `<div class="service-item"><strong>${esc(s.role)}:</strong> ${s.text}</div>`)
         .join("");
+      const honorsSection = byId("honors-section");
+      if (DATA.honors && DATA.honors.length) {
+        byId("honors-list").innerHTML = DATA.honors
+          .map((h) => `<div class="service-item"><strong>${esc(h.role)}:</strong> ${h.text}</div>`)
+          .join("");
+      } else if (honorsSection) {
+        honorsSection.hidden = true;
+      }
       byId("footer").innerHTML = `<span>${esc(DATA.footer.lastUpdated)}</span><span>${DATA.footer.note}</span>`;
     })();
   </script>
