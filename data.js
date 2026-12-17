@@ -40,15 +40,15 @@
     news: [
       {
         date: "Dec 2026",
-        text: `New preprint: ${a("https://robotpeak.github.io/AnySpaceTime/", "AnySpaceTime")} — feed-forward spacetime novel view synthesis from arbitrary observations.`,
+        text: `Two ICLR 2027 papers accepted: <strong>${a("https://arxiv.org/abs/2610.17552", "FlashVSR+")}</strong> (efficient video SR; ${a("https://github.com/OpenImagingLab/FlashVSR_Plus", "Code")}, ${a("https://fal.ai/models/openimaginglab/flashvsr-plus", "API")}) and another work in computational photography.`,
+      },
+      {
+        date: "Nov–Dec 2026",
+        text: `New preprints: ${a("https://robotpeak.github.io/AnySpaceTime/", "AnySpaceTime")} (spacetime view synthesis) and ${a("https://lyricccco.github.io/tailsteer/", "TailSteer")} (multi-turn editing).`,
       },
       {
         date: "Nov 2026",
         text: `<strong>${a("https://pika.art/blog/pika-enact", "Pika Enact")}</strong> · <span class="hl-accent">Research Preview</span> — real-time video and audio generation with interactive control over staging, actors, and camera movement.`,
-      },
-      {
-        date: "Oct–Nov 2026",
-        text: `New preprints: ${a("https://lyricccco.github.io/tailsteer/", "TailSteer")} (multi-turn editing) and ${a("https://arxiv.org/abs/2610.17552", "FlashVSR+")} (fast video SR).`,
       },
       {
         date: "Sep 2026",
@@ -95,8 +95,30 @@
       { id: "imaging", title: "Physical Sensing & Computational Photography" },
     ],
 
-    // 4. Publications (32 verified works with figures, 2019–2026)
+    // 4. Publications (32 verified works with figures, 2019–2027)
     publications: [
+      // 2027
+      {
+        id: "FlashVSRPlus",
+        shortName: "FlashVSR+",
+        group: "generation",
+        year: 2027,
+        yearRank: 1,
+        date: "2027-01",
+        title: "Efficient Video Super-Resolution via Hybrid Attention and Reward-Yield Distribution Matching",
+        titleUrl: "https://arxiv.org/abs/2610.17552",
+        authors: "Ruchang Yao, Shi Guo, Junhao Zhuang, Mingde Yao, Xin Cai, Jiahao Zhan, Bin Fu, Xinyuan Chen, Yu Qiao, and Tianfan Xue",
+        venue: "ICLR 2027",
+        image: "papers/2026-FlashVSRPlus.webp", imgW: 640, imgH: 332,
+        tldr: "Accelerates high-resolution one-step diffusion video super-resolution with hybrid attention and reward-aligned distribution matching.",
+        links: [
+          { label: "Paper", url: "https://arxiv.org/abs/2610.17552" },
+          { label: "Code", url: "https://github.com/OpenImagingLab/FlashVSR_Plus" },
+          { label: "Weights", url: "https://huggingface.co/ruchangyao/FlashVSR_plus" },
+          { label: "API (fal.ai)", url: "https://fal.ai/models/openimaginglab/flashvsr-plus" },
+        ],
+      },
+
       // 2026
       {
         id: "PikaEnact",
@@ -280,26 +302,6 @@
         links: [
           { label: "Paper", url: "https://arxiv.org/abs/2611.06741" },
           { label: "Project", url: "https://lyricccco.github.io/tailsteer/" },
-        ],
-      },
-      {
-        id: "FlashVSRPlus",
-        shortName: "FlashVSR+",
-        group: "generation",
-        year: 2026,
-        yearRank: 9,
-        date: "2026-10",
-        title: "Efficient Video Super-Resolution via Hybrid Attention and Reward-Yield Distribution Matching",
-        titleUrl: "https://arxiv.org/abs/2610.17552",
-        authors: "Ruchang Yao, Shi Guo, Junhao Zhuang, Mingde Yao, Xin Cai, Jiahao Zhan, Bin Fu, Xinyuan Chen, Yu Qiao, and Tianfan Xue",
-        venue: "arXiv 2026",
-        image: "papers/2026-FlashVSRPlus.webp", imgW: 640, imgH: 332,
-        tldr: "Accelerates high-resolution one-step diffusion video super-resolution with hybrid attention and reward-aligned distribution matching.",
-        links: [
-          { label: "Paper", url: "https://arxiv.org/abs/2610.17552" },
-          { label: "Code", url: "https://github.com/OpenImagingLab/FlashVSR_Plus" },
-          { label: "Weights", url: "https://huggingface.co/ruchangyao/FlashVSR_plus" },
-          { label: "API (fal.ai)", url: "https://fal.ai/models/openimaginglab/flashvsr-plus" },
         ],
       },
       {

@@ -20,6 +20,7 @@ At CUHK MMLab (https://www.cuhk.edu.hk/), I am a postdoctoral researcher hosted 
 
 ## Highlights & Recognition
 
+- **Dec 2026** — Two ICLR 2027 papers accepted: *FlashVSR+* (efficient one-step video super-resolution, deployed on fal.ai) and a work in computational photography
 - **Nov 2026** — Released *Pika Enact* (Pika Labs Research Preview): real-time video and audio generation with interactive control over staging, actors, and camera movement (https://pika.art/blog/pika-enact)
 - **Sep 2026** — Joined Pika Labs (https://pika.art/) as Head of Frontier Research
 - **ICML 2026 Oral (Top 0.7%)** — *PhotoAgent: Agentic Photo Editing with Exploratory Visual Aesthetic Planning* (first author)
@@ -37,7 +38,7 @@ At CUHK MMLab (https://www.cuhk.edu.hk/), I am a postdoctoral researcher hosted 
 - **Fast Generative Modeling, Post-Training & Efficiency**: 1-NFE visual generation, single-step diffusion distillation, hybrid autoregressive-diffusion decoding, anti-symmetric drifting, RLVR (Reinforcement Learning from Verifiable Rewards), group critical-token policy optimization (GCPO), reward-aligned distribution matching, real-time video generation, video frame interpolation (VFI), video super-resolution (VSR), multimodal LLM (MLLM) / vision-language model (VLM) visual token pruning, inference efficiency, test-time compute.
 - **Physical Sensing, 3D/4D Synthesis & Computational Photography**: Physical-world understanding, world-grounded visual modeling, feed-forward 4D spacetime novel view synthesis, pose-free 3D Gaussian Splatting (3DGS), dual-lens view synthesis, polarization imaging (6.5K PolaRGB dataset), unified multi-camera neural ISP, HDR imaging and video reconstruction, continuous spatial-spectral reconstruction, generalized image restoration and enhancement.
 
-## Publications & Research Releases (32 Works, 2019–2026)
+## Publications & Research Releases (32 Works, 2019–2027)
 
 ### 1. Planning & Interactive AI (5)
 
@@ -63,6 +64,10 @@ At CUHK MMLab (https://www.cuhk.edu.hk/), I am a postdoctoral researcher hosted 
 
 ### 2. Fast Generation, RL & Efficiency (10)
 
+- **FlashVSR+: Efficient Video Super-Resolution via Hybrid Attention and Reward-Yield Distribution Matching** — ICLR 2027
+  - Authors: Ruchang Yao, Shi Guo, Junhao Zhuang, Mingde Yao, Xin Cai, Jiahao Zhan, Bin Fu, Xinyuan Chen, Yu Qiao, and Tianfan Xue
+  - Summary: Accelerates high-resolution one-step diffusion video super-resolution with hybrid attention and reward-aligned distribution matching.
+  - Paper: https://arxiv.org/abs/2610.17552 | Code: https://github.com/OpenImagingLab/FlashVSR_Plus | Weights: https://huggingface.co/ruchangyao/FlashVSR_plus | API (fal.ai): https://fal.ai/models/openimaginglab/flashvsr-plus
 - **Drift-AR: Single-Step Visual Autoregressive Generation via Anti-Symmetric Drifting** — ECCV 2026 (**Oral**)
   - Authors: Zhen Zou, Xiaoxiao Ma, Mingde Yao, Jie Huang, Linjiang Huang, and Feng Zhao
   - Summary: Compresses each hybrid autoregressive–diffusion decoding step to genuine 1-NFE via anti-symmetric drifting, achieving a 3.8–5.5× speedup at comparable or better quality.
@@ -83,10 +88,6 @@ At CUHK MMLab (https://www.cuhk.edu.hk/), I am a postdoctoral researcher hosted 
   - Authors: Guohui Zhang*, Jiangtong Tan*, Linjiang Huang, Zhonghang Yuan, Mingde Yao, Jie Huang, and Feng Zhao
   - Summary: Enables training-free diffusion generation across both higher and lower target resolutions by balancing high- and low-frequency spatial information.
   - Paper (TMLR): https://openreview.net/forum?id=iB8PzxdpMf | arXiv: https://arxiv.org/abs/2509.01421 | Code: https://github.com/zghhui/InfoScale
-- **FlashVSR+: Efficient Video Super-Resolution via Hybrid Attention and Reward-Yield Distribution Matching** — arXiv 2026
-  - Authors: Ruchang Yao, Shi Guo, Junhao Zhuang, Mingde Yao, Xin Cai, Jiahao Zhan, Bin Fu, Xinyuan Chen, Yu Qiao, and Tianfan Xue
-  - Summary: Accelerates high-resolution one-step diffusion video super-resolution with hybrid attention and reward-aligned distribution matching.
-  - Paper: https://arxiv.org/abs/2610.17552 | Code: https://github.com/OpenImagingLab/FlashVSR_Plus | Weights: https://huggingface.co/ruchangyao/FlashVSR_plus | API (fal.ai): https://fal.ai/models/openimaginglab/flashvsr-plus
 - **StepPrune: Adaptive Sequential Visual Token Selection across Multimodal Large Language Models** — arXiv 2026
   - Authors: Hansen Zhang, Landi He, Mingde Yao, and Lijian Xu
   - Summary: Replaces independent top-K pruning with sequential visual token selection in MLLMs to avoid redundant token retention.
