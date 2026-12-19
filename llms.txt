@@ -1,6 +1,6 @@
 # Mingde Yao (姚明德)
 
-> Postdoctoral Researcher at CUHK MMLab (The Chinese University of Hong Kong), ICLR Area Chair, and Guest Editor at *Pattern Recognition*. Ph.D. from USTC (2023). Research focuses on agentic planning and human-AI interaction, real-time generative modeling (1-NFE diffusion, hybrid autoregressive-diffusion decoding, video synthesis), RLVR post-training, multimodal efficiency, 4D spacetime novel view synthesis, and physical-world computational photography.
+> Head of Frontier Research at Pika Labs and Postdoctoral Researcher at CUHK MMLab (The Chinese University of Hong Kong), ICLR Area Chair, and Guest Editor at *Pattern Recognition*. Ph.D. from USTC (2023). Research focuses on agentic planning and human-AI interaction, real-time generative modeling (1-NFE diffusion, hybrid autoregressive-diffusion decoding, video synthesis), RLVR post-training, multimodal efficiency, 4D spacetime novel view synthesis, and physical-world computational photography.
 
 ## Canonical Links
 
@@ -16,7 +16,7 @@ I aim to build AI that can both understand and interact with the physical world�
 
 Right now, I care most about three questions that don’t go away as models scale: how a system explores and plans when human intent is still taking shape, how learning can focus on the few decisions that actually change an outcome, and how to make action fast enough that latency stops shaping how people think. Earlier, I worked in computational photography—experience that still shapes how I ground visual models in the real world.
 
-At CUHK MMLab (https://www.cuhk.edu.hk/), I am a postdoctoral researcher hosted by Tianfan Xue (https://tianfan.info/), Jinwei Gu (https://www.gujinwei.org/), and Hongsheng Li (https://www.ee.cuhk.edu.hk/~hsli/). I received my Ph.D. from USTC (http://en.ustc.edu.cn/) in 2023, supervised by Zhiwei Xiong (http://staff.ustc.edu.cn/~zwxiong/).
+At Pika Labs (https://pika.art/), I lead Frontier Research—exploring real-time interactive generative systems such as Pika Enact (https://pika.art/blog/pika-enact). At CUHK MMLab (https://www.cuhk.edu.hk/), I am a postdoctoral researcher hosted by Tianfan Xue (https://tianfan.info/), Jinwei Gu (https://www.gujinwei.org/), and Hongsheng Li (https://www.ee.cuhk.edu.hk/~hsli/). I received my Ph.D. from USTC (http://en.ustc.edu.cn/) in 2023, supervised by Zhiwei Xiong (http://staff.ustc.edu.cn/~zwxiong/).
 
 ## Highlights & Recognition
 

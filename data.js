@@ -18,13 +18,13 @@
     profile: {
       name: "Mingde Yao",
       subName: "姚明德",
-      roleLine: "Postdoctoral Researcher, CUHK MMLab",
+      roleLine: "Head of Frontier Research, Pika Labs | Postdoctoral Researcher, CUHK MMLab",
       avatar: "./fuji/mdyao_fuji.webp", avatarW: 440, avatarH: 409,
       avatarAlt: "Mingde Yao (姚明德)",
       bio: [
         "I aim to build AI that can both understand and interact with the physical world—making what it thinks intuitive for people to see and steer through language, visual rendering, or real-world actions. As we explore, it should think a few steps ahead and change course as quickly as we do.",
         "Right now, I care most about three questions that don’t go away as models scale: how a system explores and plans when human intent is still taking shape, how learning can focus on the few decisions that actually change an outcome, and how to make action fast enough that latency stops shaping how people think. Earlier, I worked in computational photography—experience that still shapes how I ground visual models in the real world.",
-        `At ${a("https://www.cuhk.edu.hk/", "CUHK")} MMLab, I am a postdoctoral researcher hosted by ${a("https://tianfan.info/", "Tianfan Xue")}, ${a("https://www.gujinwei.org/", "Jinwei Gu")}, and ${a("https://www.ee.cuhk.edu.hk/~hsli/", "Hongsheng Li")}. I received my Ph.D. from ${a("http://en.ustc.edu.cn/", "USTC")} in 2023, supervised by ${a("http://staff.ustc.edu.cn/~zwxiong/", "Zhiwei Xiong")}.`,
+        `At ${a("https://pika.art/", "Pika Labs")}, I lead Frontier Research—exploring real-time interactive generative systems such as ${a("https://pika.art/blog/pika-enact", "Pika Enact")}. At ${a("https://www.cuhk.edu.hk/", "CUHK")} MMLab, I am a postdoctoral researcher hosted by ${a("https://tianfan.info/", "Tianfan Xue")}, ${a("https://www.gujinwei.org/", "Jinwei Gu")}, and ${a("https://www.ee.cuhk.edu.hk/~hsli/", "Hongsheng Li")}. I received my Ph.D. from ${a("http://en.ustc.edu.cn/", "USTC")} in 2023, supervised by ${a("http://staff.ustc.edu.cn/~zwxiong/", "Zhiwei Xiong")}.`,
       ],
       links: [
         // Upload a CV PDF and uncomment when ready:
