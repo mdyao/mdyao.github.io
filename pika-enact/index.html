@@ -4,19 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Pika Enact — Real-Time Interactive &amp; Streaming Video Generation | Mingde Yao</title>
-  <meta name="description" content="Overview of Pika Enact (Pika Labs, Nov 2026) on real-time interactive and causal streaming video generation, plus related research by Mingde Yao." />
+  <meta name="description" content="Overview of Pika Enact (Pika Labs Research Preview, Nov 2026) on real-time interactive and causal streaming audio-video generation." />
   <meta name="author" content="Mingde Yao (姚明德)" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <link rel="canonical" href="https://mdyao.github.io/pika-enact/" />
   <link rel="alternate" type="text/plain" title="Plain-text profile" href="https://mdyao.github.io/llms.txt" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="Pika Enact — Real-Time Interactive &amp; Streaming Video Generation | Mingde Yao" />
-  <meta property="og:description" content="Real-time interactive and causal streaming audio-video generation preview by Pika Labs, plus related research by Mingde Yao." />
+  <meta property="og:description" content="Real-time interactive and causal streaming audio-video generation preview by Pika Labs: Live Staging, Live Actor Direction, and Live Camera Control." />
   <meta property="og:url" content="https://mdyao.github.io/pika-enact/" />
   <meta property="og:image" content="https://mdyao.github.io/papers/2026-PikaEnact.webp" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Pika Enact — Real-Time Interactive &amp; Streaming Video Generation | Mingde Yao" />
-  <meta name="twitter:description" content="Overview of Pika Enact (Pika Labs Research Preview, Nov 2026) and Mingde Yao's research on real-time interactive and streaming video generation." />
+  <meta name="twitter:description" content="Overview of Pika Enact (Pika Labs Research Preview, Nov 2026) on real-time interactive and causal streaming audio-video generation." />
   <meta name="twitter:image" content="https://mdyao.github.io/papers/2026-PikaEnact.webp" />
   <script type="application/ld+json">
   {
@@ -86,10 +86,7 @@
         "isPartOf": { "@id": "https://mdyao.github.io/#website" },
         "publisher": { "@id": "https://mdyao.github.io/#person" },
         "breadcrumb": { "@id": "https://mdyao.github.io/pika-enact/#breadcrumb" },
-        "about": [
-          { "@id": "https://mdyao.github.io/pika-enact/#project" },
-          { "@id": "https://mdyao.github.io/#person" }
-        ],
+        "about": { "@id": "https://mdyao.github.io/pika-enact/#project" },
         "mainEntity": { "@id": "https://mdyao.github.io/pika-enact/#project" }
       }
     ]
@@ -173,17 +170,6 @@
           <li><strong>Causal Streaming Generation:</strong> Uses sliding KV cache chunked generation on top of Pika H3 Flex to stream audio-visual frames continuously rather than rendering fixed clips from scratch.</li>
           <li><strong>Self-Forcing Distribution Matching Distillation (DMD):</strong> Distills multi-step diffusion to a few steps while generating chunks from the student's own prior outputs to keep latency low and suppress autoregressive drift.</li>
           <li><strong>Synthetic Data Engines:</strong> Uses a physics-driven 3D stand-in pipeline for Live Staging drag pairs and a Blender-to-Video virtual soundstage pipeline for Live Camera Control, producing frame-aligned training data without manual labeling.</li>
-        </ul>
-      </section>
-
-      <section aria-labelledby="related">
-        <h2 id="related">Related Research by Mingde Yao</h2>
-        <ul>
-          <li><a href="../#paper-FlashVSRPlus"><strong>FlashVSR+</strong></a> (ICLR 2027) — Efficient one-step diffusion video super-resolution via hybrid attention and reward-yield distribution matching (<a href="https://fal.ai/models/openimaginglab/flashvsr-plus" target="_blank" rel="noopener">fal.ai API</a>).</li>
-          <li><a href="../#paper-DriftAR"><strong>Drift-AR</strong></a> (ECCV 2026 Oral) — Genuine 1-NFE single-step visual autoregressive–diffusion decoding via anti-symmetric drifting.</li>
-          <li><a href="../#paper-RealtimeVFI"><strong>Realtime VFI</strong></a> (ICLR 2026) — Real-time one-step diffusion video frame interpolation.</li>
-          <li><a href="../#paper-PhotoAgent"><strong>PhotoAgent</strong></a> (ICML 2026 Oral, Top 0.7%) — Exploratory multi-step visual planning from sparse human intent.</li>
-          <li><a href="../#paper-TailSteer"><strong>TailSteer</strong></a> (arXiv 2026) — Trajectory-tail steering for drift-resistant multi-turn interactive image editing.</li>
         </ul>
       </section>
     </main>
