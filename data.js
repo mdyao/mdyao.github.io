@@ -7,6 +7,7 @@
  */
 (() => {
   const a = (href, text) => `<a href="${href}" target="_blank" rel="noopener">${text}</a>`;
+  const internal = (href, text) => `<a href="${href}">${text}</a>`;
   const scholar = "https://scholar.google.com/citations?user=fsE3MzwAAAAJ&hl=en";
 
   window.SITE_DATA = {
@@ -26,7 +27,7 @@
       bio: [
         "I aim to build AI that can both understand and interact with the physical world—making what it thinks intuitive for people to see and steer through language, visual rendering, or real-world actions. As we explore, it should think a few steps ahead and change course as quickly as we do.",
         "Right now, I care most about three questions that don’t go away as models scale: how a system explores and plans when human intent is still taking shape, how learning can focus on the few decisions that actually change an outcome, and how to make action fast enough that latency stops shaping how people think. Earlier, I worked in computational photography—experience that still shapes how I ground visual models in the real world.",
-        `At ${a("https://pika.art/", "Pika Labs")}, I lead Frontier Research—exploring real-time interactive generative systems such as ${a("https://pika.art/blog/pika-enact", "Pika Enact")}. At ${a("https://www.cuhk.edu.hk/", "CUHK")} MMLab, I am a postdoctoral researcher hosted by ${a("https://tianfan.info/", "Tianfan Xue")}, ${a("https://www.gujinwei.org/", "Jinwei Gu")}, and ${a("https://www.ee.cuhk.edu.hk/~hsli/", "Hongsheng Li")}. I received my Ph.D. from ${a("http://en.ustc.edu.cn/", "USTC")} in 2023, supervised by ${a("http://staff.ustc.edu.cn/~zwxiong/", "Zhiwei Xiong")}.`,
+        `At ${a("https://pika.art/", "Pika Labs")}, I lead Frontier Research—exploring real-time interactive and streaming video generation systems such as ${internal("./pika-enact/", "Pika Enact")}. At ${a("https://www.cuhk.edu.hk/", "CUHK")} MMLab, I am a postdoctoral researcher hosted by ${a("https://tianfan.info/", "Tianfan Xue")}, ${a("https://www.gujinwei.org/", "Jinwei Gu")}, and ${a("https://www.ee.cuhk.edu.hk/~hsli/", "Hongsheng Li")}. I received my Ph.D. from ${a("http://en.ustc.edu.cn/", "USTC")} in 2023, supervised by ${a("http://staff.ustc.edu.cn/~zwxiong/", "Zhiwei Xiong")}.`,
       ],
       links: [
         // Upload a CV PDF and uncomment when ready:
@@ -50,7 +51,7 @@
       },
       {
         date: "Nov 2026",
-        text: `<strong>${a("https://pika.art/blog/pika-enact", "Pika Enact")}</strong> · <span class="hl-accent">Research Preview</span> — real-time video and audio generation with interactive control over staging, actors, and camera movement.`,
+        text: `<strong>${a("https://pika.art/blog/pika-enact", "Pika Enact")}</strong> · <span class="hl-accent">Research Preview</span> — real-time interactive and causal streaming video-and-audio generation with live staging, actor direction, and camera control (${internal("./pika-enact/", "Overview")}).`,
       },
       {
         date: "Sep 2026",
@@ -132,7 +133,7 @@
         year: 2026,
         yearRank: 0,
         date: "2026-11",
-        title: "Real-Time Interactive Video Generation",
+        title: "Real-Time Interactive & Streaming Video Generation",
         titleUrl: "https://pika.art/blog/pika-enact",
         venue: "Pika Labs · Nov 2026",
         note: "Research Preview",
@@ -140,9 +141,10 @@
         imageSrcset: "papers/2026-PikaEnact-400.webp 400w, papers/2026-PikaEnact.webp 640w",
         videoUrl: "https://cdn.pika.art/v2/creation/cms/notion/f238c1d54d34caca664f8949605fd0cc.mp4",
         youtubeId: "wPANJO-EaCw",
-        tldr: "Real-time, controllable audio-video generation via causal streaming and self-forcing distillation. Live staging responds in under 400 ms on H100, while actor direction generates audio and video at 1.75× real time.",
+        tldr: "Real-time, controllable audio-video generation via causal streaming and self-forcing distillation across live staging (under 0.4 s response on H100 in the low-latency setting, decoding included), live actor direction, and live camera control (0.51 s initial frames and 1.50× real-time subsequent chunks at 640×480 @ 24 fps on 8× NVIDIA B300).",
         links: [
-          { label: "Research Preview", url: "https://pika.art/blog/pika-enact" },
+          { label: "Overview", url: "./pika-enact/" },
+          { label: "Official Preview", url: "https://pika.art/blog/pika-enact" },
         ],
       },
       {

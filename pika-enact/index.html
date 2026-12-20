@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pika Enact — Real-Time Interactive &amp; Streaming Video Generation | Mingde Yao</title>
+  <meta name="description" content="Overview of Pika Enact (Pika Labs, Nov 2026) on real-time interactive and causal streaming video generation, and Mingde Yao's role at Pika Labs." />
+  <meta name="author" content="Mingde Yao (姚明德)" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://mdyao.github.io/pika-enact/" />
+  <link rel="alternate" type="text/plain" title="Plain-text profile" href="https://mdyao.github.io/llms.txt" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Pika Enact — Real-Time Interactive &amp; Streaming Video Generation | Mingde Yao" />
+  <meta property="og:description" content="Real-time interactive and causal streaming audio-video generation preview by Pika Labs, alongside Mingde Yao's role as Head of Frontier Research and related work." />
+  <meta property="og:url" content="https://mdyao.github.io/pika-enact/" />
+  <meta property="og:image" content="https://mdyao.github.io/papers/2026-PikaEnact.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pika Enact — Real-Time Interactive &amp; Streaming Video Generation | Mingde Yao" />
+  <meta name="twitter:description" content="Overview of Pika Enact (Pika Labs Research Preview, Nov 2026) and Mingde Yao's research on real-time interactive and streaming video generation." />
+  <meta name="twitter:image" content="https://mdyao.github.io/papers/2026-PikaEnact.webp" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://mdyao.github.io/#website",
+        "url": "https://mdyao.github.io/",
+        "name": "Mingde Yao (姚明德)",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://mdyao.github.io/#pika-labs",
+        "name": "Pika Labs",
+        "url": "https://pika.art/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://mdyao.github.io/pika-enact/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Mingde Yao",
+            "item": "https://mdyao.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pika Enact",
+            "item": "https://mdyao.github.io/pika-enact/"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://mdyao.github.io/#person",
+        "name": "Mingde Yao",
+        "alternateName": ["姚明德", "Yao Mingde", "M. Yao"],
+        "url": "https://mdyao.github.io/",
+        "jobTitle": ["Head of Frontier Research", "Postdoctoral Researcher"],
+        "description": "Joined Pika Labs in September 2026 as Head of Frontier Research, exploring real-time interactive and streaming generative systems such as Pika Enact.",
+        "worksFor": { "@id": "https://mdyao.github.io/#pika-labs" }
+      },
+      {
+        "@type": "CreativeWork",
+        "@id": "https://mdyao.github.io/pika-enact/#project",
+        "name": "Pika Enact: Real-Time Interactive Video Generation",
+        "author": { "@id": "https://mdyao.github.io/#pika-labs" },
+        "datePublished": "2026-11-18",
+        "isPartOf": { "@type": "CreativeWork", "name": "Pika Labs Research Preview" },
+        "description": "Experimental research preview by the Pika Labs team on real-time interactive and causal streaming audio-video generation built on Pika H3 Flex, covering Live Staging (under 0.4 s response on H100 in the low-latency setting, decoding included), Live Actor Direction (conversational real-time direction), and Live Camera Control (0.51 s initial frames and 1.50x real-time subsequent chunks at 640x480 @ 24 fps on 8x NVIDIA B300).",
+        "url": "https://pika.art/blog/pika-enact",
+        "sameAs": [
+          "https://pika.art/blog/pika-enact",
+          "https://www.youtube.com/watch?v=wPANJO-EaCw"
+        ],
+        "subjectOf": { "@id": "https://mdyao.github.io/pika-enact/#webpage" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://mdyao.github.io/pika-enact/#webpage",
+        "url": "https://mdyao.github.io/pika-enact/",
+        "name": "Pika Enact — Real-Time Interactive & Streaming Video Generation | Mingde Yao",
+        "inLanguage": "en",
+        "isPartOf": { "@id": "https://mdyao.github.io/#website" },
+        "publisher": { "@id": "https://mdyao.github.io/#person" },
+        "breadcrumb": { "@id": "https://mdyao.github.io/pika-enact/#breadcrumb" },
+        "about": [
+          { "@id": "https://mdyao.github.io/pika-enact/#project" },
+          { "@id": "https://mdyao.github.io/#person" }
+        ],
+        "mainEntity": { "@id": "https://mdyao.github.io/pika-enact/#project" }
+      }
+    ]
+  }
+  </script>
+  <link rel="preload" as="image" href="../papers/2026-PikaEnact.webp" imagesrcset="../papers/2026-PikaEnact-400.webp 400w, ../papers/2026-PikaEnact.webp 640w" imagesizes="(max-width: 720px) calc(100vw - 32px), 640px" fetchpriority="high" />
+  <style id="page-style">:root{--bg:#ffffff;--ink:#14171a;--text:#272b30;--muted:#525c68;--subtle:#5c6672;--link:#0f4c81;--link-hover:#0a2f52;--accent:#9f1239;--line:#e6eaef;--line-soft:#eef2f5;--wash:#f5f7f9;--max-width:780px}*,*::before,*::after{box-sizing:border-box}[hidden]{display:none !important}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.skip-link{position:absolute;left:-9999px;top:8px;z-index:100;padding:8px 14px;background:var(--ink);color:#ffffff;font-size:13.5px;font-weight:500;border-radius:4px;text-decoration:none}.skip-link:focus-visible{left:12px;color:#ffffff}#main-content:focus{outline:none}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI","PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",sans-serif;font-size:15.5px;line-height:1.66;-webkit-font-smoothing:antialiased}a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:0.2em;text-decoration-color:rgba(15,76,129,0.42);transition:color 0.14s ease,text-decoration-color 0.14s ease}a:hover,a:focus-visible{color:var(--link-hover);text-decoration-color:var(--link-hover)}a:focus-visible,button:focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:3px}strong{font-weight:600;color:var(--ink)}img,video{max-width:100%;display:block}.page{width:min(100% - 48px,var(--max-width));margin:0 auto;padding:40px 0 72px}.crumb{margin-bottom:22px;font-size:14px}.crumb a{display:inline-flex;align-items:center;min-height:32px;padding:4px 0;text-decoration:none;color:var(--muted);font-weight:500}.crumb a:hover{color:var(--link);text-decoration:underline}.kicker{margin:0 0 8px;font-size:13.5px;color:var(--muted)}.hl-accent{color:var(--accent);font-weight:600}h1{margin:0 0 12px;font-size:clamp(26px,3.6vw,33px);font-weight:600;line-height:1.24;letter-spacing:-0.025em;color:var(--ink)}.lead{margin:0 0 18px;font-size:16px;line-height:1.66;color:var(--ink)}.actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-bottom:24px;font-size:14.2px;font-weight:500}.actions a,.actions button{display:inline-flex;align-items:center;min-height:32px;padding:4px 2px;text-decoration:none}.actions a:hover,.actions button:hover{text-decoration:underline}.btn-link{border:0;background:none;color:var(--link);font:inherit;font-weight:500;cursor:pointer}.hero-media{margin:0 0 28px}.cover-btn{position:relative;display:block;width:100%;max-width:640px;padding:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--wash);cursor:pointer;line-height:0}.cover-btn img{width:100%;height:auto}.play-badge{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:999px;background:rgba(20,23,26,0.74);border:1.5px solid rgba(255,255,255,0.9);display:flex;align-items:center;justify-content:center;transition:transform 0.16s ease,background-color 0.16s ease;box-shadow:0 2px 12px rgba(0,0,0,0.28)}.play-badge::after{content:"";display:block;margin-left:4px;border-style:solid;border-width:8px 0 8px 14px;border-color:transparent transparent transparent #ffffff}.cover-btn:hover .play-badge,.cover-btn:focus-visible .play-badge{transform:translate(-50%,-50%) scale(1.07);background:rgba(20,23,26,0.9)}.caption{margin:8px 0 0;font-size:13px;color:var(--subtle)}.video-panel{margin-top:14px;max-width:740px;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#0f1114}.video-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:7px 12px;background:#171a1f;color:#d6dce3;font-size:12.5px}.video-bar-actions{display:flex;align-items:center;gap:12px}.video-bar a{display:inline-flex;align-items:center;min-height:28px;padding:2px 4px;color:#9fb3c8;font-size:12px;text-decoration:none}.video-bar a:hover{color:#ffffff;text-decoration:underline}.video-close{border:1px solid #353c45;background:transparent;color:#e6ebf1;font-size:12px;min-height:28px;padding:4px 10px;border-radius:4px;cursor:pointer}.video-close:hover{border-color:#9fb3c8;color:#ffffff}.video-frame{position:relative;width:100%;aspect-ratio:16 / 9;background:#000000}.video-frame video{position:absolute;inset:0;width:100%;height:100%;display:block;background:#000000}section{margin-top:34px}h2{margin:0 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line);font-size:19px;font-weight:600;letter-spacing:-0.015em;color:var(--ink)}p{margin:0 0 12px}ul{margin:0;padding-left:20px}li{margin:0 0 9px}.fact-table{width:100%;border-collapse:collapse;margin:10px 0 12px;font-size:14.2px}.fact-table th,.fact-table td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line-soft);vertical-align:top}.fact-table th{font-weight:600;color:var(--ink);border-bottom:1px solid var(--line)}.note-box{padding:12px 14px;background:var(--wash);border:1px solid var(--line);border-radius:5px;font-size:14.2px;color:var(--text)}.footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;font-size:13px;color:var(--subtle)}.footer a{color:var(--muted);padding:4px 0}@media (max-width:720px){.page{width:calc(100% - 32px);padding:24px 0 56px}body{line-height:1.72}.actions{gap:8px 16px}.actions a,.actions button,.crumb a,.video-close{min-height:36px;padding:6px 6px}.fact-table{font-size:13.5px}}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.play-badge{transition:none}}</style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="page">
+    <header>
+      <nav class="crumb" aria-label="Breadcrumb">
+        <a href="../">← Mingde Yao (姚明德)</a>
+      </nav>
+      <p class="kicker">Pika Labs · Nov 18, 2026 · <span class="hl-accent">Research Preview</span></p>
+      <h1>Pika Enact: Real-Time Interactive &amp; Streaming Video Generation</h1>
+      <p class="lead">An experimental research preview released by the Pika Labs team exploring live-streaming, controllable audio-video generation—shifting video creation from prompt-and-wait rendering toward directing scenes as they unfold.</p>
+      <div class="actions">
+        <a href="https://pika.art/blog/pika-enact" target="_blank" rel="noopener">Official Pika Labs Post ↗</a>
+        <button type="button" class="btn-link" id="btn-play-video" aria-controls="enact-video-panel" aria-expanded="false">Play Demo Video</button>
+        <a href="https://www.youtube.com/watch?v=wPANJO-EaCw" target="_blank" rel="noopener">YouTube ↗</a>
+        <a href="../">Homepage</a>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <figure class="hero-media">
+        <button type="button" class="cover-btn" id="btn-cover-play" aria-label="Play Pika Enact official demo video" aria-controls="enact-video-panel" aria-expanded="false">
+          <img src="../papers/2026-PikaEnact.webp" srcset="../papers/2026-PikaEnact-400.webp 400w, ../papers/2026-PikaEnact.webp 640w" sizes="(max-width: 720px) calc(100vw - 32px), 640px" width="640" height="530" fetchpriority="high" decoding="sync" alt="Pika Enact — Research Preview by Pika Labs" />
+          <span class="play-badge" aria-hidden="true"></span>
+        </button>
+        <figcaption class="caption">Cover from the official Pika Labs research preview (<a href="https://pika.art/blog/pika-enact" target="_blank" rel="noopener">pika.art/blog/pika-enact</a>). Click to play the official demo video inline.</figcaption>
+        <div class="video-panel" id="enact-video-panel" hidden>
+          <div class="video-bar">
+            <span>Pika Enact — Official Demo Video</span>
+            <div class="video-bar-actions">
+              <a href="https://www.youtube.com/watch?v=wPANJO-EaCw" target="_blank" rel="noopener">YouTube ↗</a>
+              <button type="button" class="video-close" id="btn-video-close" aria-label="Close Pika Enact demo video">Close</button>
+            </div>
+          </div>
+          <div class="video-frame" id="enact-video-frame"></div>
+        </div>
+      </figure>
+
+      <section aria-labelledby="role">
+        <h2 id="role">Role &amp; Context</h2>
+        <div class="note-box">
+          <a href="../">Mingde Yao</a> joined <a href="https://pika.art/" target="_blank" rel="noopener">Pika Labs</a> in September 2026 as <strong>Head of Frontier Research</strong>, leading frontier exploration on real-time interactive and streaming generative systems such as Pika Enact. Pika Enact is publicly credited to the Pika Labs team as an experimental research preview (published November 18, 2026) and is not a consumer release; the technical summary below strictly reflects Pika's public blog post.
+        </div>
+      </section>
+
+      <section aria-labelledby="modes">
+        <h2 id="modes">Interactive Streaming Modes (Publicly Reported)</h2>
+        <p>Built on <strong>Pika H3 Flex</strong>, Pika Enact generates synchronized video and audio in continuous sub-second chunks so creators can intervene while generation is running. According to the <a href="https://pika.art/blog/pika-enact" target="_blank" rel="noopener">official technical preview</a>, the three interactive modes report distinct speeds and settings:</p>
+        <table class="fact-table">
+          <thead>
+            <tr>
+              <th scope="col">Mode</th>
+              <th scope="col">Interaction</th>
+              <th scope="col">Publicly Reported Speed / Latency</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Live Staging</strong></td>
+              <td>Click and drag actors or objects within a playing video while pose, lighting, and shadows adapt on the fly.</td>
+              <td>On a single server, generates 1.8× faster than playback (exact GPU and resolution not specified); in the low-latency setting, responds in under 0.4 s (&lt;400 ms) on H100, decoding included (0.17 s low-latency vs. 0.7 s standard chunks).</td>
+            </tr>
+            <tr>
+              <td><strong>Live Actor Direction</strong></td>
+              <td>Speak or type direction notes directly to AI actors who remember notes across takes and respond in character.</td>
+              <td>Generates synchronized picture and sound 1.75× faster than playback (hardware, resolution, and frame rate not specified in the preview post).</td>
+            </tr>
+            <tr>
+              <td><strong>Live Camera Control</strong></td>
+              <td>Pan, push in, and orbit around an active playing scene with mouse controls.</td>
+              <td>On an 8× NVIDIA B300 node at 640×480 @ 24 fps, renders initial frames in 0.51 s and generates subsequent chunks at 1.50× real-time speed (steady-state 0.473 s per 0.708 s chunk).</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="caption">All figures above are reported by Pika Labs' November 18, 2026 research preview under each mode's stated setup and should not be generalized across unlisted hardware, resolutions, or configurations.</p>
+      </section>
+
+      <section aria-labelledby="architecture">
+        <h2 id="architecture">Key Technical Elements Disclosed</h2>
+        <ul>
+          <li><strong>Causal Streaming Generation:</strong> Uses sliding KV cache chunked generation on top of Pika H3 Flex to stream audio-visual frames continuously rather than rendering fixed clips from scratch.</li>
+          <li><strong>Self-Forcing Distribution Matching Distillation (DMD):</strong> Distills multi-step diffusion to a few steps while generating chunks from the student's own prior outputs to keep latency low and suppress autoregressive drift.</li>
+          <li><strong>Synthetic Data Engines:</strong> Uses a physics-driven 3D stand-in pipeline for Live Staging drag pairs and a Blender-to-Video virtual soundstage pipeline for Live Camera Control, producing frame-aligned training data without manual labeling.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="related">
+        <h2 id="related">Related Research by Mingde Yao</h2>
+        <p>Pika Enact connects directly to Mingde Yao's broader research on low-latency visual generation, streaming/few-step distillation, and interactive control:</p>
+        <ul>
+          <li><a href="../#paper-FlashVSRPlus"><strong>FlashVSR+</strong></a> (ICLR 2027) — Efficient one-step diffusion video super-resolution via hybrid attention and reward-yield distribution matching (<a href="https://fal.ai/models/openimaginglab/flashvsr-plus" target="_blank" rel="noopener">fal.ai API</a>).</li>
+          <li><a href="../#paper-DriftAR"><strong>Drift-AR</strong></a> (ECCV 2026 Oral) — Genuine 1-NFE single-step visual autoregressive–diffusion decoding via anti-symmetric drifting.</li>
+          <li><a href="../#paper-RealtimeVFI"><strong>Realtime VFI</strong></a> (ICLR 2026) — Real-time one-step diffusion video frame interpolation.</li>
+          <li><a href="../#paper-PhotoAgent"><strong>PhotoAgent</strong></a> (ICML 2026 Oral, Top 0.7%) — Exploratory multi-step visual planning from sparse human intent.</li>
+          <li><a href="../#paper-TailSteer"><strong>TailSteer</strong></a> (arXiv 2026) — Trajectory-tail steering for drift-resistant multi-turn interactive image editing.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span><a href="../">← Back to Mingde Yao's Homepage</a></span>
+      <span><a href="https://pika.art/blog/pika-enact" target="_blank" rel="noopener">Official Pika Enact Blog ↗</a></span>
+    </footer>
+  </div>
+
+  <div id="sr-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+  <script>
+    (function () {
+      const VIDEO_URL = "https://cdn.pika.art/v2/creation/cms/notion/f238c1d54d34caca664f8949605fd0cc.mp4";
+      const POSTER_URL = "../papers/2026-PikaEnact.webp";
+      const panel = document.getElementById("enact-video-panel");
+      const frame = document.getElementById("enact-video-frame");
+      const btnPlay = document.getElementById("btn-play-video");
+      const btnCover = document.getElementById("btn-cover-play");
+      const btnClose = document.getElementById("btn-video-close");
+      const srStatus = document.getElementById("sr-status");
+      if (!panel || !frame || !btnPlay) return;
+
+      const announce = (msg) => {
+        if (!srStatus) return;
+        srStatus.textContent = "";
+        setTimeout(() => { srStatus.textContent = msg; }, 20);
+      };
+
+      function setOpen(opening, returnFocus) {
+        if (opening) {
+          frame.innerHTML = `<video controls autoplay playsinline preload="metadata" poster="${POSTER_URL}" src="${VIDEO_URL}"></video>`;
+          panel.hidden = false;
+          announce("Opened Pika Enact demo video player.");
+        } else {
+          const vid = frame.querySelector("video");
+          if (vid) { try { vid.pause(); vid.removeAttribute("src"); vid.load(); } catch (_) {} }
+          frame.innerHTML = "";
+          panel.hidden = true;
+          announce("Closed Pika Enact demo video player.");
+        }
+        btnPlay.setAttribute("aria-expanded", String(opening));
+        btnPlay.textContent = opening ? "Hide Demo Video" : "Play Demo Video";
+        if (btnCover) btnCover.setAttribute("aria-expanded", String(opening));
+        if (!opening && returnFocus) btnPlay.focus();
+      }
+
+      btnPlay.addEventListener("click", () => setOpen(panel.hidden, false));
+      if (btnCover) btnCover.addEventListener("click", () => setOpen(panel.hidden, false));
+      if (btnClose) btnClose.addEventListener("click", () => setOpen(false, true));
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && !panel.hidden) setOpen(false, true);
+      });
+    })();
+  </script>
+</body>
+</html>
