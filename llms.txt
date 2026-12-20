@@ -5,7 +5,7 @@
 ## Key Pages & Profiles
 
 - [Homepage](https://mdyao.github.io/): Official academic and research homepage of Mingde Yao (姚明德), including bio, updates, 32 publications and releases, academic service, and honors
-- [Pika Enact — Dedicated Overview](https://mdyao.github.io/pika-enact/): Standalone page on mdyao.github.io summarizing Pika Enact's real-time interactive and causal streaming audio-video generation, Mingde Yao's role at Pika Labs, and related research
+- [Pika Enact — Dedicated Overview](https://mdyao.github.io/pika-enact/): Standalone page on mdyao.github.io summarizing Pika Enact's real-time interactive and causal streaming audio-video generation and related research
 - [Pika Enact — Official Pika Labs Post](https://pika.art/blog/pika-enact): Official Pika Labs research preview (Nov 18, 2026) covering live staging (under 0.4 s response on H100 in the low-latency setting, decoding included), conversational live actor direction, and live camera control (0.51 s initial frames and 1.50× real-time subsequent chunks at 640×480 @ 24 fps on 8× NVIDIA B300)
 - [PhotoAgent — Project Page](https://mdyao.github.io/PhotoAgent/): ICML 2026 Oral (Top 0.7%) on exploratory visual aesthetic planning with large vision models
 - [PolarFree — Project Page](https://mdyao.github.io/PolarFree/): CVPR 2025 polarization-based reflection-free imaging and the 6.5K PolaRGB dataset
