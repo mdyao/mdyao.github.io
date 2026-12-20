@@ -104,9 +104,9 @@
       </nav>
       <p class="kicker">Pika Labs · Nov 18, 2026 · <span class="hl-accent">Research Preview</span></p>
       <h1>Pika Enact: Real-Time Interactive &amp; Streaming Video Generation</h1>
-      <p class="lead">An experimental research preview released by the Pika Labs team exploring live-streaming, controllable audio-video generation—shifting video creation from prompt-and-wait rendering toward directing scenes as they unfold.</p>
+      <p class="lead">An experimental live-streaming environment from Pika Labs for controllable audio-video generation—shifting video creation from prompt-and-wait rendering toward directing scenes as they unfold.</p>
       <div class="actions">
-        <a href="https://pika.art/blog/pika-enact" target="_blank" rel="noopener">Official Pika Labs Post ↗</a>
+        <a href="https://pika.art/blog/pika-enact" target="_blank" rel="noopener">Pika Blog ↗</a>
         <button type="button" class="btn-link" id="btn-play-video" aria-controls="enact-video-panel" aria-expanded="false">Play Demo Video</button>
         <a href="https://www.youtube.com/watch?v=wPANJO-EaCw" target="_blank" rel="noopener">YouTube ↗</a>
         <a href="../">Homepage</a>
@@ -119,7 +119,7 @@
           <img src="../papers/2026-PikaEnact.webp" srcset="../papers/2026-PikaEnact-400.webp 400w, ../papers/2026-PikaEnact.webp 640w" sizes="(max-width: 720px) calc(100vw - 32px), 640px" width="640" height="530" fetchpriority="high" decoding="sync" alt="Pika Enact — Research Preview by Pika Labs" />
           <span class="play-badge" aria-hidden="true"></span>
         </button>
-        <figcaption class="caption">Cover from the official Pika Labs research preview (<a href="https://pika.art/blog/pika-enact" target="_blank" rel="noopener">pika.art/blog/pika-enact</a>). Click to play the official demo video inline.</figcaption>
+        <figcaption class="caption">Click to play the Pika Enact demo video inline, or read the full post on <a href="https://pika.art/blog/pika-enact" target="_blank" rel="noopener">pika.art/blog/pika-enact</a>.</figcaption>
         <div class="video-panel" id="enact-video-panel" hidden>
           <div class="video-bar">
             <span>Pika Enact — Official Demo Video</span>
@@ -133,38 +133,38 @@
       </figure>
 
       <section aria-labelledby="modes">
-        <h2 id="modes">Interactive Streaming Modes (Publicly Reported)</h2>
-        <p>Built on <strong>Pika H3 Flex</strong>, Pika Enact generates synchronized video and audio in continuous sub-second chunks so creators can intervene while generation is running. According to the <a href="https://pika.art/blog/pika-enact" target="_blank" rel="noopener">official technical preview</a>, the three interactive modes report distinct speeds and settings:</p>
+        <h2 id="modes">Interactive Streaming Modes</h2>
+        <p>Built on <strong>Pika H3 Flex</strong>, Pika Enact generates synchronized video and audio in continuous sub-second chunks so creators can direct scenes as they play across three modes:</p>
         <table class="fact-table">
           <thead>
             <tr>
               <th scope="col">Mode</th>
               <th scope="col">Interaction</th>
-              <th scope="col">Publicly Reported Speed / Latency</th>
+              <th scope="col">Speed / Latency</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td><strong>Live Staging</strong></td>
               <td>Click and drag actors or objects within a playing video while pose, lighting, and shadows adapt on the fly.</td>
-              <td>On a single server, generates 1.8× faster than playback (exact GPU and resolution not specified); in the low-latency setting, responds in under 0.4 s (&lt;400 ms) on H100, decoding included (0.17 s low-latency vs. 0.7 s standard chunks).</td>
+              <td>1.8× playback speed on a single server; under 0.4 s response on H100 in the low-latency setting, decoding included (0.17 s low-latency vs. 0.7 s standard chunks).</td>
             </tr>
             <tr>
               <td><strong>Live Actor Direction</strong></td>
               <td>Speak or type direction notes directly to AI actors who remember notes across takes and respond in character.</td>
-              <td>Generates synchronized picture and sound 1.75× faster than playback (hardware, resolution, and frame rate not specified in the preview post).</td>
+              <td>1.75× playback speed for synchronized picture and sound.</td>
             </tr>
             <tr>
               <td><strong>Live Camera Control</strong></td>
               <td>Pan, push in, and orbit around an active playing scene with mouse controls.</td>
-              <td>On an 8× NVIDIA B300 node at 640×480 @ 24 fps, renders initial frames in 0.51 s and generates subsequent chunks at 1.50× real-time speed (steady-state 0.473 s per 0.708 s chunk).</td>
+              <td>On 8× NVIDIA B300 (640×480 @ 24 fps): 0.51 s initial frames and 1.50× real-time subsequent chunks (0.473 s per 0.708 s chunk).</td>
             </tr>
           </tbody>
         </table>
       </section>
 
       <section aria-labelledby="architecture">
-        <h2 id="architecture">Key Technical Elements Disclosed</h2>
+        <h2 id="architecture">Technical Overview</h2>
         <ul>
           <li><strong>Causal Streaming Generation:</strong> Uses sliding KV cache chunked generation on top of Pika H3 Flex to stream audio-visual frames continuously rather than rendering fixed clips from scratch.</li>
           <li><strong>Self-Forcing Distribution Matching Distillation (DMD):</strong> Distills multi-step diffusion to a few steps while generating chunks from the student's own prior outputs to keep latency low and suppress autoregressive drift.</li>
@@ -175,7 +175,7 @@
 
     <footer class="footer">
       <span><a href="../">← Back to Mingde Yao's Homepage</a></span>
-      <span><a href="https://pika.art/blog/pika-enact" target="_blank" rel="noopener">Official Pika Enact Blog ↗</a></span>
+      <span><a href="https://pika.art/blog/pika-enact" target="_blank" rel="noopener">Pika Enact Blog ↗</a></span>
     </footer>
   </div>
 
