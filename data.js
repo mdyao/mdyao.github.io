@@ -20,6 +20,8 @@
       subName: "姚明德",
       roleLine: "Head of Frontier Research, Pika Labs | Postdoctoral Researcher, CUHK MMLab",
       avatar: "./fuji/mdyao_fuji.webp", avatarW: 440, avatarH: 409,
+      avatarSrcset: "./fuji/mdyao_fuji-264.webp 264w, ./fuji/mdyao_fuji.webp 440w",
+      avatarSizes: "(max-width: 720px) 132px, 184px",
       avatarAlt: "Mingde Yao (姚明德)",
       bio: [
         "I aim to build AI that can both understand and interact with the physical world—making what it thinks intuitive for people to see and steer through language, visual rendering, or real-world actions. As we explore, it should think a few steps ahead and change course as quickly as we do.",
@@ -110,6 +112,7 @@
         authors: "Ruchang Yao, Shi Guo, Junhao Zhuang, Mingde Yao, Xin Cai, Jiahao Zhan, Bin Fu, Xinyuan Chen, Yu Qiao, and Tianfan Xue",
         venue: "ICLR 2027",
         image: "papers/2026-FlashVSRPlus.webp", imgW: 640, imgH: 332,
+        imageSrcset: "papers/2026-FlashVSRPlus-400.webp 400w, papers/2026-FlashVSRPlus.webp 640w",
         tldr: "Accelerates high-resolution one-step diffusion video super-resolution with hybrid attention and reward-aligned distribution matching.",
         links: [
           { label: "Paper", url: "https://arxiv.org/abs/2610.17552" },
@@ -134,6 +137,7 @@
         venue: "Pika Labs · Nov 2026",
         note: "Research Preview",
         image: "papers/2026-PikaEnact.webp", imgW: 640, imgH: 530,
+        imageSrcset: "papers/2026-PikaEnact-400.webp 400w, papers/2026-PikaEnact.webp 640w",
         videoUrl: "https://cdn.pika.art/v2/creation/cms/notion/f238c1d54d34caca664f8949605fd0cc.mp4",
         youtubeId: "wPANJO-EaCw",
         tldr: "Real-time, controllable audio-video generation via causal streaming and self-forcing distillation. Live staging responds in under 400 ms on H100, while actor direction generates audio and video at 1.75× real time.",
