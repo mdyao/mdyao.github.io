@@ -1,14 +1,17 @@
 # Mingde Yao (姚明德)
 
-> Head of Frontier Research at Pika Labs and Postdoctoral Researcher at CUHK MMLab (The Chinese University of Hong Kong), ICLR Area Chair, and Guest Editor at *Pattern Recognition*. Ph.D. from USTC (2023). Research focuses on agentic planning and human-AI interaction, real-time generative modeling (1-NFE diffusion, hybrid autoregressive-diffusion decoding, video synthesis), RLVR post-training, multimodal efficiency, 4D spacetime novel view synthesis, and physical-world computational photography.
+> Head of Frontier Research at Pika Labs and Postdoctoral Researcher at CUHK MMLab (The Chinese University of Hong Kong), ICLR Area Chair, and Guest Editor at *Pattern Recognition*. Ph.D. from USTC (2023). Research focuses on real-time interactive video generation, agentic planning and human-AI interaction, 1-NFE diffusion and autoregressive decoding, RLVR post-training, multimodal efficiency, 4D spacetime novel view synthesis, and physical-world computational photography.
 
-## Canonical Links
+## Key Pages & Profiles
 
-- Homepage: https://mdyao.github.io/
-- Google Scholar: https://scholar.google.com/citations?user=fsE3MzwAAAAJ&hl=en
-- GitHub: https://github.com/mdyao
-- Email: mailto:mingdeyao@foxmail.com
-- Zhihu: https://www.zhihu.com/people/you-men-de
+- [Homepage](https://mdyao.github.io/): Official academic and research homepage of Mingde Yao (姚明德), including bio, updates, 32 publications and releases, academic service, and honors
+- [Pika Enact — Research Preview](https://pika.art/blog/pika-enact): Real-time interactive audio-video generation with live staging (<400 ms on H100), actor direction (1.75× real time), and camera control
+- [PhotoAgent — Project Page](https://mdyao.github.io/PhotoAgent/): ICML 2026 Oral (Top 0.7%) on exploratory visual aesthetic planning with large vision models
+- [PolarFree — Project Page](https://mdyao.github.io/PolarFree/): CVPR 2025 polarization-based reflection-free imaging and the 6.5K PolaRGB dataset
+- [Google Scholar](https://scholar.google.com/citations?user=fsE3MzwAAAAJ&hl=en): Full citation profile and publication list
+- [GitHub (@mdyao)](https://github.com/mdyao): Open-source code repositories and research releases
+- [Zhihu](https://www.zhihu.com/people/you-men-de): Chinese research notes and discussions
+- [Email (mingdeyao@foxmail.com)](mailto:mingdeyao@foxmail.com): Direct contact
 
 ## Research Vision & Bio
 
@@ -16,162 +19,65 @@ I aim to build AI that can both understand and interact with the physical world�
 
 Right now, I care most about three questions that don’t go away as models scale: how a system explores and plans when human intent is still taking shape, how learning can focus on the few decisions that actually change an outcome, and how to make action fast enough that latency stops shaping how people think. Earlier, I worked in computational photography—experience that still shapes how I ground visual models in the real world.
 
-At Pika Labs (https://pika.art/), I lead Frontier Research—exploring real-time interactive generative systems such as Pika Enact (https://pika.art/blog/pika-enact). At CUHK MMLab (https://www.cuhk.edu.hk/), I am a postdoctoral researcher hosted by Tianfan Xue (https://tianfan.info/), Jinwei Gu (https://www.gujinwei.org/), and Hongsheng Li (https://www.ee.cuhk.edu.hk/~hsli/). I received my Ph.D. from USTC (http://en.ustc.edu.cn/) in 2023, supervised by Zhiwei Xiong (http://staff.ustc.edu.cn/~zwxiong/).
+At [Pika Labs](https://pika.art/), I lead Frontier Research—exploring real-time interactive generative systems such as [Pika Enact](https://pika.art/blog/pika-enact). At [CUHK](https://www.cuhk.edu.hk/) MMLab, I am a postdoctoral researcher hosted by [Tianfan Xue](https://tianfan.info/), [Jinwei Gu](https://www.gujinwei.org/), and [Hongsheng Li](https://www.ee.cuhk.edu.hk/~hsli/). I received my Ph.D. from [USTC](http://en.ustc.edu.cn/) in 2023, supervised by [Zhiwei Xiong](http://staff.ustc.edu.cn/~zwxiong/).
 
 ## Highlights & Recognition
 
-- **Dec 2026** — Two ICLR 2027 papers accepted: *FlashVSR+* (efficient one-step video super-resolution, deployed on fal.ai) and a work in computational photography
-- **Nov 2026** — Released *Pika Enact* (Pika Labs Research Preview): real-time video and audio generation with interactive control over staging, actors, and camera movement (https://pika.art/blog/pika-enact)
-- **Sep 2026** — Joined Pika Labs (https://pika.art/) as Head of Frontier Research
-- **ICML 2026 Oral (Top 0.7%)** — *PhotoAgent: Agentic Photo Editing with Exploratory Visual Aesthetic Planning* (first author)
-- **ECCV 2026 Oral** — *Drift-AR: Single-Step Visual Autoregressive Generation via Anti-Symmetric Drifting*
+- **Dec 2026** — Two ICLR 2027 papers accepted: [*FlashVSR+*](https://arxiv.org/abs/2610.17552) (efficient one-step video super-resolution, deployed on [fal.ai](https://fal.ai/models/openimaginglab/flashvsr-plus)) and a work in computational photography
+- **Nov 2026** — Released [*Pika Enact*](https://pika.art/blog/pika-enact) (Pika Labs Research Preview): real-time video and audio generation with interactive control over staging, actors, and camera movement ([Demo Video](https://www.youtube.com/watch?v=wPANJO-EaCw))
+- **Sep 2026** — Joined [Pika Labs](https://pika.art/) as Head of Frontier Research
+- **ICML 2026 Oral (Top 0.7%)** — [*PhotoAgent: Exploratory Visual Aesthetic Planning with Large Vision Models*](https://proceedings.mlr.press/v306/yao26r.html) (first author; [Oral Talk](https://slideslive.com/39083519/photoagent-exploratory-visual-aesthetic-planning-with-large-vision-models))
+- **ECCV 2026 Oral** — [*Drift-AR: Single-Step Visual Autoregressive Generation via Anti-Symmetric Drifting*](https://arxiv.org/abs/2603.28049)
 - **ICLR Area Chair**
-- **Guest Editor, *Pattern Recognition*** — Special Issue on *Foundation Models and Prompting for Visual Tasks in Harsh Conditions* (https://www.sciencedirect.com/special-issue/322677/foundation-models-and-prompting-for-visual-tasks-in-harsh-conditions)
-- **ECCVW MIPI 2022 Best Paper Honorable Mention** — *NeSSR* (extended in IJCV 2024)
-- **2nd Place, CVPR 2022 NTIRE Burst Super-Resolution Challenge** (Track 1: Synthetic, team) — https://data.vision.ee.ethz.ch/cvl/ntire22/NTIRE2022AwardCertificates.pdf#page=22
-- **Winner, ICCV 2019 AIM Bokeh Effect Synthesis Challenge** (Track 1: Fidelity, team) — https://data.vision.ee.ethz.ch/cvl/aim19/AIM2019_award_certificates.pdf#page=2
+- **Guest Editor, *Pattern Recognition*** — Special Issue on [*Foundation Models and Prompting for Visual Tasks in Harsh Conditions*](https://www.sciencedirect.com/special-issue/322677/foundation-models-and-prompting-for-visual-tasks-in-harsh-conditions)
+- **ECCVW MIPI 2022 Best Paper Honorable Mention** — [*NeSSR*](https://link.springer.com/article/10.1007/s11263-024-02150-3) (extended in IJCV 2024)
+- **2nd Place, CVPR 2022 NTIRE Burst Super-Resolution Challenge** (Track 1: Synthetic, team) — [Certificate](https://data.vision.ee.ethz.ch/cvl/ntire22/NTIRE2022AwardCertificates.pdf#page=22)
+- **Winner, ICCV 2019 AIM Bokeh Effect Synthesis Challenge** (Track 1: Fidelity, team) — [Certificate](https://data.vision.ee.ethz.ch/cvl/aim19/AIM2019_award_certificates.pdf#page=2)
 - **Reviewer**: NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, IEEE T-PAMI, IJCV, IEEE T-IP, IEEE T-MM, IEEE T-CSVT
 
 ## Research Themes & Technical Expertise
 
 - **Planning, Agents & Interactive AI**: Agentic AI, multi-step visual planning, exploratory planning under underspecified user intent, human-AI interaction, steerable generative AI, multi-turn drift-resistant image editing, test-time steering, instruction-guided image retouching.
-- **Fast Generative Modeling, Post-Training & Efficiency**: 1-NFE visual generation, single-step diffusion distillation, hybrid autoregressive-diffusion decoding, anti-symmetric drifting, RLVR (Reinforcement Learning from Verifiable Rewards), group critical-token policy optimization (GCPO), reward-aligned distribution matching, real-time video generation, video frame interpolation (VFI), video super-resolution (VSR), multimodal LLM (MLLM) / vision-language model (VLM) visual token pruning, inference efficiency, test-time compute.
+- **Fast Generative Modeling, Post-Training & Efficiency**: 1-NFE visual generation, single-step diffusion distillation, self-forcing distribution matching distillation (DMD), hybrid autoregressive-diffusion decoding, anti-symmetric drifting, RLVR (Reinforcement Learning from Verifiable Rewards), group critical-token policy optimization (GCPO), reward-aligned distribution matching, real-time interactive video streaming, video frame interpolation (VFI), video super-resolution (VSR), multimodal LLM (MLLM) / vision-language model (VLM) visual token pruning, inference efficiency, test-time compute.
 - **Physical Sensing, 3D/4D Synthesis & Computational Photography**: Physical-world understanding, world-grounded visual modeling, feed-forward 4D spacetime novel view synthesis, pose-free 3D Gaussian Splatting (3DGS), dual-lens view synthesis, polarization imaging (6.5K PolaRGB dataset), unified multi-camera neural ISP, HDR imaging and video reconstruction, continuous spatial-spectral reconstruction, generalized image restoration and enhancement.
 
-## Publications & Research Releases (32 Works, 2019–2027)
+## Planning & Interactive AI (5)
 
-### 1. Planning & Interactive AI (5)
+- [Pika Enact: Real-Time Interactive Video Generation](https://pika.art/blog/pika-enact): Pika Labs · Nov 2026 (**Research Preview**). Real-time, controllable audio-video generation via causal streaming and self-forcing distillation; live staging responds in under 400 ms on H100, and actor direction generates audio and video at 1.75× real time. Links: [Research Preview](https://pika.art/blog/pika-enact), [Demo Video](https://www.youtube.com/watch?v=wPANJO-EaCw).
+- [PhotoAgent: Exploratory Visual Aesthetic Planning with Large Vision Models](https://proceedings.mlr.press/v306/yao26r.html): ICML 2026 (**Oral, Top 0.7%**). Mingde Yao, Zhiyuan You, King-Man Tam, Menglu Wang, and Tianfan Xue. Explores visual alternatives and plans a sequence of edits from sparse user input. Links: [Paper (PMLR)](https://proceedings.mlr.press/v306/yao26r.html), [arXiv](https://arxiv.org/pdf/2602.22809), [Oral Talk](https://slideslive.com/39083519/photoagent-exploratory-visual-aesthetic-planning-with-large-vision-models), [Project](https://mdyao.github.io/PhotoAgent/), [GitHub](https://github.com/mdyao/PhotoAgent).
+- [InstantRetouch: Efficient and High-Fidelity Instruction-Guided Image Retouching with Bilateral Space](https://gnwekge78707.github.io/instantRetouch/): CVPR 2026. Jiarui Wu, Yujin Wang, Ruikang Li, Fan Zhang, Mingde Yao, and Tianfan Xue. One-step bilateral grid prediction achieving a 70–900× speedup without content drift. Links: [Paper](https://gnwekge78707.github.io/papers/DistilledBilateral___CVPR_2026__arxiv_.pdf), [Project](https://gnwekge78707.github.io/instantRetouch/), [Code](https://github.com/OpenImagingLab/InstantRetouch).
+- [TailSteer: Trajectory-Tail Steering for Drift-Resistant Multi-turn Image Editing](https://lyricccco.github.io/tailsteer/): arXiv 2026. Ruikang Li, Zixuan Chen, Jiarui Wu, Mingde Yao, Yiyuan Zhang, Yujin Wang, Hanming Deng, Lewei Lu, and Tianfan Xue. Prevents cumulative visual drift across multi-turn editing without retraining. Links: [Paper](https://arxiv.org/abs/2611.06741), [Project](https://lyricccco.github.io/tailsteer/).
+- [Towards Interactive Self-Supervised Denoising](https://ieeexplore.ieee.org/abstract/document/10059001): IEEE T-CSVT 2023. Mingde Yao, Dongliang He, Xin Li, Fu Li, and Zhiwei Xiong. Self-supervised denoising without clean targets with interactive user control. Links: [Paper](https://ieeexplore.ieee.org/abstract/document/10059001), [Code](https://github.com/mdyao/Interact_Self_supervised_denoising).
 
-- **Pika Enact: Real-Time Interactive Video Generation** — Pika Labs · Nov 2026 (**Research Preview**)
-  - Summary: Real-time, controllable audio-video generation via causal streaming and self-forcing distillation. Live staging responds in under 400 ms on H100, while actor direction generates audio and video at 1.75× real time.
-  - Research Preview: https://pika.art/blog/pika-enact | Video: https://www.youtube.com/watch?v=wPANJO-EaCw
-- **PhotoAgent: Exploratory Visual Aesthetic Planning with Large Vision Models** — ICML 2026 (**Oral, Top 0.7%**)
-  - Authors: Mingde Yao, Zhiyuan You, King-Man Tam, Menglu Wang, and Tianfan Xue
-  - Summary: Explores visual alternatives and plans a sequence of edits from sparse user input.
-  - Paper (PMLR): https://proceedings.mlr.press/v306/yao26r.html | arXiv: https://arxiv.org/pdf/2602.22809 | Oral Talk: https://slideslive.com/39083519/photoagent-exploratory-visual-aesthetic-planning-with-large-vision-models | Project: https://mdyao.github.io/PhotoAgent/ | GitHub: https://github.com/mdyao/PhotoAgent
-- **InstantRetouch: Efficient and High-Fidelity Instruction-Guided Image Retouching with Bilateral Space** — CVPR 2026
-  - Authors: Jiarui Wu, Yujin Wang, Ruikang Li, Fan Zhang, Mingde Yao, and Tianfan Xue
-  - Summary: One-step bilateral grid prediction for instruction-guided retouching achieving a 70–900× speedup without content drift.
-  - Paper: https://gnwekge78707.github.io/papers/DistilledBilateral___CVPR_2026__arxiv_.pdf | Project: https://gnwekge78707.github.io/instantRetouch/ | Code: https://github.com/OpenImagingLab/InstantRetouch
-- **TailSteer: Trajectory-Tail Steering for Drift-Resistant Multi-turn Image Editing** — arXiv 2026
-  - Authors: Ruikang Li, Zixuan Chen, Jiarui Wu, Mingde Yao, Yiyuan Zhang, Yujin Wang, Hanming Deng, Lewei Lu, and Tianfan Xue
-  - Summary: Prevents cumulative visual drift across multi-turn interactive image editing by steering the terminal trajectory tail without retraining the base model.
-  - Paper: https://arxiv.org/abs/2611.06741 | Project: https://lyricccco.github.io/tailsteer/
-- **Towards Interactive Self-Supervised Denoising** — IEEE T-CSVT 2023
-  - Authors: Mingde Yao, Dongliang He, Xin Li, Fu Li, and Zhiwei Xiong
-  - Summary: Self-supervised denoising without clean targets while enabling interactive user control.
-  - Paper: https://ieeexplore.ieee.org/abstract/document/10059001 | Code: https://github.com/mdyao/Interact_Self_supervised_denoising
+## Fast Generation, RL & Efficiency (10)
 
-### 2. Fast Generation, RL & Efficiency (10)
+- [FlashVSR+: Efficient Video Super-Resolution via Hybrid Attention and Reward-Yield Distribution Matching](https://arxiv.org/abs/2610.17552): ICLR 2027. Ruchang Yao, Shi Guo, Junhao Zhuang, Mingde Yao, Xin Cai, Jiahao Zhan, Bin Fu, Xinyuan Chen, Yu Qiao, and Tianfan Xue. Accelerates high-resolution one-step diffusion video super-resolution with hybrid attention and reward-aligned distribution matching. Links: [Paper](https://arxiv.org/abs/2610.17552), [Code](https://github.com/OpenImagingLab/FlashVSR_Plus), [Weights](https://huggingface.co/ruchangyao/FlashVSR_plus), [API (fal.ai)](https://fal.ai/models/openimaginglab/flashvsr-plus).
+- [Drift-AR: Single-Step Visual Autoregressive Generation via Anti-Symmetric Drifting](https://arxiv.org/abs/2603.28049): ECCV 2026 (**Oral**). Zhen Zou, Xiaoxiao Ma, Mingde Yao, Jie Huang, Linjiang Huang, and Feng Zhao. Compresses hybrid autoregressive-diffusion decoding steps to 1-NFE (3.8–5.5× speedup). Links: [Paper](https://arxiv.org/pdf/2603.28049), [Code](https://github.com/aSleepyTree/Drift-AR).
+- [GCPO: Group Critical-token Policy Optimization for Autoregressive Image Generation](https://arxiv.org/pdf/2509.22485): ICLR 2026. Guohui Zhang, Hu Yu, Xiaoxiao Ma, Jinghao Zhang, Yaning Pan, Mingde Yao, Jie Xiao, Linjiang Huang, and Feng Zhao. RLVR post-training focused on the 30% most critical visual tokens. Links: [Paper](https://arxiv.org/pdf/2509.22485), [Code](https://github.com/zghhui/GCPO).
+- [Realtime Video Frame Interpolation using One-Step Diffusion Sampling](https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026realtime.pdf): ICLR 2026. Yongrui Ma, Shijie Zhao, Mingde Yao, Junlin Li, Li Zhang, Xiaohong Liu, Qi Dou, Jinwei Gu, and Tianfan Xue. One-step diffusion VFI running at 17 FPS (1024×576), up to 44× faster than Wan. Links: [Paper](https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026realtime.pdf), [OpenReview](https://openreview.net/pdf?id=SoPSI570Ap).
+- [Bi-directional Autoregressive Diffusion for Large Complex Motion Interpolation](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Bi-directional_Autoregressive_Diffusion_for_Large_Complex_Motion_Interpolation_CVPR_2026_paper.html): CVPR 2026. Yongrui Ma, Shijie Zhao, Mingde Yao, Junlin Li, Li Zhang, Xiaohong Liu, Qi Dou, Jinwei Gu, and Tianfan Xue. Autoregressive diffusion for large-motion video interpolation, 3× faster than Wan. Links: [Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Bi-directional_Autoregressive_Diffusion_for_Large_Complex_Motion_Interpolation_CVPR_2026_paper.html).
+- [InfoScale: Unleashing Training-free Variable-scaled Image Generation via Effective Utilization of Information](https://openreview.net/forum?id=iB8PzxdpMf): TMLR 2026. Guohui Zhang*, Jiangtong Tan*, Linjiang Huang, Zhonghang Yuan, Mingde Yao, Jie Huang, and Feng Zhao. Training-free variable-resolution diffusion generation. Links: [Paper (TMLR)](https://openreview.net/forum?id=iB8PzxdpMf), [arXiv](https://arxiv.org/abs/2509.01421), [Code](https://github.com/zghhui/InfoScale).
+- [StepPrune: Adaptive Sequential Visual Token Selection across Multimodal Large Language Models](https://arxiv.org/abs/2609.13804): arXiv 2026. Hansen Zhang, Landi He, Mingde Yao, and Lijian Xu. Sequential visual token selection in MLLMs to avoid redundant token retention. Links: [Paper](https://arxiv.org/abs/2609.13804).
+- [DiffPrune: Differentiable Information Throttling for Token Pruning in Vision-Language Models](https://arxiv.org/abs/2608.01985): arXiv 2026. Landi He, Mingde Yao, Shawn Young, and Lijian Xu. Continuous differentiable information throttling for VLM token reduction. Links: [Paper](https://arxiv.org/abs/2608.01985).
+- [GM-Diffusion: HDR Image Generation via Gain Map Decomposed Diffusion](https://openaccess.thecvf.com/content/ICCV2025/papers/Guan_HDR_Image_Generation_via_Gain_Map_Decomposed_Diffusion_ICCV_2025_paper.pdf): ICCV 2025. Yuanshen Guan, Ruikang Xu, Yinuo Liao, Mingde Yao, Lizhi Wang, and Zhiwei Xiong. Gain-map decomposed HDR generation without HDR training data. Links: [Paper](https://openaccess.thecvf.com/content/ICCV2025/papers/Guan_HDR_Image_Generation_via_Gain_Map_Decomposed_Diffusion_ICCV_2025_paper.pdf), [Code](https://github.com/Guanys-dar/GM-Diffusion).
+- [DSANet: Dynamic Segment Aggregation Network for Video-Level Representation Learning](https://arxiv.org/abs/2105.12085): ACM MM 2021. Wenhao Wu*, Yuxiang Zhao*, Yanwu Xu, Xiao Tan, Dongliang He, Zhikang Zou, Jin Ye, Yingying Li, Mingde Yao, Zichao Dong, and Yifeng Shi. Dynamic temporal segment aggregation for video representation learning. Links: [Paper](https://arxiv.org/abs/2105.12085), [Code](https://github.com/whwu95/DSANet).
 
-- **FlashVSR+: Efficient Video Super-Resolution via Hybrid Attention and Reward-Yield Distribution Matching** — ICLR 2027
-  - Authors: Ruchang Yao, Shi Guo, Junhao Zhuang, Mingde Yao, Xin Cai, Jiahao Zhan, Bin Fu, Xinyuan Chen, Yu Qiao, and Tianfan Xue
-  - Summary: Accelerates high-resolution one-step diffusion video super-resolution with hybrid attention and reward-aligned distribution matching.
-  - Paper: https://arxiv.org/abs/2610.17552 | Code: https://github.com/OpenImagingLab/FlashVSR_Plus | Weights: https://huggingface.co/ruchangyao/FlashVSR_plus | API (fal.ai): https://fal.ai/models/openimaginglab/flashvsr-plus
-- **Drift-AR: Single-Step Visual Autoregressive Generation via Anti-Symmetric Drifting** — ECCV 2026 (**Oral**)
-  - Authors: Zhen Zou, Xiaoxiao Ma, Mingde Yao, Jie Huang, Linjiang Huang, and Feng Zhao
-  - Summary: Compresses each hybrid autoregressive–diffusion decoding step to genuine 1-NFE via anti-symmetric drifting, achieving a 3.8–5.5× speedup at comparable or better quality.
-  - Paper: https://arxiv.org/pdf/2603.28049 | Code: https://github.com/aSleepyTree/Drift-AR
-- **GCPO: Group Critical-token Policy Optimization for Autoregressive Image Generation** — ICLR 2026
-  - Authors: Guohui Zhang, Hu Yu, Xiaoxiao Ma, Jinghao Zhang, Yaning Pan, Mingde Yao, Jie Xiao, Linjiang Huang, and Feng Zhao
-  - Summary: RLVR post-training focused on the 30% most critical visual tokens in autoregressive image generation, outperforming full-token optimization.
-  - Paper: https://arxiv.org/pdf/2509.22485 | Code: https://github.com/zghhui/GCPO
-- **Realtime Video Frame Interpolation using One-Step Diffusion Sampling** — ICLR 2026
-  - Authors: Yongrui Ma, Shijie Zhao, Mingde Yao, Junlin Li, Li Zhang, Xiaohong Liu, Qi Dou, Jinwei Gu, and Tianfan Xue
-  - Summary: One-step diffusion video frame interpolation running at 17 FPS (1024×576), up to 44× faster than Wan.
-  - Paper: https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026realtime.pdf | OpenReview: https://openreview.net/pdf?id=SoPSI570Ap
-- **Bi-directional Autoregressive Diffusion for Large Complex Motion Interpolation** — CVPR 2026
-  - Authors: Yongrui Ma, Shijie Zhao, Mingde Yao, Junlin Li, Li Zhang, Xiaohong Liu, Qi Dou, Jinwei Gu, and Tianfan Xue
-  - Summary: Autoregressive diffusion for large-motion video interpolation, running 3× faster than Wan.
-  - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Bi-directional_Autoregressive_Diffusion_for_Large_Complex_Motion_Interpolation_CVPR_2026_paper.html
-- **InfoScale: Unleashing Training-free Variable-scaled Image Generation via Effective Utilization of Information** — TMLR 2026
-  - Authors: Guohui Zhang*, Jiangtong Tan*, Linjiang Huang, Zhonghang Yuan, Mingde Yao, Jie Huang, and Feng Zhao
-  - Summary: Enables training-free diffusion generation across both higher and lower target resolutions by balancing high- and low-frequency spatial information.
-  - Paper (TMLR): https://openreview.net/forum?id=iB8PzxdpMf | arXiv: https://arxiv.org/abs/2509.01421 | Code: https://github.com/zghhui/InfoScale
-- **StepPrune: Adaptive Sequential Visual Token Selection across Multimodal Large Language Models** — arXiv 2026
-  - Authors: Hansen Zhang, Landi He, Mingde Yao, and Lijian Xu
-  - Summary: Replaces independent top-K pruning with sequential visual token selection in MLLMs to avoid redundant token retention.
-  - Paper: https://arxiv.org/abs/2609.13804
-- **DiffPrune: Differentiable Information Throttling for Token Pruning in Vision-Language Models** — arXiv 2026
-  - Authors: Landi He, Mingde Yao, Shawn Young, and Lijian Xu
-  - Summary: Replaces hard discrete surrogate-gradient pruning with continuous differentiable information throttling for VLM token reduction.
-  - Paper: https://arxiv.org/abs/2608.01985
-- **GM-Diffusion: HDR Image Generation via Gain Map Decomposed Diffusion** — ICCV 2025
-  - Authors: Yuanshen Guan, Ruikang Xu, Yinuo Liao, Mingde Yao, Lizhi Wang, and Zhiwei Xiong
-  - Summary: Decomposes HDR synthesis into SDR + gain map, enabling HDR generation without HDR training data or encoders.
-  - Paper: https://openaccess.thecvf.com/content/ICCV2025/papers/Guan_HDR_Image_Generation_via_Gain_Map_Decomposed_Diffusion_ICCV_2025_paper.pdf | Code: https://github.com/Guanys-dar/GM-Diffusion
-- **DSANet: Dynamic Segment Aggregation Network for Video-Level Representation Learning** — ACM MM 2021
-  - Authors: Wenhao Wu*, Yuxiang Zhao*, Yanwu Xu, Xiao Tan, Dongliang He, Zhikang Zou, Jin Ye, Yingying Li, Mingde Yao, Zichao Dong, and Yifeng Shi
-  - Summary: Aggregates long- and short-range temporal video segments dynamically for efficient video-level representation learning.
-  - Paper: https://arxiv.org/abs/2105.12085 | Code: https://github.com/whwu95/DSANet
+## Physical Sensing & Computational Photography (17)
 
-### 3. Physical Sensing & Computational Photography (17)
-
-- **AnySpaceTime: Feed-Forward Spacetime Novel View Synthesis from Arbitrary Observations** — arXiv 2026
-  - Authors: Qingshan Li*, Wenbo Li*, King Man Tam, Bohao Zhang, Mingde Yao, Wenge Rong, Si Liu, and Linjiang Huang
-  - Summary: Unified feed-forward framework rendering dynamic scenes at arbitrary viewpoints and timestamps from arbitrary unposed or sparse observations.
-  - Paper: https://arxiv.org/abs/2612.04781 | Project: https://robotpeak.github.io/AnySpaceTime/ | Code: https://github.com/RobotPeak/AnySpaceTime | Weights: https://huggingface.co/CastlePeak/AnySpaceTime
-- **PolarFree: Polarization-based Reflection-Free Imaging** — CVPR 2025
-  - Authors: Mingde Yao, Menglu Wang, King-Man Tam, Lingen Li, Tianfan Xue, and Jinwei Gu
-  - Summary: Combines RGB with polarization measurements to separate glass reflections from the scene behind and releases PolaRGB, a 6.5K dataset (8× larger than prior benchmarks).
-  - Paper: https://arxiv.org/abs/2503.18055 | Project: https://mdyao.github.io/PolarFree/ | Code: https://github.com/mdyao/PolarFree | Dataset: https://huggingface.co/datasets/Mingde/PolaRGB
-- **NopeRoomGS: Indoor 3D Gaussian Splatting Optimization without Camera Pose Input** — NeurIPS 2025
-  - Authors: Wenbo Li*, Yan Xu*, Mingde Yao, Fengjie Liang, Jiankai Sun, Menglu Wang, Guofeng Zhang, Linjiang Huang, and Hongsheng Li
-  - Summary: Pose-free indoor 3DGS optimization without SfM, handling textureless scenes and abrupt camera motion.
-  - Paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/464012c83279e19be4cd42c25f341c92-Abstract-Conference.html
-- **Uni-ISP: Unifying the Learning of ISPs from Multiple Cameras** — IEEE T-IP 2025
-  - Authors: Lingen Li, Mingde Yao, Xingyu Meng, Muquan Yu, Tianfan Xue, and Jinwei Gu
-  - Summary: Device-aware neural ISP jointly learning forward and inverse pipelines across cameras (+2.4 / +1.5 dB PSNR).
-  - Paper: https://arxiv.org/abs/2406.01003 | Project: https://lg-li.github.io/project/uni-isp | Dataset: https://lg-li.github.io/dataset/five-cam
-- **NDR-Restore: Neural Degradation Representation Learning for All-In-One Image Restoration** — IEEE T-IP 2024
-  - Authors: Mingde Yao, Ruikang Xu, Yuanshen Guan, Jie Huang, and Zhiwei Xiong
-  - Summary: Learns a shared neural degradation representation so a single model adapts across diverse real-world corruptions.
-  - Paper: https://arxiv.org/abs/2310.12848 | Code: https://github.com/mdyao/NDR-Restore
-- **NeSSR: Continuous Spatial-Spectral Reconstruction via Implicit Neural Representation** — IJCV 2024 (Extended from ECCVW MIPI 2022, **Best Paper Honorable Mention**)
-  - Authors: Ruikang Xu, Mingde Yao, Chang Chen, Lizhi Wang, and Zhiwei Xiong
-  - Summary: Reconstructs continuous spectra from RGB observations at arbitrary spatial and spectral resolutions.
-  - Journal: https://link.springer.com/article/10.1007/s11263-024-02150-3 | Conference: https://arxiv.org/pdf/2112.13003.pdf | Code: https://github.com/XrKang/NeSSR
-- **DL-GS: High-Resolution and Few-Shot View Synthesis from Asymmetric Dual-Lens Inputs** — ECCV 2024
-  - Authors: Ruikang Xu, Mingde Yao, Yue Li, Yueyi Zhang, and Zhiwei Xiong
-  - Summary: Exploits asymmetric wide-angle and telephoto dual-lens smartphone captures for high-resolution few-shot 3D Gaussian Splatting.
-  - Paper: https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/00368.pdf | Code: https://github.com/XrKang/DL-GS
-- **Diffusion-Promoted HDR Video Reconstruction** — ECCVW 2024
-  - Authors: Yuanshen Guan, Ruikang Xu, Mingde Yao, Ruisheng Gao, Lizhi Wang, and Zhiwei Xiong
-  - Summary: Uses diffusion priors to hallucinate missing high-dynamic-range details and suppress temporal artifacts in HDR video reconstruction.
-  - Paper: https://arxiv.org/abs/2406.08204 | Proceedings: https://doi.org/10.1007/978-3-031-91838-4_2
-- **CSNorm: Generalized Lightness Adaptation with Channel Selective Normalization** — ICCV 2023
-  - Authors: Mingde Yao*, Jie Huang*, Xin Jin, Ruikang Xu, Shenglong Zhou, Man Zhou, and Zhiwei Xiong
-  - Summary: Selectively normalizes lightness-sensitive channels so enhancement models generalize to unseen lighting without retraining.
-  - Paper: https://openaccess.thecvf.com/content/ICCV2023/papers/Yao_Generalized_Lightness_Adaptation_with_Channel_Selective_Normalization_ICCV_2023_paper.pdf | Code: https://github.com/mdyao/CSN-Net-ICCV2023
-- **ZeDuSR: Zero-Shot Dual-Lens Super-Resolution** — CVPR 2023
-  - Authors: Ruikang Xu*, Mingde Yao*, and Zhiwei Xiong
-  - Summary: Learns image-specific priors directly from a dual-lens pair for super-resolution without external training data.
-  - Paper: https://openaccess.thecvf.com/content/CVPR2023/papers/Xu_Zero-Shot_Dual-Lens_Super-Resolution_CVPR_2023_paper.pdf | Code: https://github.com/XrKang/ZeDuSR
-- **HDR-BiTNet: Bidirectional Translation between HD-SDR and UHD-HDR Videos** — IEEE T-MM 2023
-  - Authors: Mingde Yao, Dongliang He, Xin Li, Zhihong Pan, and Zhiwei Xiong
-  - Summary: Joint spatial super-resolution and dynamic range conversion for bidirectional HD-SDR ↔ UHD-HDR video translation.
-  - Paper: https://ieeexplore.ieee.org/abstract/document/10025794 | Code: https://github.com/mdyao/HDR-BiTNet
-- **TCNorm: Transition-Constant Normalization for Image Enhancement** — NeurIPS 2023
-  - Authors: Jie Huang, Man Zhou, Jinghao Zhang, Gang Yang, Mingde Yao, Chongyi Li, Zhiwei Xiong, and Feng Zhao
-  - Summary: Parameter-free, plug-and-play transition-constant normalization with dual invertible streams to boost diverse image enhancement architectures.
-  - Paper: https://proceedings.neurips.cc/paper_files/paper/2023/file/4163873c9ad623a87989d0a6eefe9442-Paper-Conference.pdf | Code: https://github.com/huangkevinj/TCNorm
-- **IDR: Ingredient-oriented Multi-Degradation Learning for Image Restoration** — CVPR 2023
-  - Authors: Jinghao Zhang, Jie Huang, Mingde Yao, Zizheng Yang, Hu Yu, Man Zhou, and Feng Zhao
-  - Summary: Decomposes mixed degradations into composable ingredients for multi-degradation image restoration.
-  - Paper: https://openaccess.thecvf.com/content/CVPR2023/papers/Zhang_Ingredient-Oriented_Multi-Degradation_Learning_for_Image_Restoration_CVPR_2023_paper.pdf | Code: https://github.com/JingHao99/IDR-Ingredients-oriented-Degradation-Reformulation
-- **MGDN: Mutual-Guided Dynamic Network for Image Fusion** — ACM MM 2023
-  - Authors: Yuanshen Guan, Ruikang Xu, Mingde Yao, Lizhi Wang, and Zhiwei Xiong
-  - Summary: Uses mutual-guided spatially variant dynamic filters to extract complementary modality information for multi-focus and multi-modal image fusion.
-  - Paper: https://arxiv.org/abs/2308.12538 | Code: https://github.com/Guanys-dar/MGDN
-- **BAIR: Towards Bidirectional Arbitrary Image Rescaling: Joint Optimization and Cycle Idempotence** — CVPR 2022
-  - Authors: Zhihong Pan, Baopu Li, Dongliang He, Mingde Yao, Wenhao Wu, Tianwei Lin, Xin Li, and Errui Ding
-  - Summary: Jointly optimizes arbitrary-scale downscaling and upscaling with cycle idempotence for high-fidelity bidirectional image rescaling.
-  - Paper: https://arxiv.org/abs/2203.00911 | DOI: https://doi.org/10.1109/cvpr52688.2022.01687
-- **STAN: Structure- and Texture-Aware Learning for Low-Light Image Enhancement** — ACM MM 2022
-  - Authors: Jinghao Zhang, Jie Huang, Mingde Yao, Man Zhou, and Feng Zhao
-  - Summary: Separately models structural contours and fine textures to suppress noise while restoring crisp details in low-light photography.
-  - Paper: https://doi.org/10.1145/3503161.3548359
-- **Spectral-Depth Imaging with Deep Learning Based Reconstruction** — Optics Express 2019
-  - Authors: Mingde Yao, Zhiwei Xiong, Lizhi Wang, Dong Liu, and Xuejin Chen
-  - Summary: Joint spectral and depth imaging with end-to-end deep reconstruction.
-  - Paper: https://opg.optica.org/oe/fulltext.cfm?uri=oe-27-26-38312
+- [AnySpaceTime: Feed-Forward Spacetime Novel View Synthesis from Arbitrary Observations](https://robotpeak.github.io/AnySpaceTime/): arXiv 2026. Qingshan Li*, Wenbo Li*, King Man Tam, Bohao Zhang, Mingde Yao, Wenge Rong, Si Liu, and Linjiang Huang. Feed-forward dynamic scene rendering at arbitrary viewpoints and timestamps. Links: [Paper](https://arxiv.org/abs/2612.04781), [Project](https://robotpeak.github.io/AnySpaceTime/), [Code](https://github.com/RobotPeak/AnySpaceTime), [Weights](https://huggingface.co/CastlePeak/AnySpaceTime).
+- [PolarFree: Polarization-based Reflection-Free Imaging](https://mdyao.github.io/PolarFree/): CVPR 2025. Mingde Yao, Menglu Wang, King-Man Tam, Lingen Li, Tianfan Xue, and Jinwei Gu. Polarization-based reflection removal and the 6.5K PolaRGB dataset (8× larger than prior benchmarks). Links: [Paper](https://arxiv.org/abs/2503.18055), [Project](https://mdyao.github.io/PolarFree/), [Code](https://github.com/mdyao/PolarFree), [PolaRGB Dataset](https://huggingface.co/datasets/Mingde/PolaRGB).
+- [NopeRoomGS: Indoor 3D Gaussian Splatting Optimization without Camera Pose Input](https://proceedings.neurips.cc/paper_files/paper/2025/hash/464012c83279e19be4cd42c25f341c92-Abstract-Conference.html): NeurIPS 2025. Wenbo Li*, Yan Xu*, Mingde Yao, Fengjie Liang, Jiankai Sun, Menglu Wang, Guofeng Zhang, Linjiang Huang, and Hongsheng Li. Pose-free indoor 3DGS optimization without SfM. Links: [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/464012c83279e19be4cd42c25f341c92-Abstract-Conference.html).
+- [Uni-ISP: Unifying the Learning of ISPs from Multiple Cameras](https://lg-li.github.io/project/uni-isp): IEEE T-IP 2025. Lingen Li, Mingde Yao, Xingyu Meng, Muquan Yu, Tianfan Xue, and Jinwei Gu. Device-aware neural ISP across cameras (+2.4 / +1.5 dB PSNR). Links: [Paper](https://arxiv.org/abs/2406.01003), [Project](https://lg-li.github.io/project/uni-isp), [FiveCam Dataset](https://lg-li.github.io/dataset/five-cam).
+- [NDR-Restore: Neural Degradation Representation Learning for All-In-One Image Restoration](https://arxiv.org/abs/2310.12848): IEEE T-IP 2024. Mingde Yao, Ruikang Xu, Yuanshen Guan, Jie Huang, and Zhiwei Xiong. Shared neural degradation representation for all-in-one restoration. Links: [Paper](https://arxiv.org/abs/2310.12848), [Code](https://github.com/mdyao/NDR-Restore).
+- [NeSSR: Continuous Spatial-Spectral Reconstruction via Implicit Neural Representation](https://link.springer.com/article/10.1007/s11263-024-02150-3): IJCV 2024 (Extended from ECCVW MIPI 2022, **Best Paper Honorable Mention**). Ruikang Xu, Mingde Yao, Chang Chen, Lizhi Wang, and Zhiwei Xiong. Continuous spatial-spectral reconstruction from RGB. Links: [Journal PDF](https://link.springer.com/article/10.1007/s11263-024-02150-3), [Conference PDF](https://arxiv.org/pdf/2112.13003.pdf), [Code](https://github.com/XrKang/NeSSR).
+- [DL-GS: High-Resolution and Few-Shot View Synthesis from Asymmetric Dual-Lens Inputs](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/00368.pdf): ECCV 2024. Ruikang Xu, Mingde Yao, Yue Li, Yueyi Zhang, and Zhiwei Xiong. Dual-lens smartphone captures for high-resolution few-shot 3DGS. Links: [Paper](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/00368.pdf), [Code](https://github.com/XrKang/DL-GS).
+- [Diffusion-Promoted HDR Video Reconstruction](https://arxiv.org/abs/2406.08204): ECCVW 2024. Yuanshen Guan, Ruikang Xu, Mingde Yao, Ruisheng Gao, Lizhi Wang, and Zhiwei Xiong. Diffusion priors for temporal-consistent HDR video reconstruction. Links: [Paper](https://arxiv.org/abs/2406.08204), [Proceedings](https://doi.org/10.1007/978-3-031-91838-4_2).
+- [CSNorm: Generalized Lightness Adaptation with Channel Selective Normalization](https://openaccess.thecvf.com/content/ICCV2023/papers/Yao_Generalized_Lightness_Adaptation_with_Channel_Selective_Normalization_ICCV_2023_paper.pdf): ICCV 2023. Mingde Yao*, Jie Huang*, Xin Jin, Ruikang Xu, Shenglong Zhou, Man Zhou, and Zhiwei Xiong. Lightness-selective normalization for unseen lighting generalization. Links: [Paper](https://openaccess.thecvf.com/content/ICCV2023/papers/Yao_Generalized_Lightness_Adaptation_with_Channel_Selective_Normalization_ICCV_2023_paper.pdf), [Code](https://github.com/mdyao/CSN-Net-ICCV2023).
+- [ZeDuSR: Zero-Shot Dual-Lens Super-Resolution](https://openaccess.thecvf.com/content/CVPR2023/papers/Xu_Zero-Shot_Dual-Lens_Super-Resolution_CVPR_2023_paper.pdf): CVPR 2023. Ruikang Xu*, Mingde Yao*, and Zhiwei Xiong. Image-specific dual-lens super-resolution without external training data. Links: [Paper](https://openaccess.thecvf.com/content/CVPR2023/papers/Xu_Zero-Shot_Dual-Lens_Super-Resolution_CVPR_2023_paper.pdf), [Code](https://github.com/XrKang/ZeDuSR).
+- [HDR-BiTNet: Bidirectional Translation between HD-SDR and UHD-HDR Videos](https://ieeexplore.ieee.org/abstract/document/10025794): IEEE T-MM 2023. Mingde Yao, Dongliang He, Xin Li, Zhihong Pan, and Zhiwei Xiong. Joint spatial super-resolution and dynamic range conversion for video. Links: [Paper](https://ieeexplore.ieee.org/abstract/document/10025794), [Code](https://github.com/mdyao/HDR-BiTNet).
+- [TCNorm: Transition-Constant Normalization for Image Enhancement](https://proceedings.neurips.cc/paper_files/paper/2023/file/4163873c9ad623a87989d0a6eefe9442-Paper-Conference.pdf): NeurIPS 2023. Jie Huang, Man Zhou, Jinghao Zhang, Gang Yang, Mingde Yao, Chongyi Li, Zhiwei Xiong, and Feng Zhao. Parameter-free transition-constant normalization for enhancement. Links: [Paper](https://proceedings.neurips.cc/paper_files/paper/2023/file/4163873c9ad623a87989d0a6eefe9442-Paper-Conference.pdf), [Code](https://github.com/huangkevinj/TCNorm).
+- [IDR: Ingredient-oriented Multi-Degradation Learning for Image Restoration](https://openaccess.thecvf.com/content/CVPR2023/papers/Zhang_Ingredient-Oriented_Multi-Degradation_Learning_for_Image_Restoration_CVPR_2023_paper.pdf): CVPR 2023. Jinghao Zhang, Jie Huang, Mingde Yao, Zizheng Yang, Hu Yu, Man Zhou, and Feng Zhao. Composable degradation ingredients for multi-degradation restoration. Links: [Paper](https://openaccess.thecvf.com/content/CVPR2023/papers/Zhang_Ingredient-Oriented_Multi-Degradation_Learning_for_Image_Restoration_CVPR_2023_paper.pdf), [Code](https://github.com/JingHao99/IDR-Ingredients-oriented-Degradation-Reformulation).
+- [MGDN: Mutual-Guided Dynamic Network for Image Fusion](https://arxiv.org/abs/2308.12538): ACM MM 2023. Yuanshen Guan, Ruikang Xu, Mingde Yao, Lizhi Wang, and Zhiwei Xiong. Mutual-guided spatially variant dynamic filters for image fusion. Links: [Paper](https://arxiv.org/abs/2308.12538), [Code](https://github.com/Guanys-dar/MGDN).
+- [BAIR: Towards Bidirectional Arbitrary Image Rescaling: Joint Optimization and Cycle Idempotence](https://arxiv.org/abs/2203.00911): CVPR 2022. Zhihong Pan, Baopu Li, Dongliang He, Mingde Yao, Wenhao Wu, Tianwei Lin, Xin Li, and Errui Ding. Bidirectional arbitrary-scale rescaling with cycle idempotence. Links: [Paper](https://arxiv.org/abs/2203.00911), [DOI](https://doi.org/10.1109/cvpr52688.2022.01687).
+- [STAN: Structure- and Texture-Aware Learning for Low-Light Image Enhancement](https://doi.org/10.1145/3503161.3548359): ACM MM 2022. Jinghao Zhang, Jie Huang, Mingde Yao, Man Zhou, and Feng Zhao. Structure and texture separation for low-light photography. Links: [Paper](https://doi.org/10.1145/3503161.3548359).
+- [Spectral-Depth Imaging with Deep Learning Based Reconstruction](https://opg.optica.org/oe/fulltext.cfm?uri=oe-27-26-38312): Optics Express 2019. Mingde Yao, Zhiwei Xiong, Lizhi Wang, Dong Liu, and Xuejin Chen. Joint spectral and depth imaging with deep reconstruction. Links: [Paper](https://opg.optica.org/oe/fulltext.cfm?uri=oe-27-26-38312).
